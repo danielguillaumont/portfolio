@@ -36,7 +36,7 @@ npm run dev       # http://localhost:4321
 | `npm run sync` | Pulls public, non-fork repos via `gh auth token` or `GITHUB_TOKEN` |
 | `npm run enrich` | Claude writes or refreshes copy for new or changed repos. `-- --force` regenerates everything |
 | `npm run data` | Merges everything into `data/portfolio.json` |
-| `npm run build` | Renders the OG images, then builds the static site |
+| `npm run build` | Merges the data, renders the OG images, then builds the static site |
 
 ## Customize
 
