@@ -1,20 +1,20 @@
-# Full Spectrum: a self-updating portfolio
+# Daniel Guillaumont: portfolio
 
-One site that shows work across **security, systems, networking, software, cloud, AI and data** without picking one, and keeps itself current.
+A self-updating portfolio styled as a **lab report**. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*
 
-- **Prism hero.** A white beam splits into seven discipline-colored rays that land on the lens buttons.
-- **Lenses.** `/security`, `/systems`, `/networking`, `/software`, `/cloud`, `/ai`, `/data` re-rank the whole site for one role: the hero pitch, selected work, index order, skills and accent color all change. Put the matching link on each role-specific résumé.
-- **Zero-maintenance content.** A GitHub Action re-syncs every public repo each morning. Claude rewrites the copy only for repos whose README changed. New repos show up automatically.
-- **⌘K / Ctrl+K command palette** with a few shell easter eggs (`whoami`, `ls`, `lens ai`, `open atlas`, `sudo hire`).
-- **Generative "spectral signature" art** for every project, derived from its discipline mix. It's deterministic and needs no screenshots.
-- Social preview images for every page, view transitions, reduced-motion support, strict security headers, and no client framework.
+- **Result figures.** Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).
+- **Role pages.** `/security`, `/software`, `/networking`, `/cloud`, `/ai`, `/data` re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.
+- **Case studies** (problem, approach, outcome, evidence) for every featured project, plus the full README.
+- **Zero-maintenance content.** A GitHub Action re-syncs every public repo each morning. Claude writes copy and result figures only for repos whose README changed. New repos show up automatically.
+- **⌘K / Ctrl+K search** over projects, role pages and contact actions.
+- Social preview cards for every page, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.
 
 ## How it works
 
 ```
-GitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs, contribution calendar)
+GitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)
                                     │
-Claude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (tagline, case study, discipline weights, skills; cached per README hash)
+Claude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (tagline, case study, result figures, skills; cached per README hash)
                                     │
 content/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)
                                     │
@@ -40,16 +40,16 @@ npm run dev       # http://localhost:4321
 
 ## Customize
 
-- **`content/profile.json`**: name, email, LinkedIn, location, availability, certifications, education, and lens headlines. If `email` or `linkedin` is empty, the site hides those buttons.
-- **`content/overrides.json`**: `hidden` repos, `featured` order for the home page, and per-project overrides (`title`, `tagline`, `summary`, `problem`, `approach`, `outcome`, `highlights`, `domains`, `skills`, `image`, `homepage`).
-- **Résumés**: drop `public/resume.pdf` in place and the buttons appear. For role-specific versions, add e.g. `"security": "/resume-security.pdf"` under `resumes`. Each lens page links its own résumé and falls back to the default.
+- **`content/profile.json`**: name, role line and pitch, contact, availability, education, certifications, the language list, the About text, and each role page's `headline`/`pitch` under `roles`. If `email` or `linkedin` is empty, the site hides those buttons.
+- **`content/overrides.json`**: `hidden` repos, `featured` order for the home page (the first six become case-study rows), and per-project overrides (`title`, `tagline`, `summary`, `problem`, `approach`, `outcome`, `highlights`, `results`, `domains`, `skills`, `image`, `homepage`).
+- **`results`** entries look like `{ "value": "#4", "label": "worst rank of 3 planted attacks", "baseline": { "value": "#260", "label": "AIDE 0.18.6" }, "bar": { "ours": 4, "base": 260, "better": "lower" }, "source": "Head-to-head on Ubuntu 24.04.5" }`. `baseline` and `bar` are optional. The first result is the headline figure.
+- **Résumés**: drop `public/resume.pdf` in place and the buttons appear. For role-specific versions, add e.g. `"security": "/resume-security.pdf"` under `resumes`. Each role page links its own résumé and falls back to the default.
 
 ## Deploy (Render + GitHub Actions)
 
 1. Push this folder to a new GitHub repo.
 2. In Render, choose **New → Blueprint**, pick the repo, and it reads `render.yaml`: a static site with security headers and auto-deploy on push.
 3. Set the GitHub repo secret `ANTHROPIC_API_KEY` to turn on Claude copy. Without it, the pipeline still runs on the seed copy plus heuristics.
-4. Optional: set `PORTFOLIO_GH_TOKEN`, a fine-grained read-only token, if you want private contributions counted in the heatmap.
-5. Run **Actions → Refresh portfolio → Run workflow** once with *force_enrich* on. After that it runs daily at 13:00 UTC.
+4. Run **Actions → Refresh portfolio → Run workflow** once with *force_enrich* on. After that it runs daily at 13:00 UTC.
 
 The daily commit also keeps the repo active, so GitHub won't auto-disable the scheduled workflow.

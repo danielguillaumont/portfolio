@@ -1,0 +1,97 @@
+---
+// A measured result, shown like a figure in a report:
+// FIG label · big number · what it measures · optional bar vs the baseline · source line.
+import type { Project, Result } from '../lib/portfolio';
+
+interface Props {
+  result: Result;
+  project: Project;
+  /** Figure number shown as "Fig. 01". Omit to hide the label. */
+  n?: number;
+  size?: 'lg' | 'md' | 'sm';
+  /** Link the figure label to the project page. */
+  link?: boolean;
+  /** Hide the "Fig. / project" caption (when the project name is already right above). */
+  bare?: boolean;
+}
+const { result, project, n, size = 'md', link = true, bare = false } = Astro.props;
+const bar = result.bar;
+const max = bar ? Math.max(bar.ours, bar.base) : 1;
+const pct = (v: number) => `${Math.max(1.5, (v / max) * 100).toFixed(1)}%`;
+const fig = n != null ? `Fig. ${String(n).padStart(2, '0')}` : null;
+---
+
+<figure class={`fig fig-${size} reveal`}>
+  {
+    !bare && (
+      <figcaption class="fig-top label">
+        {fig && <span class="label-accent">{fig}</span>}
+        {link ? <a href={`/work/${project.slug}`} class="fig-proj">{project.title}</a> : <span class="fig-proj">{project.title}</span>}
+      </figcaption>
+    )
+  }
+  <p class="fig-value">{result.value}</p>
+  <p class="fig-label">{result.label}</p>
+  {
+    bar ? (
+      <div class="fig-bars" role="img" aria-label={`${project.title}: ${result.value}; ${result.baseline?.label}: ${result.baseline?.value} (${bar.better} is better)`}>
+        <div class="bar-row">
+          <span class="bar-name mono">{project.title}</span>
+          <span class="bar-track"><span class="bar-fill bar-ours" style={`width:${pct(bar.ours)}`} /></span>
+          <span class="bar-val mono">{result.value}</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-name mono">{result.baseline?.label}</span>
+          <span class="bar-track"><span class="bar-fill bar-base" style={`width:${pct(bar.base)}`} /></span>
+          <span class="bar-val mono">{result.baseline?.value}</span>
+        </div>
+        <p class="bar-note mono">{bar.better} is better</p>
+      </div>
+    ) : result.baseline ? (
+      <p class="fig-vs mono">
+        vs <strong>{result.baseline.value}</strong> {result.baseline.label}
+      </p>
+    ) : null
+  }
+  {result.source && <p class="fig-source mono">{result.source}</p>}
+</figure>
+
+<style>
+  .fig { margin: 0; display: flex; flex-direction: column; min-width: 0; }
+  .fig-top { display: flex; gap: 10px; align-items: baseline; padding-bottom: 10px; border-bottom: 1px solid var(--rule); margin-bottom: 14px; }
+  .fig-proj { color: var(--ink-2); }
+  a.fig-proj:hover { color: var(--accent-ink); }
+  .fig-value {
+    font-size: var(--fv, 56px);
+    line-height: 0.95;
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .fig-label { margin-top: 8px; font-size: 15px; color: var(--ink); line-height: 1.35; max-width: 30ch; }
+  .fig-lg { --fv: clamp(52px, 6vw, 76px); }
+  .fig-md { --fv: clamp(40px, 4.4vw, 54px); }
+  .fig-sm { --fv: 34px; }
+  .fig-sm .fig-label { font-size: 14px; }
+
+  .fig-bars { margin-top: 16px; display: grid; gap: 7px; }
+  .bar-row { display: grid; grid-template-columns: minmax(72px, 1.15fr) 2fr auto; align-items: center; gap: 10px; font-size: 11.5px; }
+  .bar-name { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar-track { height: 8px; background: var(--raised); position: relative; overflow: hidden; }
+  .bar-fill {
+    position: absolute;
+    inset: 0 auto 0 0;
+    transform-origin: left;
+    transition: transform 0.9s var(--ease) 0.25s;
+  }
+  .bar-ours { background: var(--accent); }
+  .bar-base { background: var(--base-bar); }
+  .bar-val { color: var(--ink); min-width: 4ch; text-align: right; }
+  .bar-note { font-size: 10.5px; color: var(--muted); text-align: right; letter-spacing: 0.04em; }
+  .fig.pending .bar-fill { transform: scaleX(0); }
+  .fig-vs { margin-top: 12px; font-size: 12.5px; color: var(--muted); }
+  .fig-vs strong { color: var(--ink); font-weight: 500; }
+  .fig-source { margin-top: auto; padding-top: 14px; font-size: 11px; color: var(--muted); line-height: 1.45; }
+</style>

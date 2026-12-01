@@ -22,7 +22,8 @@ const MODEL = process.env.ENRICH_MODEL || 'claude-opus-5-5';
 const FORCE = process.argv.includes('--force');
 const snapshot = await read('data/github.json');
 const overrides = await read('content/overrides.json', { hidden: [] });
-const cache = await read('data/enrichment.json', { repos: {}, lenses: null });
+const cache = await read('data/enrichment.json', { repos: {} });
+delete cache.lenses; // role-page copy now lives in content/profile.json
 
 if (!snapshot) throw new Error('Run sync-github first (data/github.json missing).');
 
@@ -43,7 +44,7 @@ const DOMAIN_GUIDE = DOMAINS.map((d) => `- ${d.id}: ${d.label} — ${d.blurb}`).
 const PROJECT_SCHEMA = {
   type: 'object',
   additionalProperties: false,
-  required: ['title', 'tagline', 'summary', 'problem', 'approach', 'outcome', 'highlights', 'domains', 'skills', 'kind', 'status'],
+  required: ['title', 'tagline', 'summary', 'problem', 'approach', 'outcome', 'highlights', 'results', 'domains', 'skills', 'kind', 'status'],
   properties: {
     title: { type: 'string', description: 'Display name, properly cased (e.g. "Bomb Squad", "WhyFi").' },
     tagline: { type: 'string', description: 'One punchy line, max ~90 characters, concrete, no buzzwords.' },
@@ -52,6 +53,26 @@ const PROJECT_SCHEMA = {
     approach: { type: 'string', description: 'Case study: how it works / key engineering decisions, 2–3 sentences.' },
     outcome: { type: 'string', description: 'Case study: the result or proof (benchmarks, coverage, standards met). Only facts present in the README.' },
     highlights: { type: 'array', items: { type: 'string' }, description: '3–5 concrete, verifiable facts from the README (numbers, techniques, standards).' },
+    results: {
+      type: 'array',
+      description:
+        'Up to 3 measured results the README states verbatim (benchmark scores, detection rates, test counts, latency), most impressive first. The first is shown huge on the site, so prefer one with a comparison against an existing tool or baseline. Empty array if the README has no measured numbers. Never estimate or round differently from the README.',
+      items: {
+        type: 'object',
+        additionalProperties: false,
+        required: ['value', 'label', 'source', 'baseline_value', 'baseline_label', 'better', 'ours_number', 'baseline_number'],
+        properties: {
+          value: { type: 'string', description: 'Short display string, ≤ 8 characters if possible, e.g. "85/85", "0.9%", "#4", "+1.27 ms".' },
+          label: { type: 'string', description: '≤ 7 words, lowercase start: what the number measures.' },
+          source: { type: 'string', description: '≤ 12 words: the benchmark, dataset or test run the number comes from.' },
+          baseline_value: { type: 'string', description: 'The compared tool/baseline result as stated in the README, or "" if none.' },
+          baseline_label: { type: 'string', description: 'Name and version of the compared tool/baseline, or "".' },
+          better: { type: 'string', enum: ['higher', 'lower', 'none'], description: '"none" unless both numbers are on the same numeric scale.' },
+          ours_number: { type: 'number', description: 'Numeric form of value for a comparison bar, or 0 if better is "none".' },
+          baseline_number: { type: 'number', description: 'Numeric form of baseline_value, or 0 if better is "none".' },
+        },
+      },
+    },
     domains: {
       type: 'object',
       additionalProperties: false,
@@ -73,29 +94,9 @@ const PROJECT_SCHEMA = {
   },
 };
 
-const LENS_SCHEMA = {
-  type: 'object',
-  additionalProperties: false,
-  required: DOMAIN_IDS,
-  properties: Object.fromEntries(
-    DOMAIN_IDS.map((id) => [
-      id,
-      {
-        type: 'object',
-        additionalProperties: false,
-        required: ['headline', 'pitch'],
-        properties: {
-          headline: { type: 'string', description: 'Max 8 words, first person implied, e.g. "Detection engineering that produces evidence."' },
-          pitch: { type: 'string', description: '2 sentences for a hiring manager in this field, citing specific projects by name.' },
-        },
-      },
-    ]),
-  ),
-};
-
 const SYSTEM = `You write portfolio copy for a software engineer's personal site from their GitHub repositories.
 Rules: be specific and factual — only claim what the README supports; prefer numbers, standards and named techniques over adjectives; no hype words ("cutting-edge", "revolutionary", "leverage", "seamless"); write for a hiring manager skimming in 10 seconds.
-The owner works across seven disciplines and wants credit for breadth, so weight every discipline the work genuinely exercises — a security tool built as a FastAPI + Docker service also scores on software and cloud; a pipeline over CVE feeds scores high on data. Never invent work that is not there.
+The site ranks projects for several role pages (security, software, networking & systems, cloud, AI, data), so weight every discipline the work genuinely exercises — a security tool built as a FastAPI + Docker service also scores on software and cloud; a pipeline over CVE feeds scores high on data. Never invent work that is not there.
 Disciplines:
 ${DOMAIN_GUIDE}`;
 
@@ -138,30 +139,18 @@ ${readme || '(empty README — infer conservatively from metadata, keep copy sho
 </readme>`;
   try {
     const data = await ask(PROJECT_SCHEMA, prompt);
+    data.results = (data.results ?? []).map((r) => ({
+      value: r.value,
+      label: r.label,
+      source: r.source,
+      baseline: r.baseline_value ? { value: r.baseline_value, label: r.baseline_label } : null,
+      bar: r.better !== 'none' && r.baseline_value ? { ours: r.ours_number, base: r.baseline_number, better: r.better } : null,
+    }));
     cache.repos[repo.name] = { key, model: MODEL, generatedAt: new Date().toISOString(), ...data };
     changed++;
     console.log(`  ✦ enriched ${repo.name}`);
   } catch (err) {
     console.warn(`  ! ${repo.name}: ${err.message} — keeping previous copy`);
-  }
-}
-
-// Lens pitches: one per discipline, regenerated whenever any project copy changed.
-const lensKey = createHash('sha256')
-  .update(JSON.stringify(Object.entries(cache.repos).map(([n, r]) => [n, r.key])))
-  .digest('hex')
-  .slice(0, 16);
-if (FORCE || changed || cache.lenses?.key !== lensKey) {
-  const brief = Object.entries(cache.repos)
-    .filter(([n]) => !hidden.has(n))
-    .map(([n, r]) => `${r.title} (${n}): ${r.tagline} Domains: ${DOMAIN_IDS.filter((d) => r.domains[d] >= 0.5).join(', ')}.`)
-    .join('\n');
-  try {
-    const lenses = await ask(LENS_SCHEMA, `Write a headline and a 2-sentence pitch for each discipline, aimed at a hiring manager in that field, using these projects as evidence:\n${brief}`);
-    cache.lenses = { key: lensKey, model: MODEL, generatedAt: new Date().toISOString(), ...lenses };
-    console.log('  ✦ lens pitches updated');
-  } catch (err) {
-    console.warn(`  ! lens pitches: ${err.message}`);
   }
 }
 

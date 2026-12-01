@@ -1,127 +1,88 @@
 ---
-import Signature from './Signature.astro';
-import { DOMAIN_BY_ID, bySlug, indexOrder, topDomains, ago, isScreenshot, type Lens } from '../lib/portfolio';
-interface Props { lens: Lens }
-const { lens } = Astro.props;
-const rows = indexOrder[lens].map((s) => bySlug[s]);
+// Every public project as a scannable table, with a text filter and role chips (app.ts).
+import { ROLES, indexFor, stack, KIND_LABEL, fmtMonth, type View } from '../lib/portfolio';
+
+interface Props { num: string; view: View }
+const { num, view } = Astro.props;
+const rows = indexFor(view);
+const rolesOf = (p: (typeof rows)[number]) => ROLES.filter((r) => (p.roles as Record<string, number>)[r.id] >= 0.4).map((r) => r.id);
 ---
 
 <section class="section" id="index">
   <div class="wrap">
-    <p class="kicker reveal"><span class="num">03</span> Index</p>
-    <div class="idx-head">
-      <h2 class="section-title reveal">Everything, <span class="serif">always current.</span></h2>
-      <div class="idx-tools reveal">
-        <label class="search">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-          <span class="sr-only">Filter projects</span>
-          <input type="search" placeholder="Filter by name, tech, topic…" data-idx-filter />
-        </label>
-        <span class="idx-count mono" data-idx-count>{rows.length} projects</span>
+    <header class="sec-head">
+      <span class="sec-num">{num}</span>
+      <h2 class="sec-title">All projects</h2>
+      <p class="sec-note">
+        {rows.length} public repositories, {view === 'all' ? 'most recently updated first' : 'most relevant to this role first'}. Each row opens a case study with the full README.
+      </p>
+    </header>
+
+    <div class="idx-tools">
+      <label class="idx-search">
+        <span class="sr-only">Filter projects</span>
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+        <input type="search" placeholder="Filter by name, language or skill" data-index-filter autocomplete="off" />
+      </label>
+      <div class="idx-chips" role="group" aria-label="Filter by role">
+        <button type="button" class="idx-chip" data-role-filter="" aria-pressed="true">All</button>
+        {ROLES.map((r) => <button type="button" class="idx-chip" data-role-filter={r.id} aria-pressed="false">{r.label}</button>)}
       </div>
     </div>
-    <p class="lede reveal">New repositories appear here automatically. A GitHub Action re-syncs every morning, and Claude writes the first draft of each description from the README.</p>
 
-    <ol class="idx" data-idx>
-      <li class="idx-row idx-labels mono" aria-hidden="true">
-        <span>#</span><span>Project</span><span>Disciplines</span><span>Stack</span><span>Started</span><span>Updated</span>
+    <ol class="idx" data-index>
+      <li class="idx-head label" aria-hidden="true">
+        <span>Project</span><span>What it is</span><span>Stack</span><span>Updated</span>
       </li>
       {
-        rows.map((p, i) => {
-          const doms = topDomains(p, 0.4);
-          const shot = isScreenshot(p.image) ? p.image : null;
-          const hay = [p.title, p.name, p.tagline, ...p.topics, ...p.skills.map((s) => s.name), ...p.languages.map((l) => l.name), ...doms].join(' ').toLowerCase();
-          return (
-            <li class="idx-row" data-slug={p.slug} data-hay={hay} style={`--c:${DOMAIN_BY_ID[p.dominant].color}`}>
-              <a href={`/work/${p.slug}`} class="idx-link">
-                <span class="idx-n mono">{String(i + 1).padStart(2, '0')}</span>
-                <span class="idx-main">
-                  <span class="idx-title">{p.title}</span>
-                  <span class="idx-tag">{p.tagline}</span>
-                </span>
-                <span class="idx-doms">
-                  {doms.slice(0, 4).map((d) => (
-                    <span class="idx-dom" style={`--d:${DOMAIN_BY_ID[d].color}`} title={DOMAIN_BY_ID[d].label}>
-                      {DOMAIN_BY_ID[d].label.replace(' & DevOps', '')}
-                    </span>
-                  ))}
-                </span>
-                <span class="idx-stack mono">{p.languages.slice(0, 2).map((l) => l.name).join(' · ')}</span>
-                <span class="idx-year mono">{new Date(p.createdAt).getFullYear()}</span>
-                <span class="idx-when mono"><time datetime={p.pushedAt} data-ago>{ago(p.pushedAt)}</time></span>
-              </a>
-              <span class="idx-preview" aria-hidden="true">
-                {shot ? <img src={shot} alt="" loading="lazy" decoding="async" /> : <Signature slug={p.slug} domains={p.domains} width={480} height={300} dense />}
+        rows.map((p) => (
+          <li
+            class="idx-row"
+            data-roles={rolesOf(p).join(' ')}
+            data-hay={[p.title, p.tagline, KIND_LABEL[p.kind], ...p.languages.map((l) => l.name), ...p.skills.map((s) => s.name)].join(' ').toLowerCase()}
+          >
+            <a href={`/work/${p.slug}`}>
+              <span class="i-title">
+                {p.title}
               </span>
-            </li>
-          );
-        })
+              <span class="i-tag">{p.tagline}</span>
+              <span class="i-stack mono">{stack(p, 3).join(' · ')}</span>
+              <span class="i-date mono">{fmtMonth(p.pushedAt)}</span>
+            </a>
+          </li>
+        ))
       }
     </ol>
-    <p class="idx-empty mono" data-idx-empty hidden>No matches. Try “python”, “azure” or “dns”.</p>
+    <p class="idx-empty" data-index-empty hidden>No projects match that filter.</p>
   </div>
 </section>
 
 <style>
-  .idx-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; }
-  .idx-tools { display: flex; align-items: center; gap: 16px; }
-  .search { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 12px; color: var(--muted); background: var(--bg-2); transition: border-color 0.2s; }
-  .search:focus-within { border-color: var(--accent); }
-  .search input { background: none; border: 0; outline: none; color: var(--text); font: inherit; font-size: 15px; width: min(260px, 52vw); }
-  .idx-count { font-size: 12px; color: var(--dim); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .idx-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .idx-search { display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border: 1px solid var(--rule-2); border-radius: 4px; background: var(--card); color: var(--muted); flex: 1 1 260px; max-width: 360px; }
+  .idx-search input { flex: 1; border: 0; outline: 0; background: none; font: inherit; font-size: 14px; color: var(--ink); min-width: 0; }
+  .idx-search:focus-within { border-color: var(--ink); }
+  .idx-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .idx-chip { height: 30px; padding: 0 11px; border: 1px solid var(--rule); border-radius: 3px; font-size: 13px; color: var(--ink-2); background: var(--card); transition: background 0.15s, color 0.15s, border-color 0.15s; }
+  .idx-chip:hover { border-color: var(--rule-2); }
+  .idx-chip[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 
-  .idx { list-style: none; margin: 48px 0 0; padding: 0; border-top: 1px solid var(--line); }
-  .idx-row { position: relative; border-bottom: 1px solid var(--line); transition: opacity 0.4s; }
-  .idx-link, .idx-labels { display: grid; grid-template-columns: 48px minmax(0, 1fr) 260px 170px 70px 90px; align-items: center; gap: 20px; padding: 18px 12px; }
-  .idx-labels { font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dim); padding-block: 12px; }
-  .idx-link { position: relative; transition: background 0.3s, padding 0.4s var(--ease); }
-  .idx-link::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--c); transform: scaleY(0); transition: transform 0.35s var(--ease); }
-  .idx-row:hover .idx-link { background: linear-gradient(90deg, color-mix(in oklab, var(--c) 9%, transparent), transparent 70%); padding-left: 20px; }
-  .idx-row:hover .idx-link::before { transform: none; }
-  .idx-n { font-size: 12px; color: var(--dim); }
-  .idx-main { display: grid; gap: 2px; min-width: 0; }
-  .idx-title { font-size: 19px; font-weight: 560; letter-spacing: -0.02em; }
-  .idx-tag { color: var(--muted); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .idx-doms { display: flex; flex-wrap: wrap; gap: 4px 10px; }
-  .idx-dom { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); }
-  .idx-dom::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--d); }
-  .idx-stack, .idx-year, .idx-when { font-size: 12px; color: var(--dim); }
-  .idx-when { text-align: right; }
-  .idx-row.dim { opacity: 0.38; }
-  .idx-row.dim:hover { opacity: 1; }
-  .idx-empty { padding: 40px 12px; color: var(--dim); font-size: 13px; }
-
-  .idx-preview {
-    position: fixed;
-    left: 0;
-    top: 0;
-    width: 320px;
-    aspect-ratio: 16 / 10;
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid var(--line-2);
-    background: #08090d;
-    box-shadow: 0 30px 80px -10px rgb(0 0 0 / 0.85), 0 0 60px -20px var(--c);
-    pointer-events: none;
-    z-index: 40;
-    opacity: 0;
-    transform: translate(var(--px, 0), var(--py, 0)) scale(0.92) rotate(-2deg);
-    transition: opacity 0.25s, transform 0.25s var(--ease);
-  }
-  .idx-preview img { width: 100%; height: 100%; object-fit: cover; object-position: top left; }
-  @media (hover: hover) and (min-width: 1000px) {
-    .idx-row:hover .idx-preview { opacity: 1; transform: translate(var(--px, 0), var(--py, 0)) scale(1) rotate(-2deg); }
-  }
-
-  @media (max-width: 1100px) {
-    .idx-link, .idx-labels { grid-template-columns: 36px minmax(0, 1fr) 200px 80px; }
-    .idx-stack, .idx-year, .idx-labels span:nth-child(4), .idx-labels span:nth-child(5) { display: none; }
-  }
-  @media (max-width: 720px) {
-    .idx-labels { display: none; }
-    .idx-link { grid-template-columns: 28px minmax(0, 1fr) auto; gap: 6px 12px; padding: 16px 4px; }
-    .idx-doms { grid-column: 2 / 4; grid-row: 2; }
-    .idx-when { grid-column: 3; grid-row: 1; align-self: start; }
-    .idx-tag { white-space: normal; }
+  .idx { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+  .idx-head, .idx-row a { display: grid; grid-template-columns: minmax(170px, 1.1fr) minmax(0, 2.4fr) minmax(130px, 1fr) 84px; gap: 20px; align-items: baseline; }
+  .idx-head { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .idx-row a { padding: 14px 0; border-bottom: 1px solid var(--rule); transition: background 0.15s, padding 0.2s var(--ease); }
+  .idx-row a:hover { background: var(--card); padding-left: 10px; box-shadow: inset 2px 0 0 var(--accent); }
+  .i-title { font-weight: 600; letter-spacing: -0.015em; display: flex; gap: 10px; align-items: baseline; }
+  .i-tag { color: var(--ink-2); font-size: 14.5px; }
+  .i-stack, .i-date { font-size: 12px; color: var(--muted); }
+  .i-date { text-align: right; }
+  .idx-empty { padding: 20px 0; color: var(--muted); }
+  @media (max-width: 860px) {
+    .idx-head { display: none; }
+    .idx-row a { grid-template-columns: 1fr auto; gap: 4px 12px; }
+    .i-tag { grid-column: 1 / -1; grid-row: 2; }
+    .i-stack { grid-row: 3; }
+    .i-date { grid-row: 1; grid-column: 2; }
   }
 </style>

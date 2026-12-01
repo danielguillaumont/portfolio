@@ -1,0 +1,64 @@
+---
+// "Hiring for a specific role?": one card per role page. No percentages — just the pitch and the strongest projects.
+import { ROLES, portfolio, projectsForRole, type View } from '../lib/portfolio';
+
+interface Props { num: string; view: View }
+const { num, view } = Astro.props;
+---
+
+<section class="section roles-sec" id="roles">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num">{num}</span>
+      <h2 class="sec-title">{view === 'all' ? 'Hiring for a specific role?' : 'Other role pages'}</h2>
+      <p class="sec-note">
+        Each page re-orders this site around one kind of job: the projects, results and skills that matter most for it come first.
+      </p>
+    </header>
+    <ul class="role-grid">
+      {
+        ROLES.map((r) => {
+          const top = projectsForRole(r.id).slice(0, 3);
+          const current = r.id === view;
+          return (
+            <li class="reveal">
+              <a class="role-card" href={`/${r.id}`} aria-current={current ? 'page' : undefined}>
+                <span class="label">/{r.id}{current && ' · you are here'}</span>
+                <span class="role-title">{r.title}</span>
+                <span class="role-seek">{r.seeking.join(' · ')}</span>
+                <span class="role-pitch">{portfolio.roles[r.id]?.headline}</span>
+                <span class="role-proj mono">{top.map((p) => p.title).join('  ·  ')}</span>
+                <span class="role-go" aria-hidden="true">→</span>
+              </a>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .role-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+  .role-grid li { display: flex; }
+  .role-card {
+    position: relative;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px 24px 26px;
+    background: var(--paper);
+    transition: background 0.2s;
+  }
+  .role-card:hover { background: var(--card); }
+  .role-card[aria-current='page'] { background: var(--card); box-shadow: inset 0 3px 0 var(--accent); }
+  .role-title { font-size: 21px; font-weight: 600; letter-spacing: -0.025em; margin-top: 6px; }
+  .role-seek { font-size: 13px; color: var(--muted); }
+  .role-pitch { font-size: 15px; color: var(--ink-2); line-height: 1.45; margin-top: 4px; }
+  .role-proj { margin-top: auto; padding-top: 14px; font-size: 11.5px; color: var(--ink-2); border-top: 1px dashed var(--rule-2); }
+  .role-go { position: absolute; top: 20px; right: 22px; font-size: 18px; color: var(--muted); transition: transform 0.2s var(--ease), color 0.2s; }
+  .role-card:hover .role-go { transform: translateX(3px); color: var(--accent); }
+  @media (max-width: 960px) { .role-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { .role-grid { grid-template-columns: 1fr; } }
+</style>

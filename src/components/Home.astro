@@ -1,42 +1,66 @@
 ---
+// Shared layout for the home page ("all") and each role page (/security, /software, ...).
 import Base from '../layouts/Base.astro';
 import Hero from './Hero.astro';
-import Spectrum from './Spectrum.astro';
-import SelectedWork from './SelectedWork.astro';
+import WorkRow from './WorkRow.astro';
+import Method from './Method.astro';
+import Roles from './Roles.astro';
+import Skills from './Skills.astro';
 import ProjectIndex from './ProjectIndex.astro';
-import Instruments from './Instruments.astro';
-import Signal from './Signal.astro';
 import About from './About.astro';
-import { DOMAINS, LENSES, DOMAIN_BY_ID, portfolio, profile, indexOrder, resumeFor, type Lens } from '../lib/portfolio';
+import { profile, portfolio, selectionFor, ROLE_BY_ID, type View, type RoleId } from '../lib/portfolio';
 
-interface Props { lens: Lens }
-const { lens } = Astro.props;
+interface Props { view: View }
+const { view } = Astro.props;
+const role = view === 'all' ? null : ROLE_BY_ID[view as RoleId];
+const work = selectionFor(view);
 
-function readoutFor(l: Lens) {
-  if (l === 'all')
-    return {
-      role: DOMAINS.map((d) => d.label.replace(' & DevOps', '')).join(' · '),
-      headline: profile.headline,
-      pitch: 'Security tools, network diagnostics, data pipelines, AI-agent defenses and native apps, designed, shipped and maintained end-to-end. Pick a discipline to re-focus the whole site.',
-    };
-  const lp = (portfolio.lenses as Record<string, { headline: string; pitch: string }>)[l];
-  return { role: `Viewing as · ${DOMAIN_BY_ID[l].role}`, headline: lp.headline || DOMAIN_BY_ID[l].blurb, pitch: lp.pitch || DOMAIN_BY_ID[l].blurb };
-}
-const titleFor = (l: Lens) =>
-  l === 'all' ? `${profile.name} · Engineer across the full spectrum` : `${profile.name} · ${DOMAIN_BY_ID[l].role}`;
-const lensData = Object.fromEntries(
-  LENSES.map((l) => [l, { ...readoutFor(l), title: titleFor(l), resume: resumeFor(l) }]),
-);
-const readout = readoutFor(lens);
+const title = role ? `${profile.name} · ${role.title}` : `${profile.name} · ${profile.role.replace(/\.$/, '')}`;
+const description = role
+  ? `${portfolio.roles[view as RoleId].headline} ${portfolio.roles[view as RoleId].pitch}`
+  : `${profile.role} ${profile.pitch} ${profile.graduation}, Sheridan College. Security+, SC-200. ${profile.location}.`;
+const image = role ? `/og-${view}.png` : '/og.png';
 ---
 
-<Base title={titleFor(lens)} description={`${readout.headline} ${readout.pitch}`} lens={lens} image={lens === 'all' ? '/og.png' : `/og-${lens}.png`} home>
-  <Hero lens={lens} readout={readout} />
-  <Spectrum />
-  <SelectedWork lens={lens} />
-  <ProjectIndex lens={lens} />
-  <Instruments />
-  <Signal />
-  <About />
-  <script type="application/json" id="lens-data" set:html={JSON.stringify({ lenses: lensData, indexOrder })} />
+<Base title={title} description={description} view={view} image={image} sections>
+  {
+    role && (
+      <div class="role-banner">
+        <div class="wrap role-banner-inner mono">
+          <span><span class="dot" aria-hidden="true" /> {role.title} view: projects and skills re-ordered for this role.</span>
+          <a href="/" class="link">See the full site →</a>
+        </div>
+      </div>
+    )
+  }
+
+  <Hero view={view} />
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title">Selected work</h2>
+        <p class="sec-note">
+          {role ? `The projects most relevant to ${role.title.toLowerCase()}, each with its measured result.` : 'Six case studies, each with the number it is judged by and the source of that number.'}
+        </p>
+      </header>
+      <div class="work">
+        {work.map((p, i) => <WorkRow p={p} n={i + 1} />)}
+      </div>
+    </div>
+  </section>
+
+  <Method num="02" />
+  <Roles num="03" view={view} />
+  <Skills num="04" view={view} />
+  <ProjectIndex num="05" view={view} />
+  <About num="06" view={view} />
 </Base>
+
+<style>
+  .role-banner { background: var(--ink); color: var(--paper); }
+  .role-banner-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-block: 10px; font-size: 12px; }
+  .role-banner .link { color: var(--paper); text-decoration-color: var(--accent); }
+  .role-banner .dot { vertical-align: 1px; margin-right: 4px; }
+</style>

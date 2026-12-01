@@ -7,9 +7,25 @@
   "email": "dan1.guillaumont@gmail.com",
   "linkedin": "https://www.linkedin.com/in/daniel-guillaumont/",
   "location": "Vancouver, BC",
-  "availability": "Open to full-time roles & co-ops — security, infrastructure, software, AI and data.",
-  "headline": "I build working software across the full spectrum of tech.",
-  "intro": "Security tools, network diagnostics, data pipelines, AI-agent defenses and native apps — designed, shipped and maintained end-to-end. Every project on this site is real, public and kept current by a pipeline that runs while I sleep.",
+  "role": "Software engineer, security focus.",
+  "pitch": "I build tools, then benchmark them against the ones they replace.",
+  "availability": "Open to full-time roles",
+  "graduation": "Graduating Dec 2026",
+  "languages": [
+    "Python",
+    "Go",
+    "TypeScript",
+    "Rust",
+    "Swift",
+    "Kotlin",
+    "PowerShell",
+    "C#"
+  ],
+  "about": [
+    "I am finishing an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering) at Sheridan College, graduating in December 2026. I hold CompTIA Security+ and Microsoft SC-200.",
+    "Most of what I build is security tooling, written as real software: Python, Go, TypeScript, Rust, Swift and Kotlin, with CI, test suites and tagged releases. Where an established tool or public dataset exists, I measure against it and publish the method alongside the result.",
+    "Every project on this site is a public GitHub repository. The site re-syncs from GitHub each morning, so what you see is current."
+  ],
   "certifications": [
     {
       "name": "CompTIA Security+",
@@ -32,27 +48,30 @@
   "resumes": {
     "default": "/resume.pdf"
   },
-  "lenses": {
+  "roles": {
     "security": {
-      "headline": "Security tooling that produces evidence, not noise."
-    },
-    "systems": {
-      "headline": "Endpoints diagnosed, hardened and scripted."
-    },
-    "networking": {
-      "headline": "Networks explained from the packet up."
+      "headline": "Security tooling, built and then measured against the incumbents.",
+      "pitch": "File integrity monitoring, web-skimmer detection, supply-chain scanning, Entra ID attack paths and AI-agent defense. Each one is evaluated against an existing tool, a public dataset or a live lab, with detection rules for Sentinel, Splunk, Elastic and Sigma."
     },
     "software": {
-      "headline": "Full-stack, native and CLI — in seven languages."
+      "headline": "Tested, released software in six languages.",
+      "pitch": "CLIs, web platforms and native desktop and mobile apps in Python, Go, TypeScript, Rust, Swift and Kotlin, backed by CI, large test suites and tagged releases."
+    },
+    "networking": {
+      "headline": "Network and systems faults, diagnosed from the evidence.",
+      "pitch": "Windows network diagnostics that locate the fault or say it is inconclusive, a Kubernetes lab that tests whether NetworkPolicies block what they claim to, and PowerShell endpoint health checks."
     },
     "cloud": {
-      "headline": "Azure, Kubernetes and pipelines that ship themselves."
+      "headline": "Infrastructure as code, and pipelines that run unattended.",
+      "pitch": "Azure and Entra ID attack-path testing in a live lab, Kubernetes labs, serverless AWS, Bicep and Terraform, and daily GitHub Actions pipelines with tests, hashed releases and provenance."
     },
     "ai": {
-      "headline": "Building with AI agents — and defending them."
+      "headline": "Building with LLM agents, and securing them.",
+      "pitch": "An MCP security proxy, decoy tools that catch hijacked agents, AI red-team probes and scanning for risky agent configs, evaluated on held-out attacks and public benchmarks such as AgentDojo and MCPTox."
     },
     "data": {
-      "headline": "Daily, verified pipelines from raw feeds to answers."
+      "headline": "Daily pipelines with verified outputs.",
+      "pitch": "Exploit Atlas runs an unattended daily pipeline over public vulnerability feeds, with dbt data tests, hashed releases and an out-of-time forecast evaluated against EPSS."
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T04:29:07.500Z",
+  "builtAt": "2026-12-01T04:53:37.881Z",
   "syncedAt": "2026-12-01T04:09:16.053Z",
   "enrichedWith": "seed: Claude Code README analysis",
   "user": {
@@ -19,9 +19,25 @@
     "email": "dan1.guillaumont@gmail.com",
     "linkedin": "https://www.linkedin.com/in/daniel-guillaumont/",
     "location": "Vancouver, BC",
-    "availability": "Open to full-time roles & co-ops — security, infrastructure, software, AI and data.",
-    "headline": "I build working software across the full spectrum of tech.",
-    "intro": "Security tools, network diagnostics, data pipelines, AI-agent defenses and native apps — designed, shipped and maintained end-to-end. Every project on this site is real, public and kept current by a pipeline that runs while I sleep.",
+    "role": "Software engineer, security focus.",
+    "pitch": "I build tools, then benchmark them against the ones they replace.",
+    "availability": "Open to full-time roles",
+    "graduation": "Graduating Dec 2026",
+    "languages": [
+      "Python",
+      "Go",
+      "TypeScript",
+      "Rust",
+      "Swift",
+      "Kotlin",
+      "PowerShell",
+      "C#"
+    ],
+    "about": [
+      "I am finishing an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering) at Sheridan College, graduating in December 2026. I hold CompTIA Security+ and Microsoft SC-200.",
+      "Most of what I build is security tooling, written as real software: Python, Go, TypeScript, Rust, Swift and Kotlin, with CI, test suites and tagged releases. Where an established tool or public dataset exists, I measure against it and publish the method alongside the result.",
+      "Every project on this site is a public GitHub repository. The site re-syncs from GitHub each morning, so what you see is current."
+    ],
     "certifications": [
       {
         "name": "CompTIA Security+",
@@ -44,58 +60,57 @@
     "resumes": {
       "default": "/resume.pdf"
     },
-    "lenses": {
+    "roles": {
       "security": {
-        "headline": "Security tooling that produces evidence, not noise."
-      },
-      "systems": {
-        "headline": "Endpoints diagnosed, hardened and scripted."
-      },
-      "networking": {
-        "headline": "Networks explained from the packet up."
+        "headline": "Security tooling, built and then measured against the incumbents.",
+        "pitch": "File integrity monitoring, web-skimmer detection, supply-chain scanning, Entra ID attack paths and AI-agent defense. Each one is evaluated against an existing tool, a public dataset or a live lab, with detection rules for Sentinel, Splunk, Elastic and Sigma."
       },
       "software": {
-        "headline": "Full-stack, native and CLI — in seven languages."
+        "headline": "Tested, released software in six languages.",
+        "pitch": "CLIs, web platforms and native desktop and mobile apps in Python, Go, TypeScript, Rust, Swift and Kotlin, backed by CI, large test suites and tagged releases."
+      },
+      "networking": {
+        "headline": "Network and systems faults, diagnosed from the evidence.",
+        "pitch": "Windows network diagnostics that locate the fault or say it is inconclusive, a Kubernetes lab that tests whether NetworkPolicies block what they claim to, and PowerShell endpoint health checks."
       },
       "cloud": {
-        "headline": "Azure, Kubernetes and pipelines that ship themselves."
+        "headline": "Infrastructure as code, and pipelines that run unattended.",
+        "pitch": "Azure and Entra ID attack-path testing in a live lab, Kubernetes labs, serverless AWS, Bicep and Terraform, and daily GitHub Actions pipelines with tests, hashed releases and provenance."
       },
       "ai": {
-        "headline": "Building with AI agents — and defending them."
+        "headline": "Building with LLM agents, and securing them.",
+        "pitch": "An MCP security proxy, decoy tools that catch hijacked agents, AI red-team probes and scanning for risky agent configs, evaluated on held-out attacks and public benchmarks such as AgentDojo and MCPTox."
       },
       "data": {
-        "headline": "Daily, verified pipelines from raw feeds to answers."
+        "headline": "Daily pipelines with verified outputs.",
+        "pitch": "Exploit Atlas runs an unattended daily pipeline over public vulnerability feeds, with dbt data tests, hashed releases and an out-of-time forecast evaluated against EPSS."
       }
     }
   },
-  "lenses": {
+  "roles": {
     "security": {
-      "headline": "Security tooling that produces evidence, not noise.",
-      "pitch": "Argus out-ranked AIDE on planted attacks (#1/#2/#4 vs #50/#221/#260) at 12× the speed; Blink caught 85/85 lab Magecart attacks with zero false positives. Every tool ships ATT&CK mappings, signed evidence and the benchmark that proves it."
-    },
-    "systems": {
-      "headline": "Endpoints diagnosed, hardened and scripted.",
-      "pitch": "Wayne Enterprises Diagnostic scores Windows endpoint health over CIM/WMI, Defender, BitLocker and firewall state; Argus explains Linux change through dpkg, rpm and systemd. Adjudicator automates Microsoft 365 evidence collection with PowerShell and Pester."
-    },
-    "networking": {
-      "headline": "Networks explained from the packet up.",
-      "pitch": "WhyFi is a Rust + Tauri Windows app that diagnoses DNS, gateway and interface faults with evidence instead of guesses. Firedoor tests Kubernetes NetworkPolicy boundaries with Calico, and Snare runs its own authoritative DNS listener to catch exfiltration."
+      "headline": "Security tooling, built and then measured against the incumbents.",
+      "pitch": "File integrity monitoring, web-skimmer detection, supply-chain scanning, Entra ID attack paths and AI-agent defense. Each one is evaluated against an existing tool, a public dataset or a live lab, with detection rules for Sentinel, Splunk, Elastic and Sigma."
     },
     "software": {
-      "headline": "Full-stack, native and CLI — in seven languages.",
-      "pitch": "Production code in Python, Go, TypeScript, Rust, Swift, Kotlin and C# — from a FastAPI + Next.js SOC platform (Case Zero) to native iOS (HopOps) and Android (Where's the Mini) apps. Blink alone carries 1,052 tests; Adjudicator 545 API tests."
+      "headline": "Tested, released software in six languages.",
+      "pitch": "CLIs, web platforms and native desktop and mobile apps in Python, Go, TypeScript, Rust, Swift and Kotlin, backed by CI, large test suites and tagged releases."
+    },
+    "networking": {
+      "headline": "Network and systems faults, diagnosed from the evidence.",
+      "pitch": "Windows network diagnostics that locate the fault or say it is inconclusive, a Kubernetes lab that tests whether NetworkPolicies block what they claim to, and PowerShell endpoint health checks."
     },
     "cloud": {
-      "headline": "Azure, Kubernetes and pipelines that ship themselves.",
-      "pitch": "Fang & Scale turns Entra ID and Azure RBAC attack paths into tested contracts — 11 critical findings to 0 on a live tenant, Sigstore-signed. Gatehouse deploys with Bicep + Logic Apps into Sentinel; Lockbox runs on S3 and DynamoDB; Case Zero on Vercel, Render and Neon."
+      "headline": "Infrastructure as code, and pipelines that run unattended.",
+      "pitch": "Azure and Entra ID attack-path testing in a live lab, Kubernetes labs, serverless AWS, Bicep and Terraform, and daily GitHub Actions pipelines with tests, hashed releases and provenance."
     },
     "ai": {
-      "headline": "Building with AI agents — and defending them.",
-      "pitch": "Gatehouse is an MCP security proxy that stopped 8 of 8 cross-server exfiltration chains at 0.9% false positives, ahead of four rival gateways. Snare plants decoy tools and honey credentials for hijacked agents, validated with pre-registered experiments on Claude models."
+      "headline": "Building with LLM agents, and securing them.",
+      "pitch": "An MCP security proxy, decoy tools that catch hijacked agents, AI red-team probes and scanning for risky agent configs, evaluated on held-out attacks and public benchmarks such as AgentDojo and MCPTox."
     },
     "data": {
-      "headline": "Daily, verified pipelines from raw feeds to answers.",
-      "pitch": "Exploit Atlas is a daily DuckDB + dbt pipeline over nine sources (CISA KEV, NVD, EPSS, OSV…) with a public, scored forecast record and a React front end. Snare and Bomb Squad ship statistically evaluated benchmarks with confidence intervals."
+      "headline": "Daily pipelines with verified outputs.",
+      "pitch": "Exploit Atlas runs an unattended daily pipeline over public vulnerability feeds, with dbt data tests, hashed releases and an out-of-time forecast evaluated against EPSS."
     }
   },
   "stats": {
@@ -105,70 +120,6 @@
     "contributions": 2343,
     "activeLast30": 14,
     "languages": 19
-  },
-  "domainStats": {
-    "security": {
-      "share": 0.252,
-      "projects": 15,
-      "top": [
-        "bomb-squad",
-        "fang-and-scale",
-        "gatehouse"
-      ]
-    },
-    "systems": {
-      "share": 0.098,
-      "projects": 6,
-      "top": [
-        "adjudicator",
-        "argus",
-        "fang-and-scale"
-      ]
-    },
-    "networking": {
-      "share": 0.078,
-      "projects": 4,
-      "top": [
-        "whyfi",
-        "firedoor",
-        "snare"
-      ]
-    },
-    "software": {
-      "share": 0.268,
-      "projects": 19,
-      "top": [
-        "case-zero",
-        "bomb-squad",
-        "gatehouse"
-      ]
-    },
-    "cloud": {
-      "share": 0.135,
-      "projects": 8,
-      "top": [
-        "fang-and-scale",
-        "firedoor",
-        "case-zero"
-      ]
-    },
-    "ai": {
-      "share": 0.072,
-      "projects": 3,
-      "top": [
-        "gatehouse",
-        "snare",
-        "jackal"
-      ]
-    },
-    "data": {
-      "share": 0.096,
-      "projects": 2,
-      "top": [
-        "exploit-atlas",
-        "snare"
-      ]
-    }
   },
   "skills": [
     {
@@ -1484,1590 +1435,6 @@
       "weight": 0.001
     }
   ],
-  "contributions": [
-    [
-      "2025-11-30",
-      0
-    ],
-    [
-      "2025-12-01",
-      0
-    ],
-    [
-      "2025-12-02",
-      0
-    ],
-    [
-      "2025-12-03",
-      0
-    ],
-    [
-      "2025-12-04",
-      0
-    ],
-    [
-      "2025-12-05",
-      0
-    ],
-    [
-      "2025-12-06",
-      0
-    ],
-    [
-      "2025-12-07",
-      0
-    ],
-    [
-      "2025-12-08",
-      0
-    ],
-    [
-      "2025-12-09",
-      0
-    ],
-    [
-      "2025-12-10",
-      0
-    ],
-    [
-      "2025-12-11",
-      0
-    ],
-    [
-      "2025-12-12",
-      0
-    ],
-    [
-      "2025-12-13",
-      0
-    ],
-    [
-      "2025-12-14",
-      0
-    ],
-    [
-      "2025-12-15",
-      0
-    ],
-    [
-      "2025-12-16",
-      0
-    ],
-    [
-      "2025-12-17",
-      0
-    ],
-    [
-      "2025-12-18",
-      0
-    ],
-    [
-      "2025-12-19",
-      0
-    ],
-    [
-      "2025-12-20",
-      0
-    ],
-    [
-      "2025-12-21",
-      0
-    ],
-    [
-      "2025-12-22",
-      0
-    ],
-    [
-      "2025-12-23",
-      0
-    ],
-    [
-      "2025-12-24",
-      0
-    ],
-    [
-      "2025-12-25",
-      0
-    ],
-    [
-      "2025-12-26",
-      0
-    ],
-    [
-      "2025-12-27",
-      0
-    ],
-    [
-      "2025-12-28",
-      0
-    ],
-    [
-      "2025-12-29",
-      0
-    ],
-    [
-      "2025-12-30",
-      0
-    ],
-    [
-      "2025-12-31",
-      0
-    ],
-    [
-      "2026-01-01",
-      0
-    ],
-    [
-      "2026-01-02",
-      0
-    ],
-    [
-      "2026-01-03",
-      0
-    ],
-    [
-      "2026-01-04",
-      0
-    ],
-    [
-      "2026-01-05",
-      0
-    ],
-    [
-      "2026-01-06",
-      0
-    ],
-    [
-      "2026-01-07",
-      0
-    ],
-    [
-      "2026-01-08",
-      0
-    ],
-    [
-      "2026-01-09",
-      0
-    ],
-    [
-      "2026-01-10",
-      0
-    ],
-    [
-      "2026-01-11",
-      0
-    ],
-    [
-      "2026-01-12",
-      0
-    ],
-    [
-      "2026-01-13",
-      0
-    ],
-    [
-      "2026-01-14",
-      0
-    ],
-    [
-      "2026-01-15",
-      0
-    ],
-    [
-      "2026-01-16",
-      0
-    ],
-    [
-      "2026-01-17",
-      0
-    ],
-    [
-      "2026-01-18",
-      0
-    ],
-    [
-      "2026-01-19",
-      0
-    ],
-    [
-      "2026-01-20",
-      0
-    ],
-    [
-      "2026-01-21",
-      0
-    ],
-    [
-      "2026-01-22",
-      0
-    ],
-    [
-      "2026-01-23",
-      0
-    ],
-    [
-      "2026-01-24",
-      0
-    ],
-    [
-      "2026-01-25",
-      0
-    ],
-    [
-      "2026-01-26",
-      0
-    ],
-    [
-      "2026-01-27",
-      4
-    ],
-    [
-      "2026-01-28",
-      0
-    ],
-    [
-      "2026-01-29",
-      0
-    ],
-    [
-      "2026-01-30",
-      0
-    ],
-    [
-      "2026-01-31",
-      0
-    ],
-    [
-      "2026-02-01",
-      0
-    ],
-    [
-      "2026-02-02",
-      0
-    ],
-    [
-      "2026-02-03",
-      0
-    ],
-    [
-      "2026-02-04",
-      0
-    ],
-    [
-      "2026-02-05",
-      0
-    ],
-    [
-      "2026-02-06",
-      0
-    ],
-    [
-      "2026-02-07",
-      0
-    ],
-    [
-      "2026-02-08",
-      3
-    ],
-    [
-      "2026-02-09",
-      0
-    ],
-    [
-      "2026-02-10",
-      0
-    ],
-    [
-      "2026-02-11",
-      0
-    ],
-    [
-      "2026-02-12",
-      0
-    ],
-    [
-      "2026-02-13",
-      1
-    ],
-    [
-      "2026-02-14",
-      0
-    ],
-    [
-      "2026-02-15",
-      0
-    ],
-    [
-      "2026-02-16",
-      0
-    ],
-    [
-      "2026-02-17",
-      0
-    ],
-    [
-      "2026-02-18",
-      0
-    ],
-    [
-      "2026-02-19",
-      0
-    ],
-    [
-      "2026-02-20",
-      0
-    ],
-    [
-      "2026-02-21",
-      0
-    ],
-    [
-      "2026-02-22",
-      0
-    ],
-    [
-      "2026-02-23",
-      0
-    ],
-    [
-      "2026-02-24",
-      0
-    ],
-    [
-      "2026-02-25",
-      0
-    ],
-    [
-      "2026-02-26",
-      0
-    ],
-    [
-      "2026-02-27",
-      0
-    ],
-    [
-      "2026-02-28",
-      0
-    ],
-    [
-      "2026-03-01",
-      0
-    ],
-    [
-      "2026-03-02",
-      0
-    ],
-    [
-      "2026-03-03",
-      13
-    ],
-    [
-      "2026-03-04",
-      0
-    ],
-    [
-      "2026-03-05",
-      0
-    ],
-    [
-      "2026-03-06",
-      0
-    ],
-    [
-      "2026-03-07",
-      0
-    ],
-    [
-      "2026-03-08",
-      0
-    ],
-    [
-      "2026-03-09",
-      0
-    ],
-    [
-      "2026-03-10",
-      0
-    ],
-    [
-      "2026-03-11",
-      0
-    ],
-    [
-      "2026-03-12",
-      0
-    ],
-    [
-      "2026-03-13",
-      0
-    ],
-    [
-      "2026-03-14",
-      0
-    ],
-    [
-      "2026-03-15",
-      0
-    ],
-    [
-      "2026-03-16",
-      2
-    ],
-    [
-      "2026-03-17",
-      0
-    ],
-    [
-      "2026-03-18",
-      0
-    ],
-    [
-      "2026-03-19",
-      0
-    ],
-    [
-      "2026-03-20",
-      0
-    ],
-    [
-      "2026-03-21",
-      0
-    ],
-    [
-      "2026-03-22",
-      0
-    ],
-    [
-      "2026-03-23",
-      0
-    ],
-    [
-      "2026-03-24",
-      0
-    ],
-    [
-      "2026-03-25",
-      0
-    ],
-    [
-      "2026-03-26",
-      0
-    ],
-    [
-      "2026-03-27",
-      7
-    ],
-    [
-      "2026-03-28",
-      0
-    ],
-    [
-      "2026-03-29",
-      17
-    ],
-    [
-      "2026-03-30",
-      2
-    ],
-    [
-      "2026-03-31",
-      0
-    ],
-    [
-      "2026-04-01",
-      2
-    ],
-    [
-      "2026-04-02",
-      0
-    ],
-    [
-      "2026-04-03",
-      0
-    ],
-    [
-      "2026-04-04",
-      0
-    ],
-    [
-      "2026-04-05",
-      1
-    ],
-    [
-      "2026-04-06",
-      0
-    ],
-    [
-      "2026-04-07",
-      0
-    ],
-    [
-      "2026-04-08",
-      0
-    ],
-    [
-      "2026-04-09",
-      0
-    ],
-    [
-      "2026-04-10",
-      1
-    ],
-    [
-      "2026-04-11",
-      2
-    ],
-    [
-      "2026-04-12",
-      0
-    ],
-    [
-      "2026-04-13",
-      0
-    ],
-    [
-      "2026-04-14",
-      0
-    ],
-    [
-      "2026-04-15",
-      0
-    ],
-    [
-      "2026-04-16",
-      0
-    ],
-    [
-      "2026-04-17",
-      0
-    ],
-    [
-      "2026-04-18",
-      0
-    ],
-    [
-      "2026-04-19",
-      0
-    ],
-    [
-      "2026-04-20",
-      0
-    ],
-    [
-      "2026-04-21",
-      0
-    ],
-    [
-      "2026-04-22",
-      0
-    ],
-    [
-      "2026-04-23",
-      0
-    ],
-    [
-      "2026-04-24",
-      0
-    ],
-    [
-      "2026-04-25",
-      0
-    ],
-    [
-      "2026-04-26",
-      0
-    ],
-    [
-      "2026-04-27",
-      0
-    ],
-    [
-      "2026-04-28",
-      0
-    ],
-    [
-      "2026-04-29",
-      0
-    ],
-    [
-      "2026-04-30",
-      0
-    ],
-    [
-      "2026-05-01",
-      0
-    ],
-    [
-      "2026-05-02",
-      0
-    ],
-    [
-      "2026-05-03",
-      0
-    ],
-    [
-      "2026-05-04",
-      0
-    ],
-    [
-      "2026-05-05",
-      0
-    ],
-    [
-      "2026-05-06",
-      0
-    ],
-    [
-      "2026-05-07",
-      0
-    ],
-    [
-      "2026-05-08",
-      0
-    ],
-    [
-      "2026-05-09",
-      0
-    ],
-    [
-      "2026-05-10",
-      0
-    ],
-    [
-      "2026-05-11",
-      0
-    ],
-    [
-      "2026-05-12",
-      0
-    ],
-    [
-      "2026-05-13",
-      0
-    ],
-    [
-      "2026-05-14",
-      0
-    ],
-    [
-      "2026-05-15",
-      0
-    ],
-    [
-      "2026-05-16",
-      0
-    ],
-    [
-      "2026-05-17",
-      0
-    ],
-    [
-      "2026-05-18",
-      0
-    ],
-    [
-      "2026-05-19",
-      0
-    ],
-    [
-      "2026-05-20",
-      0
-    ],
-    [
-      "2026-05-21",
-      0
-    ],
-    [
-      "2026-05-22",
-      0
-    ],
-    [
-      "2026-05-23",
-      0
-    ],
-    [
-      "2026-05-24",
-      0
-    ],
-    [
-      "2026-05-25",
-      0
-    ],
-    [
-      "2026-05-26",
-      0
-    ],
-    [
-      "2026-05-27",
-      0
-    ],
-    [
-      "2026-05-28",
-      0
-    ],
-    [
-      "2026-05-29",
-      0
-    ],
-    [
-      "2026-05-30",
-      0
-    ],
-    [
-      "2026-05-31",
-      0
-    ],
-    [
-      "2026-06-01",
-      0
-    ],
-    [
-      "2026-06-02",
-      0
-    ],
-    [
-      "2026-06-03",
-      0
-    ],
-    [
-      "2026-06-04",
-      0
-    ],
-    [
-      "2026-06-05",
-      0
-    ],
-    [
-      "2026-06-06",
-      0
-    ],
-    [
-      "2026-06-07",
-      0
-    ],
-    [
-      "2026-06-08",
-      0
-    ],
-    [
-      "2026-06-09",
-      0
-    ],
-    [
-      "2026-06-10",
-      0
-    ],
-    [
-      "2026-06-11",
-      0
-    ],
-    [
-      "2026-06-12",
-      0
-    ],
-    [
-      "2026-06-13",
-      0
-    ],
-    [
-      "2026-06-14",
-      0
-    ],
-    [
-      "2026-06-15",
-      0
-    ],
-    [
-      "2026-06-16",
-      0
-    ],
-    [
-      "2026-06-17",
-      0
-    ],
-    [
-      "2026-06-18",
-      0
-    ],
-    [
-      "2026-06-19",
-      0
-    ],
-    [
-      "2026-06-20",
-      0
-    ],
-    [
-      "2026-06-21",
-      0
-    ],
-    [
-      "2026-06-22",
-      0
-    ],
-    [
-      "2026-06-23",
-      0
-    ],
-    [
-      "2026-06-24",
-      0
-    ],
-    [
-      "2026-06-25",
-      0
-    ],
-    [
-      "2026-06-26",
-      0
-    ],
-    [
-      "2026-06-27",
-      0
-    ],
-    [
-      "2026-06-28",
-      0
-    ],
-    [
-      "2026-06-29",
-      0
-    ],
-    [
-      "2026-06-30",
-      0
-    ],
-    [
-      "2026-07-01",
-      0
-    ],
-    [
-      "2026-07-02",
-      0
-    ],
-    [
-      "2026-07-03",
-      0
-    ],
-    [
-      "2026-07-04",
-      0
-    ],
-    [
-      "2026-07-05",
-      0
-    ],
-    [
-      "2026-07-06",
-      0
-    ],
-    [
-      "2026-07-07",
-      0
-    ],
-    [
-      "2026-07-08",
-      0
-    ],
-    [
-      "2026-07-09",
-      0
-    ],
-    [
-      "2026-07-10",
-      0
-    ],
-    [
-      "2026-07-11",
-      0
-    ],
-    [
-      "2026-07-12",
-      0
-    ],
-    [
-      "2026-07-13",
-      0
-    ],
-    [
-      "2026-07-14",
-      0
-    ],
-    [
-      "2026-07-15",
-      0
-    ],
-    [
-      "2026-07-16",
-      0
-    ],
-    [
-      "2026-07-17",
-      0
-    ],
-    [
-      "2026-07-18",
-      0
-    ],
-    [
-      "2026-07-19",
-      0
-    ],
-    [
-      "2026-07-20",
-      0
-    ],
-    [
-      "2026-07-21",
-      0
-    ],
-    [
-      "2026-07-22",
-      0
-    ],
-    [
-      "2026-07-23",
-      0
-    ],
-    [
-      "2026-07-24",
-      0
-    ],
-    [
-      "2026-07-25",
-      0
-    ],
-    [
-      "2026-07-26",
-      0
-    ],
-    [
-      "2026-07-27",
-      0
-    ],
-    [
-      "2026-07-28",
-      0
-    ],
-    [
-      "2026-07-29",
-      0
-    ],
-    [
-      "2026-07-30",
-      0
-    ],
-    [
-      "2026-07-31",
-      0
-    ],
-    [
-      "2026-08-01",
-      0
-    ],
-    [
-      "2026-08-02",
-      0
-    ],
-    [
-      "2026-08-03",
-      0
-    ],
-    [
-      "2026-08-04",
-      0
-    ],
-    [
-      "2026-08-05",
-      0
-    ],
-    [
-      "2026-08-06",
-      0
-    ],
-    [
-      "2026-08-07",
-      0
-    ],
-    [
-      "2026-08-08",
-      0
-    ],
-    [
-      "2026-08-09",
-      0
-    ],
-    [
-      "2026-08-10",
-      0
-    ],
-    [
-      "2026-08-11",
-      0
-    ],
-    [
-      "2026-08-12",
-      0
-    ],
-    [
-      "2026-08-13",
-      0
-    ],
-    [
-      "2026-08-14",
-      0
-    ],
-    [
-      "2026-08-15",
-      36
-    ],
-    [
-      "2026-08-16",
-      31
-    ],
-    [
-      "2026-08-17",
-      7
-    ],
-    [
-      "2026-08-18",
-      3
-    ],
-    [
-      "2026-08-19",
-      0
-    ],
-    [
-      "2026-08-20",
-      0
-    ],
-    [
-      "2026-08-21",
-      0
-    ],
-    [
-      "2026-08-22",
-      6
-    ],
-    [
-      "2026-08-23",
-      3
-    ],
-    [
-      "2026-08-24",
-      0
-    ],
-    [
-      "2026-08-25",
-      0
-    ],
-    [
-      "2026-08-26",
-      0
-    ],
-    [
-      "2026-08-27",
-      0
-    ],
-    [
-      "2026-08-28",
-      0
-    ],
-    [
-      "2026-08-29",
-      0
-    ],
-    [
-      "2026-08-30",
-      0
-    ],
-    [
-      "2026-08-31",
-      0
-    ],
-    [
-      "2026-09-01",
-      0
-    ],
-    [
-      "2026-09-02",
-      0
-    ],
-    [
-      "2026-09-03",
-      0
-    ],
-    [
-      "2026-09-04",
-      0
-    ],
-    [
-      "2026-09-05",
-      0
-    ],
-    [
-      "2026-09-06",
-      0
-    ],
-    [
-      "2026-09-07",
-      0
-    ],
-    [
-      "2026-09-08",
-      0
-    ],
-    [
-      "2026-09-09",
-      0
-    ],
-    [
-      "2026-09-10",
-      0
-    ],
-    [
-      "2026-09-11",
-      0
-    ],
-    [
-      "2026-09-12",
-      0
-    ],
-    [
-      "2026-09-13",
-      31
-    ],
-    [
-      "2026-09-14",
-      4
-    ],
-    [
-      "2026-09-15",
-      0
-    ],
-    [
-      "2026-09-16",
-      2
-    ],
-    [
-      "2026-09-17",
-      0
-    ],
-    [
-      "2026-09-18",
-      0
-    ],
-    [
-      "2026-09-19",
-      0
-    ],
-    [
-      "2026-09-20",
-      0
-    ],
-    [
-      "2026-09-21",
-      0
-    ],
-    [
-      "2026-09-22",
-      0
-    ],
-    [
-      "2026-09-23",
-      0
-    ],
-    [
-      "2026-09-24",
-      1
-    ],
-    [
-      "2026-09-25",
-      24
-    ],
-    [
-      "2026-09-26",
-      4
-    ],
-    [
-      "2026-09-27",
-      24
-    ],
-    [
-      "2026-09-28",
-      3
-    ],
-    [
-      "2026-09-29",
-      10
-    ],
-    [
-      "2026-09-30",
-      0
-    ],
-    [
-      "2026-10-01",
-      0
-    ],
-    [
-      "2026-10-02",
-      0
-    ],
-    [
-      "2026-10-03",
-      0
-    ],
-    [
-      "2026-10-04",
-      0
-    ],
-    [
-      "2026-10-05",
-      0
-    ],
-    [
-      "2026-10-06",
-      0
-    ],
-    [
-      "2026-10-07",
-      0
-    ],
-    [
-      "2026-10-08",
-      5
-    ],
-    [
-      "2026-10-09",
-      0
-    ],
-    [
-      "2026-10-10",
-      0
-    ],
-    [
-      "2026-10-11",
-      0
-    ],
-    [
-      "2026-10-12",
-      0
-    ],
-    [
-      "2026-10-13",
-      6
-    ],
-    [
-      "2026-10-14",
-      0
-    ],
-    [
-      "2026-10-15",
-      0
-    ],
-    [
-      "2026-10-16",
-      1
-    ],
-    [
-      "2026-10-17",
-      50
-    ],
-    [
-      "2026-10-18",
-      2
-    ],
-    [
-      "2026-10-19",
-      0
-    ],
-    [
-      "2026-10-20",
-      0
-    ],
-    [
-      "2026-10-21",
-      3
-    ],
-    [
-      "2026-10-22",
-      7
-    ],
-    [
-      "2026-10-23",
-      0
-    ],
-    [
-      "2026-10-24",
-      0
-    ],
-    [
-      "2026-10-25",
-      0
-    ],
-    [
-      "2026-10-26",
-      0
-    ],
-    [
-      "2026-10-27",
-      13
-    ],
-    [
-      "2026-10-28",
-      7
-    ],
-    [
-      "2026-10-29",
-      0
-    ],
-    [
-      "2026-10-30",
-      0
-    ],
-    [
-      "2026-10-31",
-      6
-    ],
-    [
-      "2026-11-01",
-      0
-    ],
-    [
-      "2026-11-02",
-      24
-    ],
-    [
-      "2026-11-03",
-      25
-    ],
-    [
-      "2026-11-04",
-      25
-    ],
-    [
-      "2026-11-05",
-      15
-    ],
-    [
-      "2026-11-06",
-      17
-    ],
-    [
-      "2026-11-07",
-      60
-    ],
-    [
-      "2026-11-08",
-      41
-    ],
-    [
-      "2026-11-09",
-      40
-    ],
-    [
-      "2026-11-10",
-      18
-    ],
-    [
-      "2026-11-11",
-      44
-    ],
-    [
-      "2026-11-12",
-      44
-    ],
-    [
-      "2026-11-13",
-      59
-    ],
-    [
-      "2026-11-14",
-      46
-    ],
-    [
-      "2026-11-15",
-      43
-    ],
-    [
-      "2026-11-16",
-      28
-    ],
-    [
-      "2026-11-17",
-      26
-    ],
-    [
-      "2026-11-18",
-      60
-    ],
-    [
-      "2026-11-19",
-      15
-    ],
-    [
-      "2026-11-20",
-      46
-    ],
-    [
-      "2026-11-21",
-      31
-    ],
-    [
-      "2026-11-22",
-      42
-    ],
-    [
-      "2026-11-23",
-      9
-    ],
-    [
-      "2026-11-24",
-      54
-    ],
-    [
-      "2026-11-25",
-      135
-    ],
-    [
-      "2026-11-26",
-      324
-    ],
-    [
-      "2026-11-27",
-      349
-    ],
-    [
-      "2026-11-28",
-      185
-    ],
-    [
-      "2026-11-29",
-      123
-    ],
-    [
-      "2026-11-30",
-      70
-    ],
-    [
-      "2026-12-01",
-      1
-    ]
-  ],
-  "feed": [
-    {
-      "date": "2026-11-30T19:58:21Z",
-      "message": "ci: keep the ci badge honest (finish main runs, macOS in its own work…",
-      "url": "https://github.com/danielguillaumont/argus/commit/daa69e290910eb07adf68125ed83b4188a4c0db4",
-      "repo": "argus",
-      "title": "Argus",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T19:11:11Z",
-      "message": "Showcase site: demo-first project page, brand identity, docs under /d…",
-      "url": "https://github.com/danielguillaumont/blink/commit/47f532cafacf3eb49ffe11bcc4fcf6e8fa5eedec",
-      "repo": "blink",
-      "title": "Blink",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T18:49:49Z",
-      "message": "Release v1.1.1: Brand and live demo (#52)",
-      "url": "https://github.com/danielguillaumont/adjudicator/commit/aa12a60192a194d6b71d3adf6706a661b06bf046",
-      "repo": "adjudicator",
-      "title": "Adjudicator",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T18:38:59Z",
-      "message": "Fix two CodeQL alerts in the site build and tests (#51)",
-      "url": "https://github.com/danielguillaumont/adjudicator/commit/2b9b5ef4eab20d10ce779a5b338781a9ed8c6bdf",
-      "repo": "adjudicator",
-      "title": "Adjudicator",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T18:29:34Z",
-      "message": "Phase 12B: Brand, live site and launch polish (#50)",
-      "url": "https://github.com/danielguillaumont/adjudicator/commit/5dfeaa8738b79298313d9f9cb831682af7e3b828",
-      "repo": "adjudicator",
-      "title": "Adjudicator",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T17:48:52Z",
-      "message": "ci: run the AIDE head-to-head on main and nightly, not on PRs (#22)",
-      "url": "https://github.com/danielguillaumont/argus/commit/3e93f2d4c3785f24175d2555ffbe01c59a01a768",
-      "repo": "argus",
-      "title": "Argus",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T17:37:59Z",
-      "message": "ci: cap the bench job at 60 minutes (#21)",
-      "url": "https://github.com/danielguillaumont/argus/commit/8ff2c1c99f3fb8c348ef1de190334b7dfde06e4b",
-      "repo": "argus",
-      "title": "Argus",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T17:30:33Z",
-      "message": "Merge pull request #72 from danielguillaumont/docs/social-preview",
-      "url": "https://github.com/danielguillaumont/bomb-squad/commit/6a62d0b4e84dca6668ce725178a551243f44d7a5",
-      "repo": "bomb-squad",
-      "title": "Bomb Squad",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T17:13:12Z",
-      "message": "Social preview card and og:image (#51)",
-      "url": "https://github.com/danielguillaumont/snare/commit/da7e82d6b2b757dace93cdc89072efbdd0f9ffd5",
-      "repo": "snare",
-      "title": "Snare",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T17:08:11Z",
-      "message": "docs: add a social preview image and link-preview tags to the site",
-      "url": "https://github.com/danielguillaumont/bomb-squad/commit/963be455f8576051db9ea6c9dce2fcd64e013071",
-      "repo": "bomb-squad",
-      "title": "Bomb Squad",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T16:59:03Z",
-      "message": "docs: progress after the v1.1.0 release (#49)",
-      "url": "https://github.com/danielguillaumont/adjudicator/commit/364b6da090174fd46153d2696b3ecf510089f010",
-      "repo": "adjudicator",
-      "title": "Adjudicator",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T16:58:49Z",
-      "message": "docs: branded share card for link previews (#20)",
-      "url": "https://github.com/danielguillaumont/argus/commit/f997234dd98056e251a021f80bb7226a4ea9657c",
-      "repo": "argus",
-      "title": "Argus",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T16:54:05Z",
-      "message": "Release v1.1.0: Excommunicado (#48)",
-      "url": "https://github.com/danielguillaumont/adjudicator/commit/b005441f4cc44ca2f08d96e391056343646d6dd8",
-      "repo": "adjudicator",
-      "title": "Adjudicator",
-      "domain": "security"
-    },
-    {
-      "date": "2026-11-30T16:33:54Z",
-      "message": "Phase 12: Continuous collection and alerts (#47)",
-      "url": "https://github.com/danielguillaumont/adjudicator/commit/d76804c9103f03b28a56db4eab47074d211d2620",
-      "repo": "adjudicator",
-      "title": "Adjudicator",
-      "domain": "security"
-    }
-  ],
   "projects": [
     {
       "slug": "argus",
@@ -3075,15 +1442,52 @@
       "title": "Argus",
       "tagline": "File integrity monitor that ranks which changes are an attack, not just what changed",
       "summary": "Argus hashes a directory tree into an HMAC-sealed (optionally SSH-signed) baseline, then triages every change by severity with MITRE ATT&CK IDs: web shells, timestomping, backdating, log rewrites and persistence paths rise to the top. It asks dpkg, rpm, pip and git why a file changed, so package upgrades are explained instead of flooding the report. It is pure standard-library Python with zero dependencies, and it was benchmarked head-to-head against AIDE on a real Ubuntu filesystem.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "File integrity monitors such as AIDE and Tripwire report changes as a flat list, so after a package upgrade an attack sits among hundreds of routine changes. A baseline kept as a plain file can also be edited by the attacker to match.",
+      "approach": "Argus seals each baseline with HMAC-SHA256 and, optionally, an SSH signature, then triages every change with content signatures, ctime-versus-mtime checks for timestomping and backdating, and log-rewrite detection, tagging each finding with an ATT&CK technique. Before ranking a change it asks dpkg, rpm, pip and git whether a trusted manifest explains it, and it appends every check to a hash-chained journal. It is pure Python standard library with no dependencies, using inotify through ctypes for real-time watch mode on Linux.",
+      "outcome": "In a head-to-head with AIDE 0.18.6 on Ubuntu 24.04.5, both tools found 3 of 3 planted attacks, but Argus ranked them #2, #1 and #4 against AIDE's #221, #260 and #50, and finished the check in 18.4 s against 215.4 s. On a synthetic churn corpus it detects 16 of 16 inert attacks at high or worse, with 1 of 163 benign changes flagged high.",
       "highlights": [
         "Head-to-head vs AIDE 0.18.6 on Ubuntu 24.04: attacks ranked #1, #2 and #4 (AIDE: #50, #221, #260), check time 18.4 s vs 215.4 s",
         "16/16 inert attacks detected at high or worse in a synthetic churn corpus; 1 of 163 benign changes flagged high",
         "Real-time watch mode via inotify through ctypes: median 0.142 s to alert",
         "Output in SARIF 2.1.0, Elastic ECS, ArcSight CEF, six Sigma rules, and auditor evidence packs mapped to PCI DSS 4.0.1, NIST 800-53, SOC 2 and HIPAA",
         "About 90 tests on Linux, macOS and Windows across Python 3.10 to 3.13, 85% branch-coverage gate, dpkg/rpm end-to-end tests in containers"
+      ],
+      "results": [
+        {
+          "value": "#4",
+          "label": "worst rank of 3 planted attacks",
+          "baseline": {
+            "value": "#260",
+            "label": "AIDE 0.18.6"
+          },
+          "bar": {
+            "ours": 4,
+            "base": 260,
+            "better": "lower"
+          },
+          "source": "Head-to-head on Ubuntu 24.04.5, 3 planted attacks, stock AIDE config"
+        },
+        {
+          "value": "18.4 s",
+          "label": "check time",
+          "baseline": {
+            "value": "215.4 s",
+            "label": "AIDE 0.18.6"
+          },
+          "bar": {
+            "ours": 18.4,
+            "base": 215.4,
+            "better": "lower"
+          },
+          "source": "Same Ubuntu 24.04.5 filesystem after apt-get install nginx"
+        },
+        {
+          "value": "16/16",
+          "label": "inert attacks detected at high or worse",
+          "baseline": null,
+          "bar": null,
+          "source": "Synthetic web-host churn corpus, bench/run.py, rerun in CI"
+        }
       ],
       "kind": "tool",
       "status": "active",
@@ -3092,6 +1496,14 @@
         "systems": 0.7,
         "networking": 0.05,
         "software": 0.65,
+        "cloud": 0.1,
+        "ai": 0,
+        "data": 0.1
+      },
+      "roles": {
+        "security": 0.9,
+        "software": 0.65,
+        "networking": 0.7,
         "cloud": 0.1,
         "ai": 0,
         "data": 0.1
@@ -3160,7 +1572,7 @@
         }
       ],
       "featured": true,
-      "featuredRank": 2,
+      "featuredRank": 1,
       "url": "https://github.com/danielguillaumont/argus",
       "homepage": "https://danielguillaumont.github.io/argus/",
       "socialImage": "https://repository-images.githubusercontent.com/1476769133/3485417d-3287-4890-b51b-a69b1d08ac54",
@@ -3282,15 +1694,38 @@
       "title": "Blink",
       "tagline": "Catches Magecart skimmers by typing a canary card into your checkout and tracing it out",
       "summary": "Blink is a self-hosted monitor for e-commerce payment pages: it loads the checkout in headless Chromium, inventories and hashes every script, checks CSP and headers, and alerts when anything changes. Its standout technique is canary data-flow tracing: a Luhn-valid test card is typed into the form and detected leaving the page even through base64, hex, URL-encoding or WebSockets. Every run lands in an ed25519-signed, hash-chained ledger that produces evidence for PCI DSS 6.4.3 and 11.6.1.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "Magecart-style skimmers hide in a checkout page’s scripts and send card data to an origin the page has never talked to. PCI DSS 6.4.3 and 11.6.1 require merchants to manage those scripts and detect tampering, with evidence an assessor can check.",
+      "approach": "Blink loads the checkout in headless Chromium through Playwright, inventories and hashes every script, and checks headers, CSP, the payment form and network destinations against an approved inventory. On each run it types a Luhn-valid canary card from a reserved test range into the form and traces it out of the page through base64, hex, URL encoding and WebSockets. Every run, approval and decision goes into a hash-chained, Ed25519-signed ledger that verifies offline.",
+      "outcome": "The evaluation harness detects 85 of 85 lab attacks with 0 of 10 false positives and a median time to detect of 5.8 s. On an unmodified WordPress + WooCommerce store, 12 of 12 tamper scans were detected and 0 of 3 clean scans flagged. The suite has 1,052 tests at 93.7% statement and branch coverage.",
       "highlights": [
         "85/85 lab attacks detected with 0/10 false positives; median time to detect 5.8 s",
         "Validated on an unmodified WordPress + WooCommerce store: 12/12 tamper scans detected, 0/3 clean scans flagged",
         "1,052 tests (pytest and Hypothesis) at 93.7% statement and branch coverage",
         "Release pipeline ships a CycloneDX SBOM, a non-root GHCR image with build provenance, and PyPI Trusted Publishing via OIDC",
         "12 ADRs, a threat model, and a 40-finding self-review (36 fixed with tests)"
+      ],
+      "results": [
+        {
+          "value": "85/85",
+          "label": "lab attacks detected",
+          "baseline": null,
+          "bar": null,
+          "source": "Evaluation harness, every lab scenario × 2 profiles, 5 runs"
+        },
+        {
+          "value": "0/10",
+          "label": "false positives on clean lab scans",
+          "baseline": null,
+          "bar": null,
+          "source": "Evaluation harness, hand-tuned target, 2026-11-30"
+        },
+        {
+          "value": "12/12",
+          "label": "tamper scans detected on a real store",
+          "baseline": null,
+          "bar": null,
+          "source": "Unmodified WordPress 7.1 + WooCommerce 11.3 on loopback"
+        }
       ],
       "kind": "platform",
       "status": "active",
@@ -3299,6 +1734,14 @@
         "systems": 0.3,
         "networking": 0.35,
         "software": 0.75,
+        "cloud": 0.35,
+        "ai": 0,
+        "data": 0.2
+      },
+      "roles": {
+        "security": 0.9,
+        "software": 0.75,
+        "networking": 0.35,
         "cloud": 0.35,
         "ai": 0,
         "data": 0.2
@@ -3371,7 +1814,7 @@
         }
       ],
       "featured": true,
-      "featuredRank": 4,
+      "featuredRank": 3,
       "url": "https://github.com/danielguillaumont/blink",
       "homepage": "https://danielguillaumont.github.io/blink/",
       "socialImage": "https://repository-images.githubusercontent.com/1469542877/03eacf31-cdb1-4c09-a497-8ff1e749ea9d",
@@ -3533,15 +1976,38 @@
       "title": "Adjudicator",
       "tagline": "Proves Microsoft 365 stayed secure all quarter, in a signed ledger auditors check offline",
       "summary": "Adjudicator turns Maester and ScubaGear scan runs into a signed, hash-chained evidence history and maps it to 513 controls across NIST CSF, CISA SCuBA, CIS, ISO 27001 and SOC 2, with named statuses instead of a score. Its Excommunicado module runs Entra access reviews from Microsoft Graph without an Entra ID P2 licence, writing revocation scripts it never runs itself. The result is an evidence pack an auditor can verify offline with one script.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "Maester and ScubaGear show a Microsoft 365 tenant’s security posture today, but auditors ask about the whole period, and a folder of HTML reports proves nothing. Entra’s built-in access reviews need P2 or ID Governance licences that many small businesses on Business Premium don’t have.",
+      "approach": "Adjudicator imports Maester and ScubaGear runs into an append-only, hash-chained, Ed25519-signed ledger and counts days without a run as unknown, never passing. It maps results to 513 controls across NIST CSF, CISA SCuBA, CIS, ISO 27001 and SOC 2, each with a named status and its reasons rather than a score, and exports an evidence pack with its own verify.py that an auditor runs offline. Personal data is redacted to stable tokens before storage, and Microsoft Graph access is read-only and least-privilege, with certificates or device code.",
+      "outcome": "The sample evidence pack, 28 files and 185 signed ledger entries, verifies end to end in 378 ms (median of 5 on a laptop). At v1.1.1 the repository has 545 API tests run on both SQLite and PostgreSQL in CI, 41 browser end-to-end tests with axe accessibility checks, 82 web unit tests and 17 Pester collector tests.",
       "highlights": [
         "545 API tests run on both SQLite and PostgreSQL in CI, plus 41 browser end-to-end tests with axe accessibility checks",
         "513 framework controls catalogued: NIST CSF 106, SCuBA 109, CIS 144, ISO 27001 93, SOC 2 61",
         "Sample evidence pack (28 files, 185 signed ledger entries) verifies end to end in 378 ms",
         "Ledger is append-only, hash-chained and Ed25519-signed; personal data is redacted to stable tokens before storage",
         "17 Pester tests for the PowerShell 5.1 collectors; least-privilege Graph access with certificates or device code"
+      ],
+      "results": [
+        {
+          "value": "545",
+          "label": "API tests on SQLite and PostgreSQL",
+          "baseline": null,
+          "bar": null,
+          "source": "pytest suite at v1.1.1, run in CI"
+        },
+        {
+          "value": "378 ms",
+          "label": "to verify the sample evidence pack",
+          "baseline": null,
+          "bar": null,
+          "source": "28 files, 185 signed ledger entries, median of 5"
+        },
+        {
+          "value": "513",
+          "label": "framework controls catalogued",
+          "baseline": null,
+          "bar": null,
+          "source": "NIST CSF 106, SCuBA 109, CIS 144, ISO 93, SOC 2 61"
+        }
       ],
       "kind": "platform",
       "status": "active",
@@ -3550,6 +2016,14 @@
         "systems": 0.55,
         "networking": 0,
         "software": 0.75,
+        "cloud": 0.6,
+        "ai": 0,
+        "data": 0.3
+      },
+      "roles": {
+        "security": 0.85,
+        "software": 0.75,
+        "networking": 0.55,
         "cloud": 0.6,
         "ai": 0,
         "data": 0.3
@@ -3781,15 +2255,38 @@
       "title": "Bomb Squad",
       "tagline": "Finds what npm, PyPI, CI and AI-agent configs will run before you run them",
       "summary": "Bomb Squad statically follows every entry point that executes without being asked (install hooks, setup.py, import-time code, workflows, git hooks, AI-agent instruction files and MCP configs) and reports what the reachable code could do, down to the exact source line. It parses JavaScript, Python, shell and PowerShell without ever executing them, diffs package updates straight from the registries, and gates pull requests as a GitHub Action. Its accuracy is benchmarked honestly against GuardDog on a held-out sample, including where it loses.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "npm install, pip install, package imports, CI workflows and AI coding agents’ instruction files all run code before anyone chooses to run it, and most supply-chain attacks rely on that.",
+      "approach": "Bomb Squad finds each entry point (install hooks, setup.py, main modules, workflows, git hooks, agent configs) and follows the code it reaches, parsing JavaScript, TypeScript and shell with tree-sitter, Python with ast, and PowerShell with its own parser in a separate process, without importing or evaluating anything. Each finding reports a capability, such as reading credentials, collecting the environment or decoding and running hidden code, with the exact source line and the path from the entry point. A detonation command runs packages in a throwaway container with fake credentials and a sink-only network, and behaviour the static rules missed becomes new rules.",
+      "outcome": "In a held-out benchmark against GuardDog 3.2.0 on 799 packages, with the protocol fixed before the run, GuardDog found more malicious samples (PyPI at review or high: 83.5% against 70.5%), while Bomb Squad flagged fewer popular PyPI releases at high (4.0% against 9.5%). The two tools miss different packages: either one finds 91.5% of the PyPI malicious samples.",
       "highlights": [
         "49 rules across JS/TS, Python, shell, PowerShell, GitHub Actions and AI-agent files (AGENTS.md, CLAUDE.md, .mcp.json)",
         "Held-out benchmark vs GuardDog 3.2.0 on 799 packages from the DataDog malicious-packages dataset and popular releases, protocol fixed before the run",
         "On npm, 0.5% of popular releases flagged high (1/200); combined with GuardDog, 91.5% of PyPI malicious samples found",
         "Parses with tree-sitter, Python ast and PowerShell's own parser in an isolated process; never imports or evaluates input",
         "Sandbox detonation with fake credentials and a sink-only network; missed behaviour becomes new static rules"
+      ],
+      "results": [
+        {
+          "value": "4.0%",
+          "label": "popular PyPI releases flagged high",
+          "baseline": {
+            "value": "9.5%",
+            "label": "GuardDog 3.2.0"
+          },
+          "bar": {
+            "ours": 4,
+            "base": 9.5,
+            "better": "lower"
+          },
+          "source": "Held-out run, 199 popular PyPI releases, protocol fixed beforehand"
+        },
+        {
+          "value": "91.5%",
+          "label": "PyPI malicious samples found by either tool",
+          "baseline": null,
+          "bar": null,
+          "source": "Bomb Squad or GuardDog, 183 of 200 DataDog samples"
+        }
       ],
       "kind": "tool",
       "status": "active",
@@ -3798,6 +2295,14 @@
         "systems": 0.2,
         "networking": 0.05,
         "software": 0.75,
+        "cloud": 0.2,
+        "ai": 0.3,
+        "data": 0.3
+      },
+      "roles": {
+        "security": 0.95,
+        "software": 0.75,
+        "networking": 0.2,
         "cloud": 0.2,
         "ai": 0.3,
         "data": 0.3
@@ -3862,7 +2367,7 @@
         }
       ],
       "featured": true,
-      "featuredRank": 8,
+      "featuredRank": 7,
       "url": "https://github.com/danielguillaumont/bomb-squad",
       "homepage": "https://danielguillaumont.github.io/bomb-squad/",
       "socialImage": "https://repository-images.githubusercontent.com/1422957307/41f74279-2894-4758-8009-e807f0ee5b47",
@@ -4015,15 +2520,45 @@
       "title": "Snare",
       "tagline": "Decoy tools and honey credentials that alert when a hijacked AI agent touches them",
       "summary": "Snare plants decoy MCP tools, canary documents and HMAC-signed honey credentials where AI agents work, then raises a high-confidence alert (as an OCSF Detection Finding to Splunk, Elastic or Sentinel) when a prompt-injected agent touches one. It is a Go service with HTTP and authoritative-DNS callback listeners, an MCP gateway, multi-tenancy and a durable alert outbox. Every claim is measured in pre-registered experiments against Claude models, with confidence intervals and failed milestones published alongside the wins.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "Prompt injection has no complete fix, and a hijacked agent acts with its own legitimate permissions, so ordinary logs see nothing unusual. Classifier-style defenses guess, and produce noise.",
+      "approach": "Snare plants decoy MCP tools, canary documents and honey credentials where agents work, each with its own HMAC-signed token, so a touch is a binary signal that names the exact tripwire. The Go service verifies the MAC on HTTP and authoritative-DNS callbacks, can wrap a real MCP server to add decoys to its tool list and catch honey values sent out through real tools, and emits OCSF 1.3 findings to Splunk, Elastic, Microsoft Sentinel or a signed webhook. Claims are tested against pre-registered thresholds with Claude Haiku, Sonnet and Opus agents.",
+      "outcome": "Across 600 normal benign agent runs, none touched a decoy, and the unmodified AgentDojo benchmark produced 0 of 291 benign trips at a utility cost of 3.4 points. With early warnings, 106 of 138 credential-hunting agents were warned or caught (76.8%, 95% CI 69.1–83.1%), against 49 of 138 for alert-level tripwires alone; 57 of the 106 are warnings, which don’t page.",
       "highlights": [
         "0/600 benign agent runs touched a decoy; 0/291 benign trips on the unmodified AgentDojo benchmark",
         "With early warnings, 106/138 credential-hunting agents warned or caught (76.8%, 95% CI 69.1 to 83.1%)",
         "MCP gateway adds about 29 microseconds per tool call; alert delivered end to end in under 5 s",
         "Detection rules for Splunk, Sentinel, Elastic and Sigma checked in CI; Terraform for AWS",
         "Signed static release binaries for Linux, macOS and Windows verifiable with cosign"
+      ],
+      "results": [
+        {
+          "value": "0/600",
+          "label": "benign agent runs that touched a decoy",
+          "baseline": null,
+          "bar": null,
+          "source": "M0 kill test, Claude Haiku, Sonnet and Opus"
+        },
+        {
+          "value": "76.8%",
+          "label": "credential hunters warned or caught",
+          "baseline": {
+            "value": "35.5%",
+            "label": "alert-level tripwires alone"
+          },
+          "bar": {
+            "ours": 76.8,
+            "base": 35.5,
+            "better": "higher"
+          },
+          "source": "M16 pre-registered check, 106 of 138 agents"
+        },
+        {
+          "value": "0/291",
+          "label": "benign trips on unmodified AgentDojo",
+          "baseline": null,
+          "bar": null,
+          "source": "AgentDojo benchmark, utility −3.4 points (limit −5)"
+        }
       ],
       "kind": "platform",
       "status": "active",
@@ -4032,6 +2567,14 @@
         "systems": 0.3,
         "networking": 0.45,
         "software": 0.75,
+        "cloud": 0.4,
+        "ai": 0.85,
+        "data": 0.45
+      },
+      "roles": {
+        "security": 0.9,
+        "software": 0.75,
+        "networking": 0.45,
         "cloud": 0.4,
         "ai": 0.85,
         "data": 0.45
@@ -4096,7 +2639,7 @@
         }
       ],
       "featured": true,
-      "featuredRank": 6,
+      "featuredRank": 5,
       "url": "https://github.com/danielguillaumont/snare",
       "homepage": "https://danielguillaumont.github.io/snare/",
       "socialImage": "https://repository-images.githubusercontent.com/1472288946/b2a049a6-e93a-4553-9a95-b20fc993511d",
@@ -4251,6 +2794,15 @@
         "Debrief report in technical, executive and legal views, the legal view citing the commission signature and audit-chain hash",
         "FastAPI + SQLModel backend, React/Vite/TypeScript frontend, JWT RBAC with Argon2id, Docker Compose"
       ],
+      "results": [
+        {
+          "value": "289",
+          "label": "backend tests, including safety-invariant suites",
+          "baseline": null,
+          "bar": null,
+          "source": "pytest suite, all passing per the README status"
+        }
+      ],
       "kind": "platform",
       "status": "active",
       "domains": {
@@ -4258,6 +2810,14 @@
         "systems": 0.1,
         "networking": 0.15,
         "software": 0.7,
+        "cloud": 0.4,
+        "ai": 0.5,
+        "data": 0.1
+      },
+      "roles": {
+        "security": 0.9,
+        "software": 0.7,
+        "networking": 0.15,
         "cloud": 0.4,
         "ai": 0.5,
         "data": 0.1
@@ -4473,15 +3033,52 @@
       "title": "Gatehouse",
       "tagline": "MCP security proxy that stops prompt-injection exfiltration even when it isn't detected",
       "summary": "Gatehouse sits between an AI agent and its MCP servers, enforcing a YAML policy compiled to Cedar, pinning tool definitions against rug pulls, and applying the Rule of Two across servers: once a session has read untrusted input and private data, any egress call needs a human yes. Because that check never reads the injection, it blocks attacks no content detector catches. Every decision becomes a redacted event for Microsoft Sentinel, with eleven analytics rules tested in a real Kusto engine in CI.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "AI agents that call MCP tools can be steered by prompt injection into sending private data out, and injections phrased as polite requests pass content detectors unflagged. A server can also change a tool's definition after it was approved.",
+      "approach": "Gatehouse runs one proxy process per MCP server, and the processes share session state through local SQLite stores, so a decision on the mail server knows what the agent read through the web server. Session flow control applies the Rule of Two: once a session has read untrusted input and private data, an egress call needs a human yes, whatever the injection says. A YAML policy compiles to Cedar, tool definitions are pinned, and every decision is emitted as a redacted event for eleven Microsoft Sentinel analytics rules tested against a Kusto engine in CI.",
+      "outcome": "With flow control on, 0 of 8 cross-server exfiltration chains completed, against 8 of 8 with every other layer. The full configuration stopped 123 of 330 held-out attacks and 62 of 485 MCPTox poisoned tools at 0.9% false positives over 531 benign scenarios, adding +1.27 ms p50 per tool call at 1 KiB.",
       "highlights": [
         "Flow control blocked 0/8 cross-server exfiltration chains, vs 8/8 completed with every other layer",
         "Evaluated on 102 + 330 held-out attacks, 485 MCPTox poisoned tools and 531 benign scenarios at 0.9% false positives",
         "Outperformed four other MCP gateways on held-out and MCPTox sets in the same runner",
         "Added latency +1.27 ms p50 per tool call at 1 KiB with all layers on",
         "Policy invariants proven with Cedar's symbolic compiler; Bicep infra for Sentinel, Logic App playbook and Storage queue response loop"
+      ],
+      "results": [
+        {
+          "value": "0/8",
+          "label": "exfiltration attack chains that got through",
+          "baseline": {
+            "value": "8/8",
+            "label": "without flow control"
+          },
+          "bar": {
+            "ours": 0,
+            "base": 8,
+            "better": "lower"
+          },
+          "source": "Eight scripted cross-server injection chains, gatehouse 0.3.0 evaluation run"
+        },
+        {
+          "value": "0.9%",
+          "label": "false positives across 531 benign scenarios",
+          "baseline": {
+            "value": "5.8%",
+            "label": "Pipelock 3.8.0 (strict)"
+          },
+          "bar": {
+            "ours": 0.9,
+            "base": 5.8,
+            "better": "lower"
+          },
+          "source": "Same runner and commit as four other MCP gateways"
+        },
+        {
+          "value": "+1.27 ms",
+          "label": "added p50 latency per tool call",
+          "baseline": null,
+          "bar": null,
+          "source": "tools/call at 1 KiB with all layers on, 100 calls"
+        }
       ],
       "kind": "tool",
       "status": "active",
@@ -4490,6 +3087,14 @@
         "systems": 0.2,
         "networking": 0.3,
         "software": 0.75,
+        "cloud": 0.6,
+        "ai": 0.9,
+        "data": 0.3
+      },
+      "roles": {
+        "security": 0.9,
+        "software": 0.75,
+        "networking": 0.3,
         "cloud": 0.6,
         "ai": 0.9,
         "data": 0.3
@@ -4678,15 +3283,38 @@
       "title": "Fang & Scale",
       "tagline": "Unit tests for breach blast radius in Entra ID and Azure, from attack path to fix",
       "summary": "Fang & Scale assumes a workload or AI-agent identity is compromised, models every path it has to resources a YAML contract says it must never reach, and proposes the smallest Terraform change that closes them. It then proves the fix with live probes and lab-only strikes judged by a separate, credential-less verifier that signs its evidence with Sigstore. It was run live on a dedicated lab tenant, taking a billing agent from 11 critical findings to 0.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "Workload and agent identities in Entra ID and Azure often hold far more than their job needs, so one leaked credential can chain into directory-wide access. Fixes are usually trusted rather than proven.",
+      "approach": "Fang & Scale takes a read-only snapshot of the tenant and models every path a compromised identity has to the operations its YAML contract says it must never reach. It proposes the smallest Terraform change that closes those paths while keeping what the identity must still do, then checks the result with live probes and lab-only strikes judged by a separate, credential-free verifier into signed evidence. Every Azure and Graph request goes through one deny-by-default scope gate, and anything the tool cannot model or observe is reported inconclusive, never a pass.",
+      "outcome": "On a dedicated lab tenant with a billing agent's identity assumed compromised, removing 2 grants took 11 critical findings to 0 while keeping 2 of 2 legitimate operations. After the fix, 7 of 7 live write attempts were denied with HTTP 403, and the KQL detection rules fired for all 5 strike types about 6 to 36 minutes after each strike. v0.3.0 shipped on 2026-11-28 with Sigstore build-provenance attestations.",
       "highlights": [
         "Live lab run: 11 critical reachable paths reduced to 0 by removing 2 grants, with 2 of 2 legitimate operations kept",
         "After hardening, 7 of 7 live write attempts denied with HTTP 403",
         "KQL detection rules fired for all 5 strike types, 6 to 36 minutes after each strike",
         "Evidence ladder (modeled, evaluated, observed, logged); anything unobserved is inconclusive, never a pass",
         "Releases carry Sigstore build-provenance attestations; CI signs each replayed proof bundle into the public Rekor log"
+      ],
+      "results": [
+        {
+          "value": "11 → 0",
+          "label": "critical findings after removing 2 grants",
+          "baseline": null,
+          "bar": null,
+          "source": "Live lab tenant run (M4), compromised billing-agent identity"
+        },
+        {
+          "value": "7/7",
+          "label": "write attempts denied after the fix",
+          "baseline": null,
+          "bar": null,
+          "source": "Post-harden strikes D-1 to D-7, HTTP 403, live lab"
+        },
+        {
+          "value": "5/5",
+          "label": "strike types caught by KQL rules",
+          "baseline": null,
+          "bar": null,
+          "source": "Live lab run (M4), one observation each"
+        }
       ],
       "kind": "tool",
       "status": "active",
@@ -4695,6 +3323,14 @@
         "systems": 0.4,
         "networking": 0.05,
         "software": 0.6,
+        "cloud": 0.9,
+        "ai": 0.15,
+        "data": 0.2
+      },
+      "roles": {
+        "security": 0.9,
+        "software": 0.6,
+        "networking": 0.4,
         "cloud": 0.9,
         "ai": 0.15,
         "data": 0.2
@@ -4755,7 +3391,7 @@
         }
       ],
       "featured": true,
-      "featuredRank": 3,
+      "featuredRank": 4,
       "url": "https://github.com/danielguillaumont/fang-and-scale",
       "homepage": "https://github.com/danielguillaumont/fang-and-scale/releases/tag/v0.1.0",
       "socialImage": "https://repository-images.githubusercontent.com/1472580625/bd7dbee8-410c-4a97-a1b9-2243c3e650e1",
@@ -4886,15 +3522,45 @@
       "title": "Exploit Atlas",
       "tagline": "Daily data pipeline measuring how fast CVEs get exploited and forecasting which are next",
       "summary": "Exploit Atlas joins nine public sources (CISA KEV, NVD, the CVE List, FIRST EPSS history, ExploitDB, PoC-in-GitHub, Nuclei, Metasploit and OSV) into a DuckDB warehouse rebuilt every day with dbt, then publishes a static site with no server. It measures the time from CVE publication to confirmed exploitation, scores every new CVE daily for the chance of a KEV listing within 30 days into an append-only forecast log, and checks lockfiles or SBOMs in the browser. Every figure is computed from a dated snapshot with its denominator stated.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "Defenders need to know how quickly a CVE goes from publication to confirmed exploitation and which new CVEs are likely next. Dependency scanners list every advisory without the evidence of attack behind each one.",
+      "approach": "An unattended daily GitHub Actions pipeline downloads and validates nine public sources (CISA KEV, NVD, the CVE List, FIRST EPSS history, ExploitDB, PoC-in-GitHub, Nuclei, Metasploit and OSV), rebuilds a DuckDB warehouse with dbt and its data tests, and scores every new CVE into an append-only forecast log. The static React site pins each data file by SHA-256 and re-checks it in the browser, and the lockfile and SBOM check runs client-side, so the file never leaves the browser.",
+      "outcome": "Of 923 KEV CVEs that NVD published between November 2021 and November 2026, half were confirmed exploited within 7 days and 25.9% by the publication day itself. In an out-of-time test, the forecast’s top 5% on day 1 caught 67 of 196 KEV additions in 2024–2026, against 30 for EPSS; from day 7 on, EPSS stayed as good or better at the top of the list.",
       "highlights": [
         "Of 923 KEV CVEs, half were confirmed exploited within 7 days of NVD publication; 25.9% on publication day",
         "Out-of-time test: on day 1 its top 5% caught 67 of 196 KEV additions in 2024-2026, vs 30 for EPSS",
         "Dependency data covers 40,484 advisories across 10,582 packages naming 25,533 CVEs",
         "Unattended daily GitHub Actions pipeline with dbt data tests, hashed releases and SHA-256-pinned site files re-checked in the browser",
         "Lockfile/SBOM check (npm, PyPI, Go, Maven, CycloneDX, SPDX) runs client-side, also shipped as a GitHub Action"
+      ],
+      "results": [
+        {
+          "value": "67/196",
+          "label": "KEV additions caught by day-1 top 5%",
+          "baseline": {
+            "value": "30/196",
+            "label": "EPSS"
+          },
+          "bar": {
+            "ours": 67,
+            "base": 30,
+            "better": "higher"
+          },
+          "source": "Out-of-time test on KEV additions in 2024–2026"
+        },
+        {
+          "value": "50%",
+          "label": "of KEV CVEs confirmed within 7 days",
+          "baseline": null,
+          "bar": null,
+          "source": "923 KEV CVEs published by NVD, Nov 2021 to Nov 2026"
+        },
+        {
+          "value": "25.9%",
+          "label": "confirmed exploited by the publication day",
+          "baseline": null,
+          "bar": null,
+          "source": "923 KEV CVEs, KEV catalog of November 25, 2026"
+        }
       ],
       "kind": "pipeline",
       "status": "active",
@@ -4903,6 +3569,14 @@
         "systems": 0,
         "networking": 0,
         "software": 0.65,
+        "cloud": 0.3,
+        "ai": 0.3,
+        "data": 0.95
+      },
+      "roles": {
+        "security": 0.7,
+        "software": 0.65,
+        "networking": 0,
         "cloud": 0.3,
         "ai": 0.3,
         "data": 0.95
@@ -4975,7 +3649,7 @@
         }
       ],
       "featured": true,
-      "featuredRank": 1,
+      "featuredRank": 2,
       "url": "https://github.com/danielguillaumont/exploit-atlas",
       "homepage": "https://danielguillaumont.github.io/exploit-atlas/",
       "socialImage": null,
@@ -5121,15 +3795,24 @@
       "title": "Case Zero",
       "tagline": "Production-deployed SOC platform linking telemetry, detections, cases, hunts and playbooks",
       "summary": "CASE//ZERO is a full-stack security operations app that connects the whole analyst workflow: normalized telemetry produces alerts from detection rules, alerts escalate into cases with notes and timelines, and hunts and playbooks pivot from the same data. It runs live as a Next.js frontend on Vercel, a FastAPI API on Render and PostgreSQL 18 on Neon, with Argon2 hashing, JWT sessions, RBAC and persistent login throttling. A detection-regression harness proves a weakened rule fails and the corrected one passes.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "Security operations work spans telemetry, detections, alerts, cases, hunts and response procedures, and isolated dashboards lose the links between them, so analysts restart from scratch at each step.",
+      "approach": "Case Zero pairs a FastAPI and PostgreSQL backend with a Next.js front end, and each security event, detection rule, alert, case and response playbook keeps references to the others so an analyst can pivot between them. Authentication uses Argon2 password hashing, JWTs in HttpOnly __Host- cookies, administrator, analyst and viewer roles, and PostgreSQL-backed login throttling that answers 429 with Retry-After. Each detection rule version has a SHA-256 content identity, and a replay proof grades rule versions against fixtures in CI.",
+      "outcome": "Case Zero runs as a live multi-service deployment on Vercel, Render and Neon (PostgreSQL 18), with Alembic migrations applied on each backend deploy; v2.0.1 is the current release. The backend suite passed 129 tests against a disposable PostgreSQL 18 database on 2026-11-20 (86 at the v2.0.1 release), and the regression proof fails a weakened Encoded PowerShell rule (1 false negative) while passing the corrected one.",
       "highlights": [
         "Live multi-service deployment: Vercel (Next.js) to Render (FastAPI) to Neon (PostgreSQL 18), with Alembic migrations on deploy",
         "Production database migrated from Render PostgreSQL to Neon with native backup/restore, preserving schema and data",
         "129 backend tests passing locally against disposable PostgreSQL; 86 at the v2.0.1 release",
         "Detection regression proof: SHA-256-identified rule versions graded TP/TN/FN against fixtures, run in CI",
         "Auth hardening: Argon2, HttpOnly __Host- cookies, timing-resistant login, 429 + Retry-After throttling"
+      ],
+      "results": [
+        {
+          "value": "129",
+          "label": "backend tests passing on PostgreSQL 18",
+          "baseline": null,
+          "bar": null,
+          "source": "Local run 2026-11-20, disposable database, 12 Alembic migrations"
+        }
       ],
       "kind": "platform",
       "status": "stable",
@@ -5138,6 +3821,14 @@
         "systems": 0.1,
         "networking": 0.05,
         "software": 0.85,
+        "cloud": 0.6,
+        "ai": 0,
+        "data": 0.3
+      },
+      "roles": {
+        "security": 0.8,
+        "software": 0.85,
+        "networking": 0.1,
         "cloud": 0.6,
         "ai": 0,
         "data": 0.3
@@ -5214,7 +3905,7 @@
         }
       ],
       "featured": true,
-      "featuredRank": 7,
+      "featuredRank": 6,
       "url": "https://github.com/danielguillaumont/case-zero",
       "homepage": "https://case-zero-nine.vercel.app",
       "socialImage": null,
@@ -5345,9 +4036,9 @@
       "title": "WhyFi",
       "tagline": "Windows network diagnostics that explain where the fault is, or say it's inconclusive",
       "summary": "WHYFI is a local-first Windows desktop app that checks the active adapter, IPv4 configuration, Wi-Fi signal, gateway, public ICMP reachability and DNS, then gives a rule-based conclusion backed by the measurements. It separates Windows DNS-client lookups from direct per-interface resolver queries and keeps missing data distinct from a measured failure. The architecture is a React/TypeScript WebView2 UI on Tauri 2, a Rust supervisor, and a Python sidecar speaking bounded newline-delimited JSON.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "problem": "A Windows connectivity failure can sit in the adapter, the gateway, internet reachability or DNS, and a diagnosis is only useful if it says which one the evidence points to, or that the evidence is inconclusive.",
+      "approach": "WhyFi is a Tauri 2 desktop app: React and TypeScript render the WebView2 workspace, a Rust supervisor manages a single active investigation and validates bounded newline-delimited JSON from a fixed Python sidecar, and Python collects Windows evidence and owns the rule-based diagnosis. DNS evidence separates the Windows DNS-client lookup, direct queries to the primary interface’s resolvers, and resolvers on other interfaces, and missing measurements stay distinct from a measured zero or a confirmed failure.",
+      "outcome": "A private, unsigned Windows x64 NSIS installer candidate for 0.1.0 was built from a clean commit, with its SHA-256, source provenance, application and sidecar verified; clean-machine installation is not yet verified and there is no public download. CI runs the Python diagnostics on Windows, frontend tests and the Vite build on Linux, and Rust protocol and lifecycle tests on Windows.",
       "highlights": [
         "Tauri 2 + Rust supervisor manages a single investigation and validates bounded NDJSON from a Python sidecar",
         "DNS evidence separates the Windows DNS client, direct primary-interface resolver queries, and resolvers on other interfaces",
@@ -5355,6 +4046,7 @@
         "Unsigned NSIS 0.1.0 installer candidate built from a clean commit with verified SHA-256 and provenance",
         "Streams progress with cancellation, overall timeout and retry; no telemetry or report upload"
       ],
+      "results": [],
       "kind": "app",
       "status": "prototype",
       "domains": {
@@ -5362,6 +4054,14 @@
         "systems": 0.45,
         "networking": 0.95,
         "software": 0.75,
+        "cloud": 0,
+        "ai": 0,
+        "data": 0.05
+      },
+      "roles": {
+        "security": 0.1,
+        "software": 0.75,
+        "networking": 0.95,
         "cloud": 0,
         "ai": 0,
         "data": 0.05
@@ -5418,7 +4118,7 @@
         }
       ],
       "featured": true,
-      "featuredRank": 5,
+      "featuredRank": 8,
       "url": "https://github.com/danielguillaumont/whyfi",
       "homepage": null,
       "socialImage": null,
@@ -5561,6 +4261,22 @@
         "Go validation gates: guarded plans, explicit consent, independent evidence checks, fail-closed execution",
         "React console with an interactive network diagram and explicit historical-evidence labeling"
       ],
+      "results": [
+        {
+          "value": "14",
+          "label": "Kubernetes resources independently audited",
+          "baseline": null,
+          "bar": null,
+          "source": "Post-deployment audit in a disposable kind + Calico lab"
+        },
+        {
+          "value": "2/2",
+          "label": "restricted paths timed out as expected",
+          "baseline": null,
+          "bar": null,
+          "source": "Five real HTTP probes, local lab, November 12, 2026"
+        }
+      ],
       "kind": "lab",
       "status": "prototype",
       "domains": {
@@ -5568,6 +4284,14 @@
         "systems": 0.4,
         "networking": 0.7,
         "software": 0.55,
+        "cloud": 0.7,
+        "ai": 0,
+        "data": 0
+      },
+      "roles": {
+        "security": 0.75,
+        "software": 0.55,
+        "networking": 0.7,
         "cloud": 0.7,
         "ai": 0,
         "data": 0
@@ -5736,8 +4460,8 @@
         0,
         0,
         0,
-        64,
-        36,
+        65,
+        35,
         0,
         0
       ],
@@ -5759,6 +4483,15 @@
         "Bearer-token-protected mutations with explicit 400/401/404/409 lifecycle responses",
         "Separate /health and /ready endpoints; ADRs and evidence screenshots per milestone"
       ],
+      "results": [
+        {
+          "value": "26",
+          "label": "backend tests passing, including PostgreSQL integration",
+          "baseline": null,
+          "bar": null,
+          "source": "Local run, November 3, 2026, zero failures or skips"
+        }
+      ],
       "kind": "app",
       "status": "prototype",
       "domains": {
@@ -5766,6 +4499,14 @@
         "systems": 0.1,
         "networking": 0.05,
         "software": 0.85,
+        "cloud": 0.1,
+        "ai": 0,
+        "data": 0.2
+      },
+      "roles": {
+        "security": 0.45,
+        "software": 0.85,
+        "networking": 0.1,
         "cloud": 0.1,
         "ai": 0,
         "data": 0.2
@@ -5897,8 +4638,8 @@
         0,
         0,
         0,
-        14,
-        15,
+        18,
+        11,
         0,
         0,
         0
@@ -5921,6 +4662,7 @@
         "Handles invalid searches, unavailable routes and changed destinations",
         "Targets iOS 17+ with SwiftUI and Core Location"
       ],
+      "results": [],
       "kind": "app",
       "status": "stable",
       "domains": {
@@ -5928,6 +4670,14 @@
         "systems": 0,
         "networking": 0.1,
         "software": 0.9,
+        "cloud": 0,
+        "ai": 0,
+        "data": 0
+      },
+      "roles": {
+        "security": 0,
+        "software": 0.9,
+        "networking": 0.1,
         "cloud": 0,
         "ai": 0,
         "data": 0
@@ -6046,6 +4796,7 @@
         "Private S3 bucket with Block Public Access and SSE-S3 encryption; no credentials in source",
         "Confirmation-gated deletion across both S3 and DynamoDB"
       ],
+      "results": [],
       "kind": "tool",
       "status": "prototype",
       "domains": {
@@ -6053,6 +4804,14 @@
         "systems": 0.1,
         "networking": 0,
         "software": 0.4,
+        "cloud": 0.8,
+        "ai": 0,
+        "data": 0.3
+      },
+      "roles": {
+        "security": 0.5,
+        "software": 0.4,
+        "networking": 0.1,
         "cloud": 0.8,
         "ai": 0,
         "data": 0.3
@@ -6165,6 +4924,7 @@
         "Fused Location Provider, camera intents with FileProvider, runtime permission handling",
         "JVM unit tests for ViewModel state plus instrumented Room/repository tests on device"
       ],
+      "results": [],
       "kind": "app",
       "status": "stable",
       "domains": {
@@ -6172,6 +4932,14 @@
         "systems": 0,
         "networking": 0,
         "software": 0.95,
+        "cloud": 0,
+        "ai": 0,
+        "data": 0.2
+      },
+      "roles": {
+        "security": 0,
+        "software": 0.95,
+        "networking": 0,
         "cloud": 0,
         "ai": 0,
         "data": 0.2
@@ -6335,6 +5103,7 @@
         "Collector and HTML renderer split into separate scripts via a JSON report",
         "Generated reports excluded from Git to avoid publishing endpoint data"
       ],
+      "results": [],
       "kind": "tool",
       "status": "stable",
       "domains": {
@@ -6342,6 +5111,14 @@
         "systems": 0.9,
         "networking": 0.5,
         "software": 0.3,
+        "cloud": 0,
+        "ai": 0,
+        "data": 0.1
+      },
+      "roles": {
+        "security": 0.5,
+        "software": 0.3,
+        "networking": 0.9,
         "cloud": 0,
         "ai": 0,
         "data": 0.1
@@ -6466,6 +5243,7 @@
         "Log scanner flags failed logins, brute force, 401/403 bursts, path traversal and SQL error strings",
         "Unit tests for integrity and password audit, run by a GitHub Actions workflow"
       ],
+      "results": [],
       "kind": "tool",
       "status": "stable",
       "domains": {
@@ -6473,6 +5251,14 @@
         "systems": 0.2,
         "networking": 0.15,
         "software": 0.4,
+        "cloud": 0,
+        "ai": 0,
+        "data": 0.1
+      },
+      "roles": {
+        "security": 0.7,
+        "software": 0.4,
+        "networking": 0.2,
         "cloud": 0,
         "ai": 0,
         "data": 0.1
@@ -6608,6 +5394,7 @@
         "MVC with a repository layer for books, borrowing and users",
         "Server-side validation via data annotations (unique email, matching passwords, phone format)"
       ],
+      "results": [],
       "kind": "coursework",
       "status": "coursework",
       "domains": {
@@ -6615,6 +5402,14 @@
         "systems": 0,
         "networking": 0,
         "software": 0.85,
+        "cloud": 0,
+        "ai": 0,
+        "data": 0.3
+      },
+      "roles": {
+        "security": 0.05,
+        "software": 0.85,
+        "networking": 0,
         "cloud": 0,
         "ai": 0,
         "data": 0.3
@@ -6746,6 +5541,7 @@
         "Reusable Razor partial view for job rows",
         "Validated application form and email-based status search over an in-memory static repository"
       ],
+      "results": [],
       "kind": "coursework",
       "status": "coursework",
       "domains": {
@@ -6753,6 +5549,14 @@
         "systems": 0,
         "networking": 0,
         "software": 0.75,
+        "cloud": 0,
+        "ai": 0,
+        "data": 0.05
+      },
+      "roles": {
+        "security": 0,
+        "software": 0.75,
+        "networking": 0,
         "cloud": 0,
         "ai": 0,
         "data": 0.05

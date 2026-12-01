@@ -1,30 +1,42 @@
 ---
 import Base from '../layouts/Base.astro';
-import { projects } from '../lib/portfolio';
-const open = projects.slice(0, 5);
+import { ROLES, projects } from '../lib/portfolio';
+const featured = projects.filter((p) => p.featured).sort((a, b) => (a.featuredRank ?? 99) - (b.featuredRank ?? 99)).slice(0, 4);
 ---
 
-<Base title="404 · Packet lost" description="This page dropped off the network.">
+<Base title="Page not found · Daniel Guillaumont" description="This page doesn't exist.">
   <section class="wrap nf">
-    <pre class="mono" aria-hidden="true">$ traceroute {'{'}this-page{'}'}
- 1  gateway (10.0.0.1)          0.41 ms
- 2  isp-edge (100.64.0.1)       6.12 ms
- 3  * * *
- 4  * * *   request timed out</pre>
-    <h1>404. <span class="serif spectral-text">Packet lost.</span></h1>
-    <p class="lede">That route doesn't exist. Try one of these hosts, or press <kbd data-mod>Ctrl K</kbd>.</p>
-    <ul>
-      <li><a href="/">/ home</a></li>
-      {open.map((p) => <li><a href={`/work/${p.slug}`}>/work/{p.slug}</a></li>)}
-    </ul>
+    <p class="label label-accent">Error 404</p>
+    <h1>No result for this page.</h1>
+    <p class="lede">The link may be old or mistyped. Here are the places most people are looking for:</p>
+    <div class="cols">
+      <div>
+        <p class="label">Start here</p>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/#work">Selected work</a></li>
+          <li><a href="/#about">About and contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Case studies</p>
+        <ul>{featured.map((p) => <li><a href={`/work/${p.slug}`}>{p.title}</a></li>)}</ul>
+      </div>
+      <div>
+        <p class="label">Role pages</p>
+        <ul>{ROLES.map((r) => <li><a href={`/${r.id}`}>{r.title}</a></li>)}</ul>
+      </div>
+    </div>
   </section>
 </Base>
 
 <style>
-  .nf { padding-block: 100px 40px; }
-  pre { color: var(--dim); font-size: 13px; line-height: 1.7; margin: 0 0 40px; }
-  h1 { font-size: clamp(56px, 10vw, 140px); letter-spacing: -0.06em; }
-  ul { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 8px; font-family: var(--mono); font-size: 14px; }
-  a { color: var(--muted); }
-  a:hover { color: var(--text); }
+  .nf { padding-block: clamp(64px, 10vw, 120px) 20px; }
+  h1 { margin-top: 14px; font-size: clamp(40px, 7vw, 84px); letter-spacing: -0.05em; line-height: 1; font-weight: 600; max-width: 14ch; }
+  .lede { margin-top: 20px; font-size: 18px; color: var(--ink-2); max-width: 52ch; }
+  .cols { margin-top: 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; border-top: 1px solid var(--ink); padding-top: 20px; }
+  ul { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; }
+  a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--rule-2); text-underline-offset: 3px; }
+  a:hover { color: var(--accent-ink); text-decoration-color: var(--accent); }
+  @media (max-width: 700px) { .cols { grid-template-columns: 1fr; } }
 </style>

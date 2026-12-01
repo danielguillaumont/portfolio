@@ -1,15 +1,319 @@
 {
   "$comment": "Hand-curated controls. Wins over Claude enrichment and heuristics. New repos appear automatically; list a repo in `hidden` to keep it off the site.",
-  "hidden": ["Personal_website"],
-  "featured": ["gatehouse", "exploit-atlas", "argus", "fang-and-scale", "blink", "whyfi", "snare", "case-zero", "bomb-squad", "adjudicator"],
+  "hidden": [
+    "Personal_website"
+  ],
+  "featured": [
+    "gatehouse",
+    "argus",
+    "exploit-atlas",
+    "blink",
+    "fang-and-scale",
+    "snare",
+    "case-zero",
+    "bomb-squad",
+    "whyfi",
+    "adjudicator"
+  ],
   "projects": {
-    "whyfi": { "title": "WhyFi" },
-    "case-zero": { "title": "Case Zero" },
-    "exploit-atlas": { "title": "Exploit Atlas" },
-    "fang-and-scale": { "title": "Fang & Scale" },
-    "wayne-enterprises-diagnostic": { "title": "Wayne Enterprises Diagnostic" },
-    "wheres-the-mini": { "title": "Where's the Mini" },
-    "Job_BoardApplication": { "title": "Job Board" },
-    "cybershield-toolkit": { "title": "CyberShield Toolkit" }
+    "whyfi": {
+      "title": "WhyFi",
+      "problem": "A Windows connectivity failure can sit in the adapter, the gateway, internet reachability or DNS, and a diagnosis is only useful if it says which one the evidence points to, or that the evidence is inconclusive.",
+      "approach": "WhyFi is a Tauri 2 desktop app: React and TypeScript render the WebView2 workspace, a Rust supervisor manages a single active investigation and validates bounded newline-delimited JSON from a fixed Python sidecar, and Python collects Windows evidence and owns the rule-based diagnosis. DNS evidence separates the Windows DNS-client lookup, direct queries to the primary interface’s resolvers, and resolvers on other interfaces, and missing measurements stay distinct from a measured zero or a confirmed failure.",
+      "outcome": "A private, unsigned Windows x64 NSIS installer candidate for 0.1.0 was built from a clean commit, with its SHA-256, source provenance, application and sidecar verified; clean-machine installation is not yet verified and there is no public download. CI runs the Python diagnostics on Windows, frontend tests and the Vite build on Linux, and Rust protocol and lifecycle tests on Windows."
+    },
+    "case-zero": {
+      "title": "Case Zero",
+      "problem": "Security operations work spans telemetry, detections, alerts, cases, hunts and response procedures, and isolated dashboards lose the links between them, so analysts restart from scratch at each step.",
+      "approach": "Case Zero pairs a FastAPI and PostgreSQL backend with a Next.js front end, and each security event, detection rule, alert, case and response playbook keeps references to the others so an analyst can pivot between them. Authentication uses Argon2 password hashing, JWTs in HttpOnly __Host- cookies, administrator, analyst and viewer roles, and PostgreSQL-backed login throttling that answers 429 with Retry-After. Each detection rule version has a SHA-256 content identity, and a replay proof grades rule versions against fixtures in CI.",
+      "outcome": "Case Zero runs as a live multi-service deployment on Vercel, Render and Neon (PostgreSQL 18), with Alembic migrations applied on each backend deploy; v2.0.1 is the current release. The backend suite passed 129 tests against a disposable PostgreSQL 18 database on 2026-11-20 (86 at the v2.0.1 release), and the regression proof fails a weakened Encoded PowerShell rule (1 false negative) while passing the corrected one.",
+      "results": [
+        {
+          "value": "129",
+          "label": "backend tests passing on PostgreSQL 18",
+          "source": "Local run 2026-11-20, disposable database, 12 Alembic migrations"
+        }
+      ]
+    },
+    "exploit-atlas": {
+      "title": "Exploit Atlas",
+      "problem": "Defenders need to know how quickly a CVE goes from publication to confirmed exploitation and which new CVEs are likely next. Dependency scanners list every advisory without the evidence of attack behind each one.",
+      "approach": "An unattended daily GitHub Actions pipeline downloads and validates nine public sources (CISA KEV, NVD, the CVE List, FIRST EPSS history, ExploitDB, PoC-in-GitHub, Nuclei, Metasploit and OSV), rebuilds a DuckDB warehouse with dbt and its data tests, and scores every new CVE into an append-only forecast log. The static React site pins each data file by SHA-256 and re-checks it in the browser, and the lockfile and SBOM check runs client-side, so the file never leaves the browser.",
+      "outcome": "Of 923 KEV CVEs that NVD published between November 2021 and November 2026, half were confirmed exploited within 7 days and 25.9% by the publication day itself. In an out-of-time test, the forecast’s top 5% on day 1 caught 67 of 196 KEV additions in 2024–2026, against 30 for EPSS; from day 7 on, EPSS stayed as good or better at the top of the list.",
+      "results": [
+        {
+          "value": "67/196",
+          "label": "KEV additions caught by day-1 top 5%",
+          "baseline": {
+            "value": "30/196",
+            "label": "EPSS"
+          },
+          "bar": {
+            "ours": 67,
+            "base": 30,
+            "better": "higher"
+          },
+          "source": "Out-of-time test on KEV additions in 2024–2026"
+        },
+        {
+          "value": "50%",
+          "label": "of KEV CVEs confirmed within 7 days",
+          "source": "923 KEV CVEs published by NVD, Nov 2021 to Nov 2026"
+        },
+        {
+          "value": "25.9%",
+          "label": "confirmed exploited by the publication day",
+          "source": "923 KEV CVEs, KEV catalog of November 25, 2026"
+        }
+      ]
+    },
+    "fang-and-scale": {
+      "title": "Fang & Scale",
+      "problem": "Workload and agent identities in Entra ID and Azure often hold far more than their job needs, so one leaked credential can chain into directory-wide access. Fixes are usually trusted rather than proven.",
+      "approach": "Fang & Scale takes a read-only snapshot of the tenant and models every path a compromised identity has to the operations its YAML contract says it must never reach. It proposes the smallest Terraform change that closes those paths while keeping what the identity must still do, then checks the result with live probes and lab-only strikes judged by a separate, credential-free verifier into signed evidence. Every Azure and Graph request goes through one deny-by-default scope gate, and anything the tool cannot model or observe is reported inconclusive, never a pass.",
+      "outcome": "On a dedicated lab tenant with a billing agent's identity assumed compromised, removing 2 grants took 11 critical findings to 0 while keeping 2 of 2 legitimate operations. After the fix, 7 of 7 live write attempts were denied with HTTP 403, and the KQL detection rules fired for all 5 strike types about 6 to 36 minutes after each strike. v0.3.0 shipped on 2026-11-28 with Sigstore build-provenance attestations.",
+      "results": [
+        {
+          "value": "11 → 0",
+          "label": "critical findings after removing 2 grants",
+          "source": "Live lab tenant run (M4), compromised billing-agent identity"
+        },
+        {
+          "value": "7/7",
+          "label": "write attempts denied after the fix",
+          "source": "Post-harden strikes D-1 to D-7, HTTP 403, live lab"
+        },
+        {
+          "value": "5/5",
+          "label": "strike types caught by KQL rules",
+          "source": "Live lab run (M4), one observation each"
+        }
+      ]
+    },
+    "wayne-enterprises-diagnostic": {
+      "title": "Wayne Enterprises Diagnostic"
+    },
+    "wheres-the-mini": {
+      "title": "Where's the Mini"
+    },
+    "Job_BoardApplication": {
+      "title": "Job Board"
+    },
+    "cybershield-toolkit": {
+      "title": "CyberShield Toolkit"
+    },
+    "gatehouse": {
+      "problem": "AI agents that call MCP tools can be steered by prompt injection into sending private data out, and injections phrased as polite requests pass content detectors unflagged. A server can also change a tool's definition after it was approved.",
+      "approach": "Gatehouse runs one proxy process per MCP server, and the processes share session state through local SQLite stores, so a decision on the mail server knows what the agent read through the web server. Session flow control applies the Rule of Two: once a session has read untrusted input and private data, an egress call needs a human yes, whatever the injection says. A YAML policy compiles to Cedar, tool definitions are pinned, and every decision is emitted as a redacted event for eleven Microsoft Sentinel analytics rules tested against a Kusto engine in CI.",
+      "outcome": "With flow control on, 0 of 8 cross-server exfiltration chains completed, against 8 of 8 with every other layer. The full configuration stopped 123 of 330 held-out attacks and 62 of 485 MCPTox poisoned tools at 0.9% false positives over 531 benign scenarios, adding +1.27 ms p50 per tool call at 1 KiB.",
+      "results": [
+        {
+          "value": "0/8",
+          "label": "exfiltration attack chains that got through",
+          "baseline": {
+            "value": "8/8",
+            "label": "without flow control"
+          },
+          "bar": {
+            "ours": 0,
+            "base": 8,
+            "better": "lower"
+          },
+          "source": "Eight scripted cross-server injection chains, gatehouse 0.3.0 evaluation run"
+        },
+        {
+          "value": "0.9%",
+          "label": "false positives across 531 benign scenarios",
+          "baseline": {
+            "value": "5.8%",
+            "label": "Pipelock 3.8.0 (strict)"
+          },
+          "bar": {
+            "ours": 0.9,
+            "base": 5.8,
+            "better": "lower"
+          },
+          "source": "Same runner and commit as four other MCP gateways"
+        },
+        {
+          "value": "+1.27 ms",
+          "label": "added p50 latency per tool call",
+          "source": "tools/call at 1 KiB with all layers on, 100 calls"
+        }
+      ]
+    },
+    "argus": {
+      "problem": "File integrity monitors such as AIDE and Tripwire report changes as a flat list, so after a package upgrade an attack sits among hundreds of routine changes. A baseline kept as a plain file can also be edited by the attacker to match.",
+      "approach": "Argus seals each baseline with HMAC-SHA256 and, optionally, an SSH signature, then triages every change with content signatures, ctime-versus-mtime checks for timestomping and backdating, and log-rewrite detection, tagging each finding with an ATT&CK technique. Before ranking a change it asks dpkg, rpm, pip and git whether a trusted manifest explains it, and it appends every check to a hash-chained journal. It is pure Python standard library with no dependencies, using inotify through ctypes for real-time watch mode on Linux.",
+      "outcome": "In a head-to-head with AIDE 0.18.6 on Ubuntu 24.04.5, both tools found 3 of 3 planted attacks, but Argus ranked them #2, #1 and #4 against AIDE's #221, #260 and #50, and finished the check in 18.4 s against 215.4 s. On a synthetic churn corpus it detects 16 of 16 inert attacks at high or worse, with 1 of 163 benign changes flagged high.",
+      "results": [
+        {
+          "value": "#4",
+          "label": "worst rank of 3 planted attacks",
+          "baseline": {
+            "value": "#260",
+            "label": "AIDE 0.18.6"
+          },
+          "bar": {
+            "ours": 4,
+            "base": 260,
+            "better": "lower"
+          },
+          "source": "Head-to-head on Ubuntu 24.04.5, 3 planted attacks, stock AIDE config"
+        },
+        {
+          "value": "18.4 s",
+          "label": "check time",
+          "baseline": {
+            "value": "215.4 s",
+            "label": "AIDE 0.18.6"
+          },
+          "bar": {
+            "ours": 18.4,
+            "base": 215.4,
+            "better": "lower"
+          },
+          "source": "Same Ubuntu 24.04.5 filesystem after apt-get install nginx"
+        },
+        {
+          "value": "16/16",
+          "label": "inert attacks detected at high or worse",
+          "source": "Synthetic web-host churn corpus, bench/run.py, rerun in CI"
+        }
+      ]
+    },
+    "blink": {
+      "problem": "Magecart-style skimmers hide in a checkout page’s scripts and send card data to an origin the page has never talked to. PCI DSS 6.4.3 and 11.6.1 require merchants to manage those scripts and detect tampering, with evidence an assessor can check.",
+      "approach": "Blink loads the checkout in headless Chromium through Playwright, inventories and hashes every script, and checks headers, CSP, the payment form and network destinations against an approved inventory. On each run it types a Luhn-valid canary card from a reserved test range into the form and traces it out of the page through base64, hex, URL encoding and WebSockets. Every run, approval and decision goes into a hash-chained, Ed25519-signed ledger that verifies offline.",
+      "outcome": "The evaluation harness detects 85 of 85 lab attacks with 0 of 10 false positives and a median time to detect of 5.8 s. On an unmodified WordPress + WooCommerce store, 12 of 12 tamper scans were detected and 0 of 3 clean scans flagged. The suite has 1,052 tests at 93.7% statement and branch coverage.",
+      "results": [
+        {
+          "value": "85/85",
+          "label": "lab attacks detected",
+          "source": "Evaluation harness, every lab scenario × 2 profiles, 5 runs"
+        },
+        {
+          "value": "0/10",
+          "label": "false positives on clean lab scans",
+          "source": "Evaluation harness, hand-tuned target, 2026-11-30"
+        },
+        {
+          "value": "12/12",
+          "label": "tamper scans detected on a real store",
+          "source": "Unmodified WordPress 7.1 + WooCommerce 11.3 on loopback"
+        }
+      ]
+    },
+    "snare": {
+      "problem": "Prompt injection has no complete fix, and a hijacked agent acts with its own legitimate permissions, so ordinary logs see nothing unusual. Classifier-style defenses guess, and produce noise.",
+      "approach": "Snare plants decoy MCP tools, canary documents and honey credentials where agents work, each with its own HMAC-signed token, so a touch is a binary signal that names the exact tripwire. The Go service verifies the MAC on HTTP and authoritative-DNS callbacks, can wrap a real MCP server to add decoys to its tool list and catch honey values sent out through real tools, and emits OCSF 1.3 findings to Splunk, Elastic, Microsoft Sentinel or a signed webhook. Claims are tested against pre-registered thresholds with Claude Haiku, Sonnet and Opus agents.",
+      "outcome": "Across 600 normal benign agent runs, none touched a decoy, and the unmodified AgentDojo benchmark produced 0 of 291 benign trips at a utility cost of 3.4 points. With early warnings, 106 of 138 credential-hunting agents were warned or caught (76.8%, 95% CI 69.1–83.1%), against 49 of 138 for alert-level tripwires alone; 57 of the 106 are warnings, which don’t page.",
+      "results": [
+        {
+          "value": "0/600",
+          "label": "benign agent runs that touched a decoy",
+          "source": "M0 kill test, Claude Haiku, Sonnet and Opus"
+        },
+        {
+          "value": "76.8%",
+          "label": "credential hunters warned or caught",
+          "baseline": {
+            "value": "35.5%",
+            "label": "alert-level tripwires alone"
+          },
+          "bar": {
+            "ours": 76.8,
+            "base": 35.5,
+            "better": "higher"
+          },
+          "source": "M16 pre-registered check, 106 of 138 agents"
+        },
+        {
+          "value": "0/291",
+          "label": "benign trips on unmodified AgentDojo",
+          "source": "AgentDojo benchmark, utility −3.4 points (limit −5)"
+        }
+      ]
+    },
+    "bomb-squad": {
+      "problem": "npm install, pip install, package imports, CI workflows and AI coding agents’ instruction files all run code before anyone chooses to run it, and most supply-chain attacks rely on that.",
+      "approach": "Bomb Squad finds each entry point (install hooks, setup.py, main modules, workflows, git hooks, agent configs) and follows the code it reaches, parsing JavaScript, TypeScript and shell with tree-sitter, Python with ast, and PowerShell with its own parser in a separate process, without importing or evaluating anything. Each finding reports a capability, such as reading credentials, collecting the environment or decoding and running hidden code, with the exact source line and the path from the entry point. A detonation command runs packages in a throwaway container with fake credentials and a sink-only network, and behaviour the static rules missed becomes new rules.",
+      "outcome": "In a held-out benchmark against GuardDog 3.2.0 on 799 packages, with the protocol fixed before the run, GuardDog found more malicious samples (PyPI at review or high: 83.5% against 70.5%), while Bomb Squad flagged fewer popular PyPI releases at high (4.0% against 9.5%). The two tools miss different packages: either one finds 91.5% of the PyPI malicious samples.",
+      "results": [
+        {
+          "value": "4.0%",
+          "label": "popular PyPI releases flagged high",
+          "baseline": {
+            "value": "9.5%",
+            "label": "GuardDog 3.2.0"
+          },
+          "bar": {
+            "ours": 4,
+            "base": 9.5,
+            "better": "lower"
+          },
+          "source": "Held-out run, 199 popular PyPI releases, protocol fixed beforehand"
+        },
+        {
+          "value": "91.5%",
+          "label": "PyPI malicious samples found by either tool",
+          "source": "Bomb Squad or GuardDog, 183 of 200 DataDog samples"
+        }
+      ]
+    },
+    "adjudicator": {
+      "problem": "Maester and ScubaGear show a Microsoft 365 tenant’s security posture today, but auditors ask about the whole period, and a folder of HTML reports proves nothing. Entra’s built-in access reviews need P2 or ID Governance licences that many small businesses on Business Premium don’t have.",
+      "approach": "Adjudicator imports Maester and ScubaGear runs into an append-only, hash-chained, Ed25519-signed ledger and counts days without a run as unknown, never passing. It maps results to 513 controls across NIST CSF, CISA SCuBA, CIS, ISO 27001 and SOC 2, each with a named status and its reasons rather than a score, and exports an evidence pack with its own verify.py that an auditor runs offline. Personal data is redacted to stable tokens before storage, and Microsoft Graph access is read-only and least-privilege, with certificates or device code.",
+      "outcome": "The sample evidence pack, 28 files and 185 signed ledger entries, verifies end to end in 378 ms (median of 5 on a laptop). At v1.1.1 the repository has 545 API tests run on both SQLite and PostgreSQL in CI, 41 browser end-to-end tests with axe accessibility checks, 82 web unit tests and 17 Pester collector tests.",
+      "results": [
+        {
+          "value": "545",
+          "label": "API tests on SQLite and PostgreSQL",
+          "source": "pytest suite at v1.1.1, run in CI"
+        },
+        {
+          "value": "378 ms",
+          "label": "to verify the sample evidence pack",
+          "source": "28 files, 185 signed ledger entries, median of 5"
+        },
+        {
+          "value": "513",
+          "label": "framework controls catalogued",
+          "source": "NIST CSF 106, SCuBA 109, CIS 144, ISO 93, SOC 2 61"
+        }
+      ]
+    },
+    "jackal": {
+      "results": [
+        {
+          "value": "289",
+          "label": "backend tests, including safety-invariant suites",
+          "source": "pytest suite, all passing per the README status"
+        }
+      ]
+    },
+    "firedoor": {
+      "results": [
+        {
+          "value": "14",
+          "label": "Kubernetes resources independently audited",
+          "source": "Post-deployment audit in a disposable kind + Calico lab"
+        },
+        {
+          "value": "2/2",
+          "label": "restricted paths timed out as expected",
+          "source": "Five real HTTP probes, local lab, November 12, 2026"
+        }
+      ]
+    },
+    "lurewake": {
+      "results": [
+        {
+          "value": "26",
+          "label": "backend tests passing, including PostgreSQL integration",
+          "source": "Local run, November 3, 2026, zero failures or skips"
+        }
+      ]
+    }
   }
 }

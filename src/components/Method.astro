@@ -1,0 +1,72 @@
+---
+// "How I work": four habits, each backed by named projects. Every claim here is in that project's README.
+import { bySlug } from '../lib/portfolio';
+
+interface Props { num: string }
+const { num } = Astro.props;
+
+const principles = [
+  {
+    title: 'Benchmark against the incumbent',
+    body: 'When an established tool exists, both run on the same input and the comparison is published: file integrity against AIDE, package scanning against GuardDog, exploit forecasting against EPSS, an MCP proxy against four other gateways.',
+    refs: ['argus', 'bomb-squad', 'exploit-atlas', 'gatehouse'],
+  },
+  {
+    title: 'Score on data the tool never saw',
+    body: 'Detections are evaluated on held-out attacks with the protocol fixed before the run, and false positives are measured on benign traffic, not assumed. Snare: 0 of 600 benign agent runs touched a decoy.',
+    refs: ['bomb-squad', 'gatehouse', 'snare'],
+  },
+  {
+    title: 'Ship it like production',
+    body: 'CI on every push, real test suites (1,052 tests in Blink, 545 API tests in Adjudicator), SBOMs and build provenance on releases, and a live multi-service deployment with database migrations.',
+    refs: ['blink', 'adjudicator', 'case-zero'],
+  },
+  {
+    title: 'Say “inconclusive” when it is',
+    body: 'Missing evidence is reported as missing. WhyFi says a network diagnosis is inconclusive instead of guessing; Fang & Scale treats anything it did not observe as inconclusive, never a pass.',
+    refs: ['whyfi', 'fang-and-scale'],
+  },
+];
+---
+
+<section class="section" id="method">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num">{num}</span>
+      <h2 class="sec-title">How I work</h2>
+      <p class="sec-note">The same four habits run through every project, whatever the stack or discipline.</p>
+    </header>
+    <ol class="principles">
+      {
+        principles.map((m, i) => (
+          <li class="principle reveal">
+            <span class="p-num mono">{String(i + 1).padStart(2, '0')}</span>
+            <h3 class="p-title">{m.title}</h3>
+            <p class="p-body">{m.body}</p>
+            <p class="p-refs mono">
+              {m.refs.filter((s) => bySlug[s]).map((s) => <a href={`/work/${s}`}>{bySlug[s].title}</a>)}
+            </p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<style>
+  .principles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--rule); }
+  .principle { padding: clamp(24px, 3vw, 36px) clamp(0px, 2vw, 32px) clamp(24px, 3vw, 36px) 0; border-bottom: 1px solid var(--rule); display: grid; gap: 10px; align-content: start; }
+  .principle:nth-child(odd) { border-right: 1px solid var(--rule); }
+  .principle:nth-child(even) { padding-left: clamp(20px, 3vw, 40px); }
+  .p-num { font-size: 12px; color: var(--accent-ink); }
+  .p-title { font-size: clamp(20px, 2vw, 24px); font-weight: 600; letter-spacing: -0.025em; line-height: 1.2; }
+  .p-body { color: var(--ink-2); font-size: 15.5px; max-width: 54ch; }
+  .p-refs { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; margin-top: 4px; }
+  .p-refs a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--rule-2); text-underline-offset: 3px; }
+  .p-refs a:hover { color: var(--accent-ink); text-decoration-color: var(--accent); }
+  @media (max-width: 760px) {
+    .principles { grid-template-columns: 1fr; }
+    .principle:nth-child(odd) { border-right: 0; }
+    .principle:nth-child(even) { padding-left: 0; }
+  }
+</style>

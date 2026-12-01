@@ -1,53 +1,60 @@
 import data from '../../data/portfolio.json';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { DOMAINS, DOMAIN_IDS, DOMAIN_BY_ID } from './domains.js';
+import { ROLES, ROLE_IDS, ROLE_BY_ID } from './roles.js';
 
-export type DomainId = (typeof DOMAIN_IDS)[number];
-export type Lens = DomainId | 'all';
+export type RoleId = (typeof ROLE_IDS)[number];
+export type View = RoleId | 'all';
 export type Project = (typeof data.projects)[number];
+export type Result = Project['results'][number];
 
 export const portfolio = data;
 export const projects = data.projects as Project[];
 export const profile = data.profile;
-export { DOMAINS, DOMAIN_IDS, DOMAIN_BY_ID };
+export { ROLES, ROLE_IDS, ROLE_BY_ID };
 
-export const LENSES: Lens[] = ['all', ...(DOMAIN_IDS as DomainId[])];
-
-/** Résumé PDFs that actually exist in /public — buttons only render for these. Per-lens files fall back to default. */
+/** Résumé PDFs that actually exist in /public; buttons only render for these. Per-role files fall back to default. */
 const resumeFiles = Object.fromEntries(
   Object.entries((profile.resumes ?? {}) as Record<string, string>).filter(([, p]) => existsSync(join(process.cwd(), 'public', p))),
 );
-export const resumeFor = (lens: Lens = 'all'): string | null => resumeFiles[lens] ?? resumeFiles.default ?? null;
+export const resumeFor = (view: View = 'all'): string | null => resumeFiles[view] ?? resumeFiles.default ?? null;
 
-/** How strongly a project represents a lens, blending discipline weight with activity and curation. */
-export function relevance(p: Project, lens: Lens): number {
+const roleW = (p: Project, role: RoleId) => (p.roles as Record<string, number>)[role] ?? 0;
+
+/** How strongly a project should rank on a page: role fit first, then curation, evidence and activity. */
+export function relevance(p: Project, view: View): number {
   const activity = Math.log2(2 + p.commits.total) / 10;
-  const curated = p.featured ? 0.35 : 0;
-  if (lens === 'all') return curated * 2 + activity;
-  return (p.domains as Record<string, number>)[lens] * 1.6 + activity * 0.6 + curated * 0.5;
+  const curated = p.featured ? 0.4 - (p.featuredRank ?? 0) * 0.02 : 0;
+  const evidence = p.results.length ? 0.15 : 0;
+  if (view === 'all') return curated * 2 + evidence + activity * 0.5;
+  return roleW(p, view) * 1.8 + curated * 0.6 + evidence + activity * 0.4;
 }
 
-export const SELECTED_COUNT = 7;
+const ranked = (view: View) => [...projects].sort((a, b) => relevance(b, view) - relevance(a, view));
 
-/** Ordered slugs for the "Selected work" bento, per lens. */
-export const selection: Record<Lens, string[]> = Object.fromEntries(
-  LENSES.map((lens) => {
-    const ranked =
-      lens === 'all'
-        ? [...projects].filter((p) => p.featured).sort((a, b) => (a.featuredRank ?? 99) - (b.featuredRank ?? 99))
-        : [...projects].sort((a, b) => relevance(b, lens) - relevance(a, lens));
-    return [lens, ranked.slice(0, SELECTED_COUNT).map((p) => p.slug)];
-  }),
-) as Record<Lens, string[]>;
+/** Case-study rows shown under "Selected work". */
+export const WORK_COUNT = 6;
+export function selectionFor(view: View): Project[] {
+  if (view === 'all') return projects.filter((p) => p.featured).sort((a, b) => (a.featuredRank ?? 99) - (b.featuredRank ?? 99)).slice(0, WORK_COUNT);
+  return ranked(view)
+    .filter((p) => roleW(p, view) >= 0.3)
+    .slice(0, WORK_COUNT);
+}
 
-/** Ordered slugs for the full index, per lens (recency for "all"). */
-export const indexOrder: Record<Lens, string[]> = Object.fromEntries(
-  LENSES.map((lens) => [
-    lens,
-    lens === 'all' ? projects.map((p) => p.slug) : [...projects].sort((a, b) => relevance(b, lens) - relevance(a, lens)).map((p) => p.slug),
-  ]),
-) as Record<Lens, string[]>;
+/** Full index order: recency on the home page, relevance on role pages. */
+export const indexFor = (view: View): Project[] => (view === 'all' ? projects : ranked(view));
+
+/** Projects that count toward a role (used for role cards and index filter chips). */
+export const projectsForRole = (role: RoleId, min = 0.4) => ranked(role).filter((p) => roleW(p, role) >= min);
+
+/** The three headline figures under the hero. */
+export function heroFigures(view: View): { project: Project; result: Result }[] {
+  const pool = view === 'all' ? selectionFor('all') : ranked(view).filter((p) => roleW(p, view) >= 0.3);
+  return pool
+    .filter((p) => p.results.length)
+    .slice(0, 3)
+    .map((p) => ({ project: p, result: p.results[0] }));
+}
 
 export const bySlug = Object.fromEntries(projects.map((p) => [p.slug, p])) as Record<string, Project>;
 
@@ -61,17 +68,49 @@ export function ago(iso: string, now = Date.now()): string {
 }
 
 export const fmtDate = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { year: 'numeric', month: 'short', day: 'numeric' });
-export const fmt = (n: number) => n.toLocaleString('en-US');
+export const fmtMonth = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { year: 'numeric', month: 'short' });
 
-export function topDomains(p: Project, min = 0.35): DomainId[] {
-  return (DOMAIN_IDS as DomainId[])
-    .filter((d) => (p.domains as Record<string, number>)[d] >= min)
-    .sort((a, b) => (p.domains as Record<string, number>)[b] - (p.domains as Record<string, number>)[a]);
-}
+/** Up to n language names, most-used first. */
+export const stack = (p: Project, n = 3) => p.languages.slice(0, n).map((l) => l.name);
 
-export function lensTitle(lens: Lens) {
-  return lens === 'all' ? 'Full spectrum' : DOMAIN_BY_ID[lens].label;
-}
+export const KIND_LABEL: Record<string, string> = {
+  tool: 'Tool',
+  platform: 'Platform',
+  pipeline: 'Data pipeline',
+  app: 'App',
+  lab: 'Lab',
+  coursework: 'Coursework',
+  library: 'Library',
+};
+export const STATUS_LABEL: Record<string, string> = { active: 'Active', stable: 'Stable', prototype: 'Prototype', archived: 'Archived', coursework: 'Coursework' };
 
 /** Is this image a real screenshot (raster/gif) rather than a logo? */
 export const isScreenshot = (src?: string | null) => !!src && /\.(png|jpe?g|gif|webp)(\?|$)/i.test(src) && !/logo|lockup|brand|icon/i.test(src);
+
+/** Skills for a view, grouped into recruiter-scannable buckets. */
+const GROUPS: { id: string; label: string; domains: string[] }[] = [
+  { id: 'security', label: 'Security', domains: ['security'] },
+  { id: 'software', label: 'Software & web', domains: ['software'] },
+  { id: 'cloud', label: 'Cloud & DevOps', domains: ['cloud'] },
+  { id: 'infra', label: 'Networking & systems', domains: ['networking', 'systems'] },
+  { id: 'ai', label: 'AI', domains: ['ai'] },
+  { id: 'data', label: 'Data', domains: ['data'] },
+];
+export function skillGroups(view: View, perGroup = 12) {
+  const order = view === 'all' ? GROUPS : [...GROUPS].sort((a, b) => rank(a) - rank(b));
+  function rank(g: (typeof GROUPS)[number]) {
+    const pref = ROLE_BY_ID[view as RoleId].skillDomains as string[];
+    const i = pref.findIndex((d) => g.domains.includes(d));
+    return i === -1 ? 99 : i;
+  }
+  const langs = { id: 'languages', label: 'Languages', items: portfolio.languages.filter((l) => l.projects > 0).slice(0, 12).map((l) => l.name) };
+  const groups = order.map((g) => ({
+    id: g.id,
+    label: g.label,
+    items: portfolio.skills
+      .filter((s) => g.domains.includes(s.domain) && !portfolio.languages.some((l) => l.name.toLowerCase() === s.name.toLowerCase()))
+      .slice(0, perGroup)
+      .map((s) => s.name),
+  }));
+  return [langs, ...groups].filter((g) => g.items.length);
+}

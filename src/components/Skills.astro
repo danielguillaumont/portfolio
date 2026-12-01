@@ -1,0 +1,39 @@
+---
+// Keyword groups for recruiters and ATS-style scanning. Pulled from the projects themselves; ordered for the current role.
+import { skillGroups, type View } from '../lib/portfolio';
+
+interface Props { num: string; view: View }
+const { num, view } = Astro.props;
+const groups = skillGroups(view);
+---
+
+<section class="section" id="skills">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num">{num}</span>
+      <h2 class="sec-title">Skills, from the code</h2>
+      <p class="sec-note">Every item below is used in at least one public project on this page.</p>
+    </header>
+    <dl class="skill-groups">
+      {
+        groups.map((g) => (
+          <div class="group reveal">
+            <dt class="label">{g.label}</dt>
+            <dd>
+              <ul class="chips">{g.items.map((s) => <li class="chip">{s}</li>)}</ul>
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+  </div>
+</section>
+
+<style>
+  .skill-groups { margin: 0; display: grid; }
+  .group { display: grid; grid-template-columns: 220px 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid var(--rule); }
+  .group:last-child { border-bottom: 1px solid var(--rule); }
+  .group dt { padding-top: 5px; }
+  .group dd { margin: 0; }
+  @media (max-width: 700px) { .group { grid-template-columns: 1fr; gap: 10px; } }
+</style>

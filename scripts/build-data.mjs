@@ -5,6 +5,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { marked } from 'marked';
 import { DOMAIN_IDS, heuristicDomains, dominant, round, canonicalSkills, classifySkill } from '../src/lib/domains.js';
+import { ROLE_IDS, roleWeight } from '../src/lib/roles.js';
 
 const root = new URL('../', import.meta.url);
 const read = async (p, fallback) => {
@@ -17,7 +18,7 @@ const read = async (p, fallback) => {
 };
 
 const snapshot = await read('data/github.json');
-const enrichment = await read('data/enrichment.json', { repos: {}, lenses: null });
+const enrichment = await read('data/enrichment.json', { repos: {} });
 const overrides = await read('content/overrides.json', {});
 const profile = await read('content/profile.json');
 
@@ -68,6 +69,23 @@ function sparkline(commits, weeks = 26) {
   return bins;
 }
 
+// Result figures: the measured numbers each project is judged by (shown big, with an optional baseline bar).
+function cleanResults(list) {
+  return (Array.isArray(list) ? list : [])
+    .filter((r) => r && r.value && r.label)
+    .slice(0, 3)
+    .map((r) => ({
+      value: String(r.value),
+      label: String(r.label),
+      baseline: r.baseline?.value ? { value: String(r.baseline.value), label: String(r.baseline.label ?? '') } : null,
+      bar:
+        r.bar && Number.isFinite(+r.bar.ours) && Number.isFinite(+r.bar.base) && +r.bar.base !== +r.bar.ours
+          ? { ours: +r.bar.ours, base: +r.bar.base, better: r.bar.better === 'lower' ? 'lower' : 'higher' }
+          : null,
+      source: String(r.source ?? ''),
+    }));
+}
+
 const projects = [];
 for (const repo of snapshot.repos) {
   if (hidden.has(repo.name)) continue;
@@ -99,9 +117,11 @@ for (const repo of snapshot.repos) {
     approach: ov.approach ?? ai.approach ?? '',
     outcome: ov.outcome ?? ai.outcome ?? '',
     highlights: ov.highlights ?? ai.highlights ?? [],
+    results: cleanResults(ov.results ?? ai.results ?? []),
     kind: ov.kind ?? ai.kind ?? 'tool',
     status: ov.status ?? ai.status ?? (repo.commits.lastYear > 20 ? 'active' : 'stable'),
     domains,
+    roles: Object.fromEntries(ROLE_IDS.map((id) => [id, round(roleWeight(domains, id))])),
     dominant: dom,
     skills,
     featured: rank >= 0,
@@ -129,18 +149,6 @@ for (const repo of snapshot.repos) {
 projects.sort((a, b) => new Date(b.pushedAt) - new Date(a.pushedAt));
 
 // --- Aggregates -----------------------------------------------------------
-// Each discipline's share of the work: domain weight × activity (log-scaled commits),
-// so one huge repo can't drown out the rest.
-const activity = (p) => 1 + Math.log2(1 + p.commits.total);
-const domainScore = Object.fromEntries(DOMAIN_IDS.map((id) => [id, projects.reduce((s, p) => s + p.domains[id] * activity(p), 0)]));
-const scoreSum = Object.values(domainScore).reduce((a, b) => a + b, 0) || 1;
-const domainStats = Object.fromEntries(
-  DOMAIN_IDS.map((id) => {
-    const ps = projects.filter((p) => p.domains[id] >= 0.4).sort((a, b) => b.domains[id] * activity(b) - a.domains[id] * activity(a));
-    return [id, { share: round(domainScore[id] / scoreSum, 3), projects: ps.length, top: ps.slice(0, 3).map((p) => p.slug) }];
-  }),
-);
-
 const skillMap = new Map();
 for (const p of projects) {
   for (const s of p.skills) {
@@ -161,28 +169,17 @@ const languages = Object.entries(langTotals)
   .map(([name, v]) => ({ name, color: v.color, projects: projects.filter((p) => p.languages.some((l) => l.name === name && l.share > 0.05)).length, weight: round(v.share, 3) }))
   .sort((a, b) => b.weight - a.weight);
 
-const feed = projects
-  .flatMap((p) => p.recentCommits.map((c) => ({ ...c, repo: p.slug, title: p.title, domain: p.dominant })))
-  .sort((a, b) => new Date(b.date) - new Date(a.date))
-  .slice(0, 14);
-
-const lenses = Object.fromEntries(
-  DOMAIN_IDS.map((id) => [
-    id,
-    {
-      headline: profile.lenses?.[id]?.headline ?? enrichment.lenses?.[id]?.headline ?? '',
-      pitch: profile.lenses?.[id]?.pitch ?? enrichment.lenses?.[id]?.pitch ?? '',
-    },
-  ]),
+const roles = Object.fromEntries(
+  ROLE_IDS.map((id) => [id, { headline: profile.roles?.[id]?.headline ?? '', pitch: profile.roles?.[id]?.pitch ?? '' }]),
 );
 
 const portfolio = {
   builtAt: new Date().toISOString(),
   syncedAt: snapshot.syncedAt,
-  enrichedWith: enrichment.lenses?.model ?? Object.values(enrichment.repos)[0]?.model ?? null,
+  enrichedWith: Object.values(enrichment.repos)[0]?.model ?? null,
   user: snapshot.user,
   profile,
-  lenses,
+  roles,
   stats: {
     projects: projects.length,
     commitsTotal: projects.reduce((s, p) => s + p.commits.total, 0),
@@ -191,11 +188,8 @@ const portfolio = {
     activeLast30: projects.filter((p) => now - new Date(p.pushedAt) < 30 * 864e5).length,
     languages: languages.length,
   },
-  domainStats,
   skills,
   languages,
-  contributions: snapshot.contributions.days,
-  feed,
   projects,
 };
 

@@ -1,0 +1,81 @@
+---
+// One case study on the home/role page: text + headline result on one side, screenshot (or spec card) on the other.
+import { KIND_LABEL, STATUS_LABEL, fmtMonth, isScreenshot, stack, type Project } from '../lib/portfolio';
+import ResultFigure from './ResultFigure.astro';
+import SpecCard from './SpecCard.astro';
+
+interface Props { p: Project; n: number }
+const { p, n } = Astro.props;
+const shot = isScreenshot(p.image) ? p.image : null;
+const result = p.results[0];
+const tags = [...new Set([...stack(p, 3), ...p.skills.slice(0, 5).map((s) => s.name)])].slice(0, 7);
+const blurb = p.problem || p.summary;
+const live = p.homepage && !/github\.com/.test(p.homepage) ? p.homepage : null;
+---
+
+<article class="row reveal" style={`view-transition-name: work-${p.slug}`}>
+  <div class="row-text">
+    <p class="row-meta label">
+      <span class="label-accent">{String(n).padStart(2, '0')}</span>
+      <span>{KIND_LABEL[p.kind] ?? p.kind}</span>
+      <span>{STATUS_LABEL[p.status] ?? p.status}</span>
+      <span>Updated {fmtMonth(p.pushedAt)}</span>
+    </p>
+    <h3 class="row-title"><a href={`/work/${p.slug}`}>{p.title}</a></h3>
+    <p class="row-tag">{p.tagline}</p>
+    {blurb && blurb !== p.tagline && <p class="row-blurb">{blurb}</p>}
+    {result && <div class="row-fig"><p class="label row-fig-cap">Headline result</p><ResultFigure result={result} project={p} size="md" link={false} bare /></div>}
+    <ul class="chips row-tags" aria-label="Stack">{tags.map((t) => <li class="chip">{t}</li>)}</ul>
+    <p class="row-links">
+      <a class="arrow-link" href={`/work/${p.slug}`}>Read the case study <span aria-hidden="true">→</span></a>
+      {live && <a class="link" href={live} target="_blank" rel="noopener">Live demo ↗</a>}
+      <a class="link" href={p.url} target="_blank" rel="noopener">Source ↗</a>
+    </p>
+  </div>
+  <a class="row-media" href={`/work/${p.slug}`} tabindex="-1" aria-hidden="true">
+    {shot ? (
+      <figure class="shot">
+        <img src={shot} alt="" loading="lazy" decoding="async" />
+      </figure>
+    ) : (
+      <SpecCard p={p} />
+    )}
+  </a>
+</article>
+
+<style>
+  .row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: clamp(24px, 4vw, 56px);
+    padding-block: clamp(32px, 4.5vw, 56px);
+    border-top: 1px solid var(--rule);
+  }
+  .row:first-child { border-top: 0; padding-top: 0; }
+  .row-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .row-title { margin-top: 14px; font-size: clamp(28px, 3.2vw, 40px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; }
+  .row-title a:hover { color: var(--accent-ink); }
+  .row-tag { margin-top: 10px; font-size: 18px; line-height: 1.4; color: var(--ink); max-width: 42ch; }
+  .row-blurb { margin-top: 10px; color: var(--ink-2); font-size: 15px; max-width: 56ch; }
+  .row-fig { margin-top: 24px; padding: 18px 18px 16px; background: var(--card); border: 1px solid var(--rule); }
+  .row-fig-cap { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+  .row-tags { margin-top: 20px; }
+  .row-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 22px; font-size: 14px; }
+  .row-media { display: block; align-self: start; position: sticky; top: 88px; }
+  .shot {
+    margin: 0;
+    border: 1px solid var(--rule);
+    background: var(--card);
+    padding: 8px;
+    box-shadow: var(--shadow);
+    transition: transform 0.4s var(--ease);
+  }
+  .shot img { width: 100%; height: auto; max-height: 520px; object-fit: cover; object-position: top; border: 1px solid var(--rule); }
+  .row-media:hover .shot { transform: translateY(-3px); }
+  .row-media :global(.spec) { border: 1px solid var(--rule); }
+
+  @media (max-width: 900px) {
+    .row { grid-template-columns: 1fr; }
+    .row-media { position: static; order: -1; }
+  }
+</style>

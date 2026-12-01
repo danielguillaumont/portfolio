@@ -1,112 +1,113 @@
 #!/usr/bin/env node
-// Social preview images (1200×630 PNG) for the home page, each lens page and every project,
-// so links on LinkedIn / résumés / Slack unfurl with on-brand art. SVG → PNG via sharp.
+// Social preview images (1200×630 PNG) for the home page, each role page and every project,
+// so links on LinkedIn, résumés, email and Slack unfurl as a clean "lab report" card.
+// SVG → PNG via sharp.
 import sharp from 'sharp';
 import { mkdir, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { DOMAINS, DOMAIN_BY_ID } from '../src/lib/domains.js';
+import { ROLES } from '../src/lib/roles.js';
 
 const root = new URL('../', import.meta.url);
 const data = JSON.parse(await readFile(new URL('data/portfolio.json', root), 'utf8'));
-const { profile } = data;
+const { profile, projects } = data;
 const host = new URL(process.env.SITE_URL || profile.site).host;
-const W = 1200, H = 630;
-const FONT = "Geist, 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif";
+const W = 1200, H = 630, PAD = 72;
+const C = { paper: '#f5f3ee', card: '#fbfaf7', ink: '#121212', ink2: '#3a3a3a', muted: '#6b675f', rule: '#d9d4ca', accent: '#e5481f', base: '#b9b2a4', grid: 'rgba(18,18,18,0.05)' };
+const SANS = "Geist, 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif";
+const MONO = "'Geist Mono', Consolas, 'DejaVu Sans Mono', monospace";
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 function wrap(text, max) {
-  const words = String(text).split(/\s+/);
   const lines = [''];
-  for (const w of words) {
+  for (const w of String(text).split(/\s+/)) {
     if ((lines.at(-1) + ' ' + w).trim().length > max) lines.push(w);
     else lines[lines.length - 1] = (lines.at(-1) + ' ' + w).trim();
   }
   return lines;
 }
+const text = (x, y, size, content, { weight = 500, fill = C.ink, family = SANS, ls = -0.02, anchor = 'start' } = {}) =>
+  `<text x="${x}" y="${y}" font-family="${family}" font-size="${size}" font-weight="${weight}" fill="${fill}" letter-spacing="${(size * ls).toFixed(2)}" text-anchor="${anchor}">${esc(content)}</text>`;
+const label = (x, y, content, fill = C.muted) => text(x, y, 15, content.toUpperCase(), { family: MONO, ls: 0.08, fill, weight: 500 });
 
 const frame = (inner) => `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
-  <defs>
-    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(255,255,255,0.045)"/></pattern>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <linearGradient id="spec" x1="0" x2="1">${DOMAINS.map((d, i) => `<stop offset="${i / 6}" stop-color="${d.color}"/>`).join('')}</linearGradient>
-  </defs>
-  <rect width="${W}" height="${H}" fill="#06070a"/>
+  <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="${C.grid}"/></pattern></defs>
+  <rect width="${W}" height="${H}" fill="${C.paper}"/>
   <rect width="${W}" height="${H}" fill="url(#g)"/>
+  <rect x="${PAD}" y="56" width="44" height="44" rx="4" fill="${C.ink}"/>
+  ${text(PAD + 20, 86, 19, 'DG', { weight: 700, fill: C.paper, anchor: 'middle', ls: -0.03 })}
+  <rect x="${PAD + 35}" y="91" width="6" height="6" fill="${C.accent}"/>
+  ${text(PAD + 62, 76, 21, profile.name, { weight: 600 })}
+  ${text(PAD + 62, 98, 15, 'Software engineer · security focus', { family: MONO, fill: C.muted, ls: 0 })}
   ${inner}
-  <rect x="0" y="${H - 6}" width="${W}" height="6" fill="url(#spec)"/>
+  <line x1="${PAD}" y1="${H - 64}" x2="${W - PAD}" y2="${H - 64}" stroke="${C.ink}" stroke-width="1.5"/>
+  ${text(PAD, H - 32, 16, host, { family: MONO, fill: C.ink2, ls: 0 })}
+  ${text(W - PAD, H - 32, 16, `${profile.graduation} · ${profile.location}`, { family: MONO, fill: C.muted, ls: 0, anchor: 'end' })}
 </svg>`;
 
-function prism(focus) {
-  const cx = 820, cy = 300, s = 150, h = (s * Math.sqrt(3)) / 2;
-  const A = [cx, cy - (h * 2) / 3], BL = [cx - s / 2, cy + h / 3], BR = [cx + s / 2, cy + h / 3];
-  const E = [A[0] + (BL[0] - A[0]) * 0.58, A[1] + (BL[1] - A[1]) * 0.58];
-  const rays = DOMAINS.map((d, i) => {
-    const t = 0.36 + (0.42 * i) / 6;
-    const X = [A[0] + (BR[0] - A[0]) * t, A[1] + (BR[1] - A[1]) * t];
-    const Ty = 130 + i * 58;
-    const on = !focus || focus === d.id;
-    const a = on ? 1 : 0.18;
-    return `<g filter="url(#glow)" opacity="${a}"><line x1="${X[0]}" y1="${X[1]}" x2="${W}" y2="${Ty}" stroke="${d.color}" stroke-width="${focus === d.id ? 4 : 2.2}"/></g>`;
-  });
-  return `<line x1="420" y1="520" x2="${E[0]}" y2="${E[1]}" stroke="white" stroke-opacity="0.85" stroke-width="2" filter="url(#glow)"/>
-  ${rays.join('')}
-  <path d="M${A} L${BR} L${BL} Z" fill="#0b0d12" fill-opacity="0.85" stroke="#eceef3" stroke-width="2.5" stroke-linejoin="round" filter="url(#glow)"/>`;
+/** A result figure panel at (x, y), width w: big orange number, label, optional bars vs baseline. */
+function figure(x, y, w, project, r) {
+  const parts = [
+    `<rect x="${x}" y="${y}" width="${w}" height="${r.bar ? 300 : 230}" fill="${C.card}" stroke="${C.rule}"/>`,
+    label(x + 28, y + 42, project.title),
+    `<line x1="${x + 28}" y1="${y + 58}" x2="${x + w - 28}" y2="${y + 58}" stroke="${C.rule}"/>`,
+    text(x + 28, y + 140, 84, r.value, { weight: 650, fill: C.accent, ls: -0.045 }),
+    ...wrap(r.label, 30).slice(0, 2).map((l, i) => text(x + 28, y + 182 + i * 26, 21, l, { weight: 450 })),
+  ];
+  if (r.bar) {
+    const max = Math.max(r.bar.ours, r.bar.base);
+    const track = w - 56 - 120;
+    const by = y + 236;
+    [[project.title, r.bar.ours, C.accent, r.value], [r.baseline?.label ?? 'baseline', r.bar.base, C.base, r.baseline?.value ?? '']].forEach(([name, v, color, val], i) => {
+      const yy = by + i * 26;
+      parts.push(
+        text(x + 28, yy + 9, 13, String(name).slice(0, 20), { family: MONO, fill: C.muted, ls: 0 }),
+        `<rect x="${x + 178}" y="${yy}" width="${track - 90}" height="10" fill="#ece9e2"/>`,
+        `<rect x="${x + 178}" y="${yy}" width="${Math.max(3, ((track - 90) * v) / max).toFixed(1)}" height="10" fill="${color}"/>`,
+        text(x + w - 28, yy + 9, 13, val, { family: MONO, ls: 0, anchor: 'end' }),
+      );
+    });
+  }
+  return parts.join('\n');
 }
 
-function waves(domains, slug) {
-  let h = 2166136261;
-  for (const c of slug) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
-  const rand = () => ((h = Math.imul(h ^ (h >>> 15), 2246822507)) >>> 0) / 4294967296;
-  return DOMAINS.filter((d) => (domains[d.id] ?? 0) >= 0.12)
-    .map((d, gi) => {
-      const w = domains[d.id];
-      const lines = Math.max(1, Math.round(w * 7));
-      const freq = 2 + gi * 0.5 + rand() * 2;
-      const phase = rand() * Math.PI * 2;
-      return Array.from({ length: lines }, (_, i) => {
-        const t = lines === 1 ? 0 : i / (lines - 1) - 0.5;
-        let p = '';
-        for (let x = 0; x <= W; x += 5) {
-          const y = 300 + t * 60 * w + Math.sin((x / W) * Math.PI * 2 * freq + phase + t) * (60 + w * 110) * (1 - Math.abs(t) * 0.5);
-          p += `${x ? 'L' : 'M'}${x} ${y.toFixed(1)}`;
-        }
-        return `<path d="${p}" fill="none" stroke="${d.color}" stroke-opacity="${(0.2 + 0.6 * w).toFixed(2)}" stroke-width="1.6"/>`;
-      }).join('');
-    })
-    .join('');
-}
+const weightFor = (p, role) => (p.roles?.[role] ?? 0) * 1.8 + (p.featured ? 0.4 : 0);
+const bestFigure = (role) => {
+  const pool = projects.filter((p) => p.results?.length && (!role || (p.roles?.[role] ?? 0) >= 0.3));
+  pool.sort((a, b) => (role ? weightFor(b, role) - weightFor(a, role) : (a.featuredRank ?? 99) - (b.featuredRank ?? 99)));
+  return pool[0] ? { p: pool[0], r: pool[0].results[0] } : null;
+};
 
-const text = (x, y, size, content, { weight = 600, fill = '#eceef3', family = FONT, style = 'normal', ls = -0.03 } = {}) =>
-  `<text x="${x}" y="${y}" font-family="${family}" font-size="${size}" font-weight="${weight}" font-style="${style}" fill="${fill}" letter-spacing="${size * ls}">${esc(content)}</text>`;
+function card({ kicker, title, lines, fig }) {
+  const leftW = fig ? 600 : W - PAD * 2;
+  const titleLines = wrap(title, fig ? 18 : 30).slice(0, 3);
+  const size = titleLines.length > 2 ? 56 : 66;
+  const top = 200;
+  const inner = [
+    label(PAD, top - 30, kicker, C.accent),
+    ...titleLines.map((l, i) => text(PAD, top + 40 + i * (size * 1.04), size, l, { weight: 650, ls: -0.045 })),
+    ...lines.slice(0, 3).map((l, i) => text(PAD, top + 40 + (titleLines.length - 1) * size * 1.04 + 56 + i * 32, 23, l, { fill: C.ink2, weight: 400, ls: -0.01 })),
+    fig ? figure(W - PAD - 440, 150, 440, fig.p, fig.r) : '',
+  ];
+  void leftW;
+  return frame(inner.join('\n'));
+}
 
 const outDir = new URL('public/', root);
 await mkdir(new URL('og/', outDir), { recursive: true });
 const jobs = [];
+const render = (file, svg) => jobs.push(sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toFile(fileURLToPath(new URL(file, outDir))));
 
-const home = (lens) => {
-  const d = lens ? DOMAIN_BY_ID[lens] : null;
-  const role = d ? d.role : 'Engineer across the full spectrum';
-  const sub = d ? (data.lenses[lens]?.headline || d.blurb) : 'Security · Systems · Networking · Software · Cloud · AI · Data';
-  return frame(`${prism(lens)}
-    ${text(72, 118, 26, profile.name.toUpperCase(), { weight: 500, fill: '#9ba0ae', ls: 0.12 })}
-    ${wrap(role, 18).map((l, i) => text(72, 230 + i * 84, 78, l, { fill: d ? d.color : '#eceef3' })).join('')}
-    ${wrap(sub, 40).slice(0, 3).map((l, i) => text(72, 430 + i * 38, 28, l, { weight: 400, fill: '#9ba0ae', ls: -0.01 })).join('')}
-    ${text(72, 585, 22, host + (lens ? `/${lens}` : ''), { weight: 500, fill: '#646a7a', ls: 0.02 })}`);
-};
-jobs.push(['og.png', home(null)]);
-for (const d of DOMAINS) jobs.push([`og-${d.id}.png`, home(d.id)]);
-
-for (const p of data.projects) {
-  const d = DOMAIN_BY_ID[p.dominant];
-  const svg = frame(`<g opacity="0.95">${waves(p.domains, p.slug)}</g>
-    <rect width="${W}" height="${H}" fill="url(#fade)"/>
-    <defs><linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#06070a" stop-opacity="0"/><stop offset="0.75" stop-color="#06070a" stop-opacity="0.8"/></linearGradient></defs>
-    ${text(72, 110, 24, `${d.label.toUpperCase()} · ${String(p.kind).toUpperCase()}`, { weight: 500, fill: d.color, ls: 0.12 })}
-    ${text(72, 380, p.title.length > 16 ? 88 : 116, p.title, { ls: -0.05 })}
-    ${wrap(p.tagline, 52).slice(0, 2).map((l, i) => text(72, 450 + i * 40, 30, l, { weight: 400, fill: '#b8bcc8', ls: -0.01 })).join('')}
-    ${text(72, 585, 22, `${host}/work/${p.slug}`, { weight: 500, fill: '#646a7a', ls: 0.02 })}`);
-  jobs.push([`og/${p.slug}.png`, svg]);
+render(
+  'og.png',
+  card({ kicker: 'Portfolio', title: profile.role.replace(/\.$/, ''), lines: wrap(profile.pitch, 40), fig: bestFigure(null) }),
+);
+for (const r of ROLES) {
+  const copy = data.roles?.[r.id] ?? {};
+  render(`og-${r.id}.png`, card({ kicker: `/${r.id} · ${r.title}`, title: copy.headline || r.title, lines: [], fig: bestFigure(r.id) }));
 }
-
-await Promise.all(jobs.map(([file, svg]) => sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toFile(fileURLToPath(new URL(file, outDir)))));
+for (const p of projects) {
+  const fig = p.results?.[0] ? { p, r: p.results[0] } : null;
+  render(`og/${p.slug}.png`, card({ kicker: `Case study · ${p.kind}`, title: p.title, lines: wrap(p.tagline, fig ? 34 : 60), fig }));
+}
+await Promise.all(jobs);
 console.log(`Rendered ${jobs.length} social images.`);

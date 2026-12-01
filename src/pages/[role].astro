@@ -1,0 +1,12 @@
+---
+// One page per kind of application: /security, /software, /networking, /cloud, /ai, /data.
+import Home from '../components/Home.astro';
+import { ROLE_IDS } from '../lib/roles.js';
+
+export function getStaticPaths() {
+  return ROLE_IDS.map((role) => ({ params: { role } }));
+}
+const { role } = Astro.params;
+---
+
+<Home view={role as any} />

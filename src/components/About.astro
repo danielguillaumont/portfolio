@@ -1,73 +1,89 @@
 ---
-import { DOMAIN_BY_ID, profile, portfolio, resumeFor } from '../lib/portfolio';
-const user = portfolio.user;
+import { profile, resumeFor, type View } from '../lib/portfolio';
+
+interface Props { num: string; view: View }
+const { num, view } = Astro.props;
+const resume = resumeFor(view);
+const edu = profile.education?.[0];
 ---
 
 <section class="section" id="about">
-  <div class="wrap about">
-    <div class="about-left">
-      <p class="kicker reveal"><span class="num">06</span> About</p>
-      <h2 class="section-title reveal">Generalist by design, <span class="serif">specialist on demand.</span></h2>
-      <p class="lede reveal">{profile.intro}</p>
-      <p class="lede reveal">{user.bio}</p>
-
-      <dl class="facts reveal">
-        <div><dt>Based in</dt><dd>{profile.location}</dd></div>
-        <div><dt>Status</dt><dd>{profile.availability}</dd></div>
-        {
-          profile.education.map((e) => (
-            <div><dt>Education</dt><dd>{[e.school, e.program, e.years].filter(Boolean).join(' · ')}</dd></div>
-          ))
-        }
-        <div>
-          <dt>Certifications</dt>
-          <dd class="certs">
-            {profile.certifications.map((c) => (
-              <span class="cert" style={`--c:${DOMAIN_BY_ID[c.domain].color}`}>
-                <b>{c.name}</b><span>{c.issuer}</span>
-              </span>
-            ))}
-          </dd>
-        </div>
-      </dl>
-    </div>
-
-    <div class="contact spot reveal" id="contact">
-      <p class="contact-k mono">Contact</p>
-      <p class="contact-title">Hiring for security, infrastructure, software, AI or data? <span class="serif">Let's talk.</span></p>
-      <div class="contact-actions">
-        {
-          profile.email && (
-            <button class="btn primary" type="button" data-copy={profile.email}>
-              <span data-copy-label>{profile.email}</span>
-            </button>
-          )
-        }
-        {resumeFor() && <a class="btn" href={resumeFor()!} data-resume-link>Download résumé</a>}
-        <a class="btn" href={`https://github.com/${profile.github}`} target="_blank" rel="noopener">GitHub ↗</a>
-        {profile.linkedin && <a class="btn" href={profile.linkedin} target="_blank" rel="noopener">LinkedIn ↗</a>}
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num">{num}</span>
+      <h2 class="sec-title">About</h2>
+    </header>
+    <div class="about-grid">
+      <div class="about-text">
+        {profile.about.map((para) => <p>{para}</p>)}
+        <dl class="about-facts">
+          {
+            edu && (
+              <div>
+                <dt class="label">Education</dt>
+                <dd>{edu.school} — {edu.program}{edu.years && <span class="mono"> {edu.years}</span>}</dd>
+              </div>
+            )
+          }
+          {profile.certifications.map((c) => (
+            <div>
+              <dt class="label">Certification</dt>
+              <dd>{c.name} <span class="muted">· {c.issuer}</span></dd>
+            </div>
+          ))}
+          <div>
+            <dt class="label">Based in</dt>
+            <dd>{profile.location}</dd>
+          </div>
+        </dl>
       </div>
-      <p class="contact-tip mono">Tip: press <kbd data-mod>Ctrl K</kbd> anywhere to jump around.</p>
+
+      <aside class="contact grid-paper" aria-label="Contact">
+        <p class="label label-accent">Contact</p>
+        <p class="contact-title">{profile.availability}.</p>
+        <p class="contact-sub">{profile.graduation}. Happy to talk about any project on this site.</p>
+        <div class="contact-actions">
+          {profile.email && <a class="btn btn-primary" href={`mailto:${profile.email}`}>Email {profile.shortName}</a>}
+          {resume && <a class="btn btn-ghost" href={resume}>Résumé (PDF)</a>}
+        </div>
+        <ul class="contact-list mono">
+          {
+            profile.email && (
+              <li>
+                <span>{profile.email}</span>
+                <button type="button" class="copy" data-copy={profile.email}>Copy</button>
+              </li>
+            )
+          }
+          {profile.linkedin && <li><a href={profile.linkedin} rel="me noopener" target="_blank">{profile.linkedin.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')} ↗</a></li>}
+          <li><a href={`https://github.com/${profile.github}`} rel="me noopener" target="_blank">github.com/{profile.github} ↗</a></li>
+        </ul>
+      </aside>
     </div>
   </div>
 </section>
 
 <style>
-  .about { display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; align-items: start; }
-  @media (max-width: 960px) { .about { grid-template-columns: 1fr; } }
-  .facts { margin: 40px 0 0; display: grid; border-top: 1px solid var(--line); }
-  .facts div { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-  .facts dt { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--dim); padding-top: 3px; }
-  .facts dd { margin: 0; color: var(--text); }
-  @media (max-width: 560px) { .facts div { grid-template-columns: 1fr; gap: 4px; } }
-  .certs { display: flex; flex-wrap: wrap; gap: 10px; }
-  .cert { display: grid; padding: 10px 14px; border-radius: 12px; border: 1px solid color-mix(in oklab, var(--c) 40%, transparent); background: color-mix(in oklab, var(--c) 7%, transparent); }
-  .cert b { font-weight: 560; font-size: 14.5px; }
-  .cert span { font-size: 12px; color: var(--muted); }
-
-  .contact { position: sticky; top: 100px; padding: 36px 32px; border-radius: 24px; background: radial-gradient(120% 80% at 100% 0%, color-mix(in oklab, var(--accent) 14%, transparent), transparent 60%), var(--bg-2); }
-  .contact-k { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); }
-  .contact-title { margin-top: 16px; font-size: clamp(28px, 2.8vw, 38px); line-height: 1.1; letter-spacing: -0.035em; font-weight: 560; }
-  .contact-actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; }
-  .contact-tip { margin-top: 26px; font-size: 12px; color: var(--dim); }
+  .about-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
+  .about-text { display: grid; gap: 16px; font-size: 17px; line-height: 1.6; color: var(--ink-2); max-width: 62ch; }
+  .about-facts { margin: 12px 0 0; display: grid; border-top: 1px solid var(--rule); }
+  .about-facts > div { display: grid; grid-template-columns: 130px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: 15px; }
+  .about-facts dt { padding-top: 3px; }
+  .about-facts dd { margin: 0; color: var(--ink); }
+  .about-facts .mono { font-size: 12.5px; color: var(--muted); }
+  .muted { color: var(--muted); }
+  .contact { position: sticky; top: 88px; border: 1px solid var(--ink); background-color: var(--card); padding: clamp(22px, 3vw, 32px); display: grid; gap: 12px; }
+  .contact-title { font-size: 26px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; }
+  .contact-sub { color: var(--ink-2); font-size: 15px; }
+  .contact-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .contact-list { list-style: none; margin: 8px 0 0; padding: 0; font-size: 12.5px; display: grid; }
+  .contact-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid var(--rule); overflow-wrap: anywhere; }
+  .contact-list a:hover { color: var(--accent-ink); }
+  .copy { font-size: 11px; padding: 3px 8px; border: 1px solid var(--rule-2); border-radius: 3px; color: var(--ink-2); flex: none; }
+  .copy:hover { border-color: var(--ink); color: var(--ink); }
+  @media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .contact { position: static; }
+    .about-facts > div { grid-template-columns: 1fr; gap: 2px; }
+  }
 </style>
