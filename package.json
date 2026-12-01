@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/og.mjs && astro build",
+    "build": "node scripts/build-data.mjs && node scripts/og.mjs && astro build",
     "preview": "astro preview",
     "astro": "astro",
     "sync": "node scripts/sync-github.mjs",
