@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-01T03:56:54.547Z",
-  "syncedAt": "2026-12-01T03:33:20.076Z",
+  "builtAt": "2026-12-01T04:09:16.722Z",
+  "syncedAt": "2026-12-01T04:09:16.053Z",
   "enrichedWith": "seed: Claude Code README analysis",
   "user": {
     "name": "Daniel Guillaumont",
@@ -102,7 +102,7 @@
     "projects": 20,
     "commitsTotal": 1595,
     "commitsLastYear": 1595,
-    "contributions": 2341,
+    "contributions": 2343,
     "activeLast30": 14,
     "languages": 19
   },
@@ -1963,11 +1963,11 @@
     ],
     [
       "2026-03-29",
-      19
+      17
     ],
     [
       "2026-03-30",
-      0
+      2
     ],
     [
       "2026-03-31",
@@ -2679,11 +2679,11 @@
     ],
     [
       "2026-09-24",
-      2
+      1
     ],
     [
       "2026-09-25",
-      23
+      24
     ],
     [
       "2026-09-26",
@@ -2695,11 +2695,11 @@
     ],
     [
       "2026-09-28",
-      4
+      3
     ],
     [
       "2026-09-29",
-      9
+      10
     ],
     [
       "2026-09-30",
@@ -2835,11 +2835,11 @@
     ],
     [
       "2026-11-02",
-      25
+      24
     ],
     [
       "2026-11-03",
-      24
+      25
     ],
     [
       "2026-11-04",
@@ -2919,7 +2919,7 @@
     ],
     [
       "2026-11-23",
-      10
+      9
     ],
     [
       "2026-11-24",
@@ -2931,7 +2931,7 @@
     ],
     [
       "2026-11-26",
-      323
+      324
     ],
     [
       "2026-11-27",
@@ -2943,11 +2943,15 @@
     ],
     [
       "2026-11-29",
-      124
+      123
     ],
     [
       "2026-11-30",
-      68
+      70
+    ],
+    [
+      "2026-12-01",
+      1
     ]
   ],
   "feed": [
@@ -5104,8 +5108,8 @@
         0,
         0,
         0,
-        39,
-        19,
+        40,
+        18,
         42
       ],
       "readmeHtml": "<h1>Exploit Atlas</h1>\n<p><strong>How fast does a CVE become a confirmed exploit, which new CVEs are next, and is one of them in your dependencies?</strong></p>\n<p>Exploit Atlas joins <strong>CISA KEV</strong>, <strong>NVD</strong>, the <strong>CVE List</strong>, the full daily <strong>FIRST EPSS</strong> history, <strong>ExploitDB</strong>, public exploit signals from <strong>PoC-in-GitHub</strong>, <strong>Nuclei</strong> and <strong>Metasploit</strong>, and <strong>OSV</strong> package advisories. It rebuilds them every day into three things you can use:</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th></th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong><a href=\"https://danielguillaumont.github.io/exploit-atlas/\">Exploit Clock</a></strong></td>\n<td>The days from a CVE&#39;s publication to CISA&#39;s confirmation that it is exploited, for every KEV CVE, and whether public exploits and EPSS signalled it first.</td>\n</tr>\n<tr>\n<td><strong><a href=\"https://danielguillaumont.github.io/exploit-atlas/watchlist.html\">Forecast watchlist</a></strong></td>\n<td>Every new CVE scored daily for the chance CISA adds it to KEV within 30 days, logged before the answer is known, and graded in public on the <a href=\"https://danielguillaumont.github.io/exploit-atlas/record.html\">forecast record</a>.</td>\n</tr>\n<tr>\n<td><strong><a href=\"https://danielguillaumont.github.io/exploit-atlas/check.html\">Dependency check</a></strong></td>\n<td>Drop in a lockfile or SBOM: the CVEs that affect your npm, PyPI, Go and Maven versions, sorted by evidence of attack. The file never leaves your browser.</td>\n</tr>\n</tbody></table>\n<p><img src=\"https://raw.githubusercontent.com/danielguillaumont/exploit-atlas/main/docs/screenshots/exploit-clock.png\" loading=\"lazy\" alt=\"Exploit Clock homepage showing the median days from NVD publication to CISA KEV confirmation\"></p>\n<h2>What the clock found</h2>\n<p>Of <strong>923</strong> KEV CVEs that NVD published between November 5, 2021 and November 23, 2026 (KEV catalog of November 25, 2026):</p>\n<ul>\n<li>Half were confirmed exploited within <strong>7 days</strong> of NVD publication; <strong>25.9%</strong> by the publication day itself.</li>\n<li><strong>7.8%</strong> waited more than a year.</li>\n<li>EPSS reached 0.10 before the KEV date for <strong>150 of 704</strong> CVEs it had already scored by then (21.3%).</li>\n</ul>\n<p>The site recomputes these figures from each day&#39;s data and states the source dates next to them. <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/research/exploit-clock-2026-11.md\">Full write-up</a> · <a href=\"https://danielguillaumont.github.io/exploit-atlas/cve.html?id=CVE-2021-44228\">look up any CVE</a></p>\n<h2>Predicting the clock</h2>\n<p>An out-of-time test asked: 1, 7 or 30 days after publication, which CVEs will CISA add to KEV within 30 days? A model built only from what was known that day (that day&#39;s EPSS score, ExploitDB, and the CNA&#39;s past KEV rate) ranked the whole population better than EPSS, but <strong>not the top of the list</strong>, where EPSS stayed as good or better from day 7 on. On day 1, its top 5% caught <strong>67 of 196</strong> KEV additions in 2024–2026, against <strong>30</strong> for EPSS.</p>\n<p>Every new CVE is now scored daily into an append-only log, a prospective test of the same claim. The top 1% is the <a href=\"https://danielguillaumont.github.io/exploit-atlas/watchlist.html\">watchlist</a>, and the <a href=\"https://danielguillaumont.github.io/exploit-atlas/record.html\">forecast record</a> compares it with EPSS on the same CVEs and days as their windows close. <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/research/exploit-clock-prediction-2026-11.md\">Results and limits</a> · <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/model-card.md\">model card</a></p>\n<table>\n<thead>\n<tr>\n<th>Watchlist</th>\n<th>CVE clock</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/screenshots/watchlist.png\"><img src=\"https://raw.githubusercontent.com/danielguillaumont/exploit-atlas/main/docs/screenshots/watchlist.png\" loading=\"lazy\" alt=\"Watchlist of new CVEs ranked by the chance of a KEV addition within 30 days, with the tested hit rate\"></a></td>\n<td><a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/screenshots/cve-clock.png\"><img src=\"https://raw.githubusercontent.com/danielguillaumont/exploit-atlas/main/docs/screenshots/cve-clock.png\" loading=\"lazy\" alt=\"Timeline for one CVE from NVD publication to KEV confirmation\"></a></td>\n</tr>\n</tbody></table>\n<h2>Checking your dependencies</h2>\n<p>Dependency scanners list every advisory. The <a href=\"https://danielguillaumont.github.io/exploit-atlas/check.html\">dependency check</a> adds the evidence they lack: which of those CVEs CISA lists as exploited, which have public exploit code, and which are on the forecast watchlist. It reads <code>package-lock.json</code>, <code>requirements.txt</code>, <code>poetry.lock</code>, <code>go.sum</code>, <code>go.mod</code>, Maven dependency lists, and CycloneDX or SPDX SBOMs, and compares each version in its ecosystem&#39;s own order.</p>\n<p>Run the same check on every pull request with the GitHub Action, or from a clone with <code>node apps/web/cli/check.mjs</code>:</p>\n<pre><code class=\"language-yaml\">- uses: actions/checkout@v7\n- uses: danielguillaumont/exploit-atlas@main\n  with:\n    fail-on: kev   # optional: fail only when a dependency has a CVE in CISA KEV\n</code></pre>\n<p>It finds your lockfiles and SBOMs, writes a summary to the job page, and annotates each KEV-listed CVE.</p>\n<p>In the package data of November 27, 2026, <strong>40,484</strong> advisories from the GitHub, PyPA and Go databases cover <strong>10,582</strong> packages and name <strong>25,533</strong> CVEs. In the clock export of the same day (KEV catalog of November 25, 2026), <strong>98</strong> of those CVEs are in CISA KEV and <strong>1,812</strong> have public exploit code. <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/methodology.md#dependency-check\">Method and limits</a></p>\n<p><img src=\"https://raw.githubusercontent.com/danielguillaumont/exploit-atlas/main/docs/screenshots/dependency-check.png\" loading=\"lazy\" alt=\"Dependency check results for an example SBOM, with Log4Shell listed first as in CISA KEV\"></p>\n<h2>Follow along</h2>\n<ul>\n<li><strong><a href=\"https://danielguillaumont.github.io/exploit-atlas/today.html\">Morning brief</a>:</strong> yesterday&#39;s KEV additions, new public exploit signals, forecast rises and closed forecasts, each under its source date. By <a href=\"https://danielguillaumont.github.io/exploit-atlas/clock/daily.xml\">Atom feed</a>, <a href=\"https://buttondown.com/exploitclock\">email</a> or <a href=\"https://bsky.app/profile/exploitclock.bsky.social\">Bluesky</a>.</li>\n<li><strong><a href=\"https://danielguillaumont.github.io/exploit-atlas/brief.html\">Weekly brief</a>:</strong> each week&#39;s KEV additions with their clocks, and how the frozen watchlist fared.</li>\n<li><strong><a href=\"https://danielguillaumont.github.io/exploit-atlas/stack.html\">Your stack</a>:</strong> your vendors and products, with their KEV CVEs, open forecasts and a feed per vendor.</li>\n</ul>\n<h2>How it&#39;s built</h2>\n<p><strong>Python · DuckDB · dbt · React · TypeScript · Vite · Playwright · GitHub Actions</strong></p>\n<ul>\n<li><strong>An unattended daily pipeline.</strong> A scheduled workflow downloads and validates nine public sources, rebuilds the DuckDB warehouse with dbt and its data tests, scores every new CVE, publishes hashed releases, writes the morning brief, posts it, and redeploys the site. It runs on GitHub Actions, Releases and Pages, with no server to host.</li>\n<li><strong>Claims tested the honest way.</strong> The forecast was fixed before its test years were scored and is compared with EPSS on the same CVEs and dates, with paired bootstrap intervals. Live scores go into an append-only log that is never rewritten, so the public record cannot be tuned after the fact.</li>\n<li><strong>Evidence rules in code.</strong> Every published figure is computed from a dated source snapshot and states its denominator. Missing values stay missing and are counted. Source dates come from the sources, never from the download time.</li>\n<li><strong>A verified site.</strong> Each file the site renders is pinned by SHA-256 in a manifest. The build, the Pages staging step and the browser each re-check it, and browser tests confirm that tampered data is refused, not shown.</li>\n<li><strong>Private by design.</strong> Stacks, SBOMs and lockfiles are matched in the browser; the dependency check fetches only the data shards for your package names.</li>\n</ul>\n<p><a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/architecture.md\">Architecture</a> · <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/methodology.md\">Methodology</a> · <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/data-dictionary.md\">Data dictionary</a> · <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/model-card.md\">Model card</a> · <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/development.md\">Development</a> · <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/roadmap.md\">Roadmap</a></p>\n<h2>Archived study: KEV × EPSS (November 2026)</h2>\n<p>The first version of this project compared fixed snapshots of CISA KEV (November 10, 2026) and FIRST EPSS (November 11, 2026). <strong>870</strong> of 1,779 known-exploited CVEs (48.9%) had an EPSS below 0.50; <strong>115</strong> of those carried CISA&#39;s <strong>Known</strong> ransomware campaign-use label; <strong>555</strong> were added to KEV in 2022. EPSS estimates exploitation over the next 30 days, so a low score today on a CVE exploited years ago is expected, not a model miss. The 0.50 cutoff is illustrative, not a triage policy.</p>\n<p><a href=\"https://danielguillaumont.github.io/exploit-atlas/kev-epss.html\">Study overview</a> · <a href=\"https://danielguillaumont.github.io/exploit-atlas/investigate.html\">Investigate 1,779 CVEs</a> · <a href=\"https://danielguillaumont.github.io/exploit-atlas/real-research.html\">Research &amp; methods</a> · <a href=\"https://danielguillaumont.github.io/exploit-atlas/investigate.html?finding=below-half#r3-explorer\">870 below EPSS 0.50</a> · <a href=\"https://danielguillaumont.github.io/exploit-atlas/investigate.html?finding=campaign-below-half#r3-explorer\">115 with Known campaign use</a> · <a href=\"https://danielguillaumont.github.io/exploit-atlas/investigate.html?finding=added-2022#r3-explorer\">555 added in 2022</a> · <a href=\"https://danielguillaumont.github.io/exploit-atlas/investigate.html#r4c-brief\">Evidence Brief</a> · <a href=\"https://github.com/danielguillaumont/exploit-atlas/blob/main/docs/research/archived-kev-epss-2026-11.md\">Write-up</a> · <a href=\"https://danielguillaumont.github.io/exploit-atlas/demo.html\">Fictional tutorial</a> (invented, labeled examples)</p>\n<p><sub>Exploit Atlas is research, not an asset-exposure assessment or remediation ranking: KEV records when CISA confirmed exploitation, not when it began, and a dependency match does not show that vulnerable code is reachable. The archived study is a fixed historical snapshot whose original upstream download was not independently authenticated; see the methodology for provenance limits. MIT licensed.</sub></p>\n",
@@ -5893,8 +5897,8 @@
         0,
         0,
         0,
-        12,
-        17,
+        13,
+        16,
         0,
         0,
         0
