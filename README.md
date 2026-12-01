@@ -1,13 +1,14 @@
 # Daniel Guillaumont: portfolio
 
-A self-updating portfolio styled as a **lab report**. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*
+A self-updating portfolio with a **"Cold Water"** brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver's coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*
 
 - **Result figures.** Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).
 - **Role pages.** `/security`, `/software`, `/networking`, `/cloud`, `/ai`, `/data` re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.
 - **Case studies** (problem, approach, outcome, evidence) for every featured project, plus the full README.
 - **Zero-maintenance content.** A GitHub Action re-syncs every public repo each morning. Claude writes copy and result figures only for repos whose README changed. New repos show up automatically.
 - **⌘K / Ctrl+K search** over projects, role pages and contact actions.
-- Social preview cards for every page, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.
+- **Depth chart** hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo's own commits.
+- Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, `public/seal.svg` for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.
 
 ## How it works
 

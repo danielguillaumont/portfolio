@@ -58,7 +58,7 @@ const meta = [
     {
       p.results.length > 0 && (
         <section class="wrap">
-          <div class="p-figs grid-paper">
+          <div class="p-figs">
             <p class="label">Results <span class="muted">· from the project README</span></p>
             <div class="p-figs-row" style={`--n:${p.results.length}`}>
               {p.results.map((r, i) => <ResultFigure result={r} project={p} n={i + 1} size={i === 0 ? 'lg' : 'md'} link={false} />)}
@@ -188,11 +188,11 @@ const meta = [
   .p-meta { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 6px 14px; }
   .p-meta a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--rule-2); text-underline-offset: 3px; }
   .p-meta a:hover { color: var(--accent-ink); }
-  .p-title { margin-top: 14px; font-size: clamp(44px, 7vw, 92px); font-weight: 600; letter-spacing: -0.05em; line-height: 0.95; }
+  .p-title { margin-top: 14px; font-size: clamp(40px, 6.4vw, 84px); font-weight: 800; letter-spacing: -0.025em; line-height: 0.95; }
   .p-tagline { margin-top: 16px; font-size: clamp(19px, 2vw, 24px); color: var(--ink-2); max-width: 44ch; line-height: 1.35; text-wrap: balance; }
   .p-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
 
-  .p-figs { border: 1px solid var(--rule); background-color: var(--card); padding: clamp(20px, 3vw, 32px); }
+  .p-figs { border: 1px solid var(--rule); border-radius: 6px; background: var(--card); box-shadow: var(--shadow); padding: clamp(20px, 3vw, 32px); }
   .p-figs .muted { color: var(--muted); text-transform: none; letter-spacing: 0; }
   .p-figs-row { margin-top: 20px; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
 
@@ -201,7 +201,7 @@ const meta = [
   .p-case { margin-top: 36px; display: grid; border-top: 1px solid var(--ink); }
   .case-block { display: grid; grid-template-columns: 40px 140px 1fr; gap: 12px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
   .case-n { font-size: 12px; color: var(--accent-ink); padding-top: 4px; }
-  .case-block h2 { font-size: 17px; font-weight: 600; letter-spacing: -0.015em; }
+  .case-block h2 { font-size: 15px; font-weight: 750; letter-spacing: 0.02em; text-transform: uppercase; }
   .case-block p { color: var(--ink-2); font-size: 16px; line-height: 1.65; max-width: 62ch; }
   .p-section { margin-top: 44px; }
   .p-h { margin-bottom: 12px; }
@@ -238,7 +238,7 @@ const meta = [
   .pn-link { display: grid; gap: 6px; padding: 22px 24px; background: var(--paper); transition: background 0.2s; }
   .pn-link:hover { background: var(--card); }
   .pn-next { text-align: right; }
-  .pn-title { font-size: 22px; font-weight: 600; letter-spacing: -0.025em; }
+  .pn-title { font-family: var(--display); font-stretch: 112%; font-size: 22px; font-weight: 800; letter-spacing: -0.015em; }
 
   @media (max-width: 960px) {
     .p-grid { grid-template-columns: 1fr; }

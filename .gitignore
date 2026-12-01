@@ -30,3 +30,6 @@ public/og/
 
 # local tooling
 .claude/settings.local.json
+
+# design exploration boards (published as artifacts, not part of the site)
+brand-board/

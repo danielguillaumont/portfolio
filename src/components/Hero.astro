@@ -1,6 +1,7 @@
 ---
 import { profile, portfolio, ROLE_BY_ID, heroFigures, resumeFor, type View, type RoleId } from '../lib/portfolio';
 import ResultFigure from './ResultFigure.astro';
+import DepthChart from './DepthChart.astro';
 
 interface Props { view: View }
 const { view } = Astro.props;
@@ -73,10 +74,14 @@ const langs: string[] = (profile as { languages?: string[] }).languages ?? portf
     </dl>
   </div>
 
+  <div class="hero-depth">
+    <DepthChart height={260} lines={24} bleed />
+  </div>
+
   {
     figures.length > 0 && (
       <div class="wrap">
-        <div class="figures grid-paper">
+        <div class="figures">
           <p class="figures-head label">
             <span class="label-accent">Selected results</span>
             <span>Measured against the tool or dataset each project replaces</span>
@@ -95,34 +100,39 @@ const langs: string[] = (profile as { languages?: string[] }).languages ?? portf
 <style>
   .hero { padding-top: clamp(40px, 7vw, 88px); }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: end; }
-  .status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink-2); }
+  .status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12.5px; color: var(--kelp); }
   .sep { color: var(--rule-2); }
-  .hero-name { margin-top: clamp(28px, 4vw, 44px); font-size: 17px; font-weight: 500; color: var(--ink-2); }
-  .hero-role-tag { font-size: 13px; color: var(--muted); }
+  .hero-name { margin-top: clamp(28px, 4vw, 44px); font-family: var(--display); font-stretch: 125%; font-weight: 700; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); }
+  .hero-role-tag { font-family: var(--mono); font-stretch: 100%; font-weight: 400; letter-spacing: 0; text-transform: none; font-size: 13px; color: var(--muted); }
   .hero-title {
-    margin-top: 10px;
-    font-size: clamp(40px, 6.2vw, 80px);
-    line-height: 1;
-    letter-spacing: -0.045em;
-    font-weight: 600;
+    margin-top: 14px;
+    font-size: clamp(40px, 6.4vw, 84px);
+    line-height: 0.96;
+    letter-spacing: -0.025em;
+    font-weight: 800;
     text-wrap: balance;
-    max-width: 16ch;
+    max-width: 15ch;
   }
-  .hero-pitch { margin-top: 22px; font-size: clamp(18px, 1.9vw, 22px); line-height: 1.45; color: var(--ink-2); max-width: 46ch; text-wrap: pretty; }
+  .hero-pitch { margin-top: 22px; font-size: clamp(18px, 1.9vw, 22px); line-height: 1.45; color: var(--ink-2); max-width: 44ch; text-wrap: pretty; }
   .seeking { margin-top: 20px; }
   .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
 
-  .facts { margin: 0; display: grid; gap: 0; border-top: 1px solid var(--ink); }
+  .facts { margin: 0; display: grid; gap: 0; border-top: 2px solid var(--ink); }
   .facts > div { padding: 14px 0; border-bottom: 1px solid var(--rule); display: grid; gap: 4px; }
-  .facts dd { margin: 0; font-size: 15px; font-weight: 500; }
+  .facts dd { margin: 0; font-size: 15px; font-weight: 550; }
   .facts dd span { display: block; font-weight: 400; color: var(--muted); font-size: 13.5px; margin-top: 2px; }
 
-  .figures { margin-top: clamp(48px, 7vw, 88px); border: 1px solid var(--rule); background-color: var(--card); padding: clamp(20px, 3vw, 32px); }
+  .hero-depth { margin-top: clamp(-72px, -4.5vw, 8px); --depth-h: clamp(150px, 19vw, 280px); }
+  .hero-grid { position: relative; z-index: 1; }
+
+  .figures { margin-top: clamp(28px, 4vw, 44px); border: 1px solid var(--rule); border-radius: 6px; background: var(--card); padding: clamp(20px, 3vw, 32px); box-shadow: var(--shadow); }
   .figures-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
   .figures-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
+  .figures-row > :global(* + *) { border-left: 1px dashed var(--rule-2); padding-left: clamp(20px, 3vw, 40px); }
 
   @media (max-width: 960px) {
     .hero-grid { grid-template-columns: 1fr; align-items: start; }
-    .figures-row { grid-template-columns: 1fr; gap: 36px; }
+    .figures-row { grid-template-columns: 1fr; gap: 28px; }
+    .figures-row > :global(* + *) { border-left: 0; padding-left: 0; border-top: 1px dashed var(--rule-2); padding-top: 28px; }
   }
 </style>

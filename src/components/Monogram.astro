@@ -1,11 +1,12 @@
 ---
-// "DG" monogram: ink square, paper letters, a signal-orange corner mark.
-interface Props { size?: number }
-const { size = 30 } = Astro.props;
+// Brand marks from scripts/lib/brand.mjs (text drawn as outlines, colours from CSS tokens).
+// variant "mark": the small DG disc (nav, favicon size). variant "seal": the disc with the rim text.
+import { markSvg, sealSvg } from '../../scripts/lib/brand.mjs';
+import { profile } from '../lib/portfolio';
+
+interface Props { size?: number; variant?: 'mark' | 'seal'; title?: string }
+const { size = 34, variant = 'mark', title = '' } = Astro.props;
+const svg = variant === 'seal' ? sealSvg({ size, name: profile.name, place: profile.location, title }) : markSvg({ size, title });
 ---
 
-<svg class="monogram" width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-  <rect width="32" height="32" rx="3" fill="var(--ink)" />
-  <text x="15" y="21.5" text-anchor="middle" font-family="Geist Variable, ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="650" letter-spacing="-0.6" fill="var(--paper)">DG</text>
-  <rect x="25" y="25" width="4" height="4" fill="var(--accent)" />
-</svg>
+<Fragment set:html={svg} />

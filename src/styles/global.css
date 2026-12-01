@@ -1,50 +1,63 @@
-@import '@fontsource-variable/geist';
-@import '@fontsource-variable/geist-mono';
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/public-sans';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
 
 /* ---------------------------------------------------------------------------
-   "Lab report" design system: paper, ink, one signal-orange accent.
-   Orange is for figures, bars and marks. Small orange text uses --accent-ink (AA).
+   "Cold Water" brand: the BC coast. Fog paper, deep-water ink, one buoy-orange accent.
+   Buoy orange is for figures, bars and marks; small orange text uses --accent-ink (AA).
+   Kelp and Pacific are quiet support colours for labels and links, never for decoration.
 --------------------------------------------------------------------------- */
 :root {
   color-scheme: light;
-  --paper: #f5f3ee;
-  --raised: #ece9e2;
-  --card: #fbfaf7;
-  --ink: #121212;
-  --ink-2: #3a3a3a;
-  --muted: #6b675f;
-  --rule: #d9d4ca;
-  --rule-2: #bfb8aa;
-  --accent: #e5481f;
-  --accent-ink: #b33410;
-  --accent-soft: rgb(229 72 31 / 0.09);
-  --base-bar: #b9b2a4;
-  --grid: rgb(18 18 18 / 0.05);
-  --shadow: 0 1px 0 rgb(18 18 18 / 0.04), 0 12px 32px -18px rgb(18 18 18 / 0.25);
+  --paper: #e4e8e6;      /* fog */
+  --raised: #d8dedb;
+  --card: #f3f5f3;
+  --ink: #13232b;        /* deep water */
+  --ink-2: #2f3f47;
+  --muted: #4b5a60;
+  --rule: #c9d1cf;
+  --rule-2: #a9b4b6;
+  --accent: #b8501e;     /* buoy */
+  --accent-ink: #9a3f14;
+  --accent-soft: rgb(184 80 30 / 0.1);
+  --kelp: #2c4a3b;
+  --pacific: #1d4e6e;
+  --base-bar: #a9b4b6;   /* driftwood */
+  --track: #d6dddb;
+  --contour: rgb(19 35 43 / 0.2);
+  --contour-index: rgb(44 74 59 / 0.6);
+  --shadow: 0 1px 0 rgb(19 35 43 / 0.04), 0 14px 32px -20px rgb(19 35 43 / 0.35);
 
-  --sans: 'Geist Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --mono: 'Geist Mono Variable', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  --display: 'Archivo Variable', 'Arial Black', ui-sans-serif, system-ui, sans-serif;
+  --sans: 'Public Sans Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
   --max: 1200px;
   --gutter: clamp(16px, 4vw, 40px);
   --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
 }
 
+/* Night water */
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --paper: #111214;
-    --raised: #1a1b1e;
-    --card: #16171a;
-    --ink: #ece9e2;
-    --ink-2: #c9c5bc;
-    --muted: #96918a;
-    --rule: #2b2c30;
-    --rule-2: #44454b;
-    --accent: #ff5a2c;
-    --accent-ink: #ff7d57;
-    --accent-soft: rgb(255 90 44 / 0.12);
-    --base-bar: #55565c;
-    --grid: rgb(236 233 226 / 0.045);
+    --paper: #0f1c24;
+    --raised: #172833;
+    --card: #13222b;
+    --ink: #e4e8e6;
+    --ink-2: #c3ccca;
+    --muted: #9aa8ad;
+    --rule: #22343e;
+    --rule-2: #364a54;
+    --accent: #e8783a;
+    --accent-ink: #f08f57;
+    --accent-soft: rgb(232 120 58 / 0.14);
+    --kelp: #8fc2a8;
+    --pacific: #8dbbd9;
+    --base-bar: #4a5f69;
+    --track: #1e313b;
+    --contour: rgb(228 232 230 / 0.13);
+    --contour-index: rgb(143 194 168 / 0.45);
     --shadow: 0 1px 0 rgb(0 0 0 / 0.3), 0 16px 40px -20px rgb(0 0 0 / 0.8);
   }
 }
@@ -58,20 +71,21 @@ body {
   font-family: var(--sans);
   font-size: 16px;
   line-height: 1.55;
-  font-feature-settings: 'ss01', 'cv11';
-  -webkit-font-smoothing: antialiased;
+    -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 img, svg { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 h1, h2, h3, h4, p { margin: 0; }
-::selection { background: var(--accent); color: #fff; }
+h1, h2, h3 { font-family: var(--display); font-stretch: 112%; font-weight: 750; letter-spacing: -0.015em; }
+.display { font-family: var(--display); font-stretch: 112%; font-weight: 800; }
+::selection { background: var(--ink); color: var(--paper); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 [hidden] { display: none !important; }
 
 .wrap { width: min(100% - 2 * var(--gutter), var(--max)); margin-inline: auto; }
-.mono { font-family: var(--mono); font-feature-settings: 'zero'; }
+.mono { font-family: var(--mono); }
 .label {
   font-family: var(--mono);
   font-size: 11px;
@@ -83,14 +97,10 @@ h1, h2, h3, h4, p { margin: 0; }
 .skip { position: absolute; left: -999px; top: 8px; z-index: 100; background: var(--ink); color: var(--paper); padding: 8px 12px; }
 .skip:focus { left: 8px; }
 
-/* Graph paper: a fine hairline grid used only behind the hero and figure panels. */
-.grid-paper {
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-  background-size: 24px 24px;
-  background-position: -1px -1px;
-}
+/* Contour lines (the depth chart) */
+.contours path { fill: none; stroke: var(--contour); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.contours path.index { stroke: var(--contour-index); stroke-width: 1.4; }
+.contours .sounding { stroke: var(--accent); stroke-width: 1.2; stroke-dasharray: 3 4; vector-effect: non-scaling-stroke; }
 
 /* Sections: numbered like a report. */
 .section { padding-block: clamp(64px, 9vw, 120px); }
@@ -103,8 +113,9 @@ h1, h2, h3, h4, p { margin: 0; }
   border-top: 1px solid var(--ink);
   margin-bottom: clamp(28px, 4vw, 48px);
 }
-.sec-num { font-family: var(--mono); font-size: 12px; color: var(--accent-ink); letter-spacing: 0.06em; }
-.sec-title { font-size: clamp(26px, 3.2vw, 40px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
+.sec-num { font-family: var(--mono); font-size: 12px; color: var(--accent-ink); letter-spacing: 0.06em; display: inline-flex; align-items: center; gap: 8px; }
+.sec-num::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.sec-title { font-size: clamp(26px, 3.2vw, 40px); font-weight: 780; line-height: 1.05; }
 .sec-note { grid-column: 2; color: var(--muted); max-width: 62ch; font-size: 15px; }
 
 /* Buttons */
@@ -115,14 +126,14 @@ h1, h2, h3, h4, p { margin: 0; }
   height: 44px;
   padding: 0 18px;
   border: 1px solid var(--ink);
-  border-radius: 4px;
+  border-radius: 3px;
   font-size: 15px;
-  font-weight: 500;
+  font-weight: 600;
   white-space: nowrap;
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 .btn-primary { background: var(--ink); color: var(--paper); }
-.btn-primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--kelp); border-color: var(--kelp); color: var(--paper); }
 .btn-ghost:hover { background: var(--ink); color: var(--paper); }
 .btn-sm { height: 34px; padding: 0 12px; font-size: 13px; }
 .link {
@@ -168,9 +179,9 @@ kbd {
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); display: inline-block; flex: none; }
 .dot-live { box-shadow: 0 0 0 0 var(--accent-soft); animation: pulse 2.4s var(--ease) infinite; }
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgb(229 72 31 / 0.35); }
-  70% { box-shadow: 0 0 0 8px rgb(229 72 31 / 0); }
-  100% { box-shadow: 0 0 0 0 rgb(229 72 31 / 0); }
+  0% { box-shadow: 0 0 0 0 var(--accent-soft); }
+  70% { box-shadow: 0 0 0 8px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
 }
 
 /* Reveal on scroll: app.ts marks below-the-fold .reveal elements .pending, then clears it in view.

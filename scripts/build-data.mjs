@@ -173,6 +173,12 @@ const roles = Object.fromEntries(
   ROLE_IDS.map((id) => [id, { headline: profile.roles?.[id]?.headline ?? '', pitch: profile.roles?.[id]?.pitch ?? '' }]),
 );
 
+// Weekly contribution totals for the hero depth chart (oldest first).
+const days = snapshot.contributions?.days ?? [];
+const weeks = [];
+for (let i = 0; i < days.length; i += 7) weeks.push(days.slice(i, i + 7).reduce((sum, d) => sum + d[1], 0));
+const activity = { from: days[0]?.[0] ?? null, to: days.at(-1)?.[0] ?? null, weeks };
+
 const portfolio = {
   builtAt: new Date().toISOString(),
   syncedAt: snapshot.syncedAt,
@@ -188,6 +194,7 @@ const portfolio = {
     activeLast30: projects.filter((p) => now - new Date(p.pushedAt) < 30 * 864e5).length,
     languages: languages.length,
   },
+  activity,
   skills,
   languages,
   projects,

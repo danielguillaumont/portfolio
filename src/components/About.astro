@@ -1,5 +1,6 @@
 ---
 import { profile, resumeFor, type View } from '../lib/portfolio';
+import Monogram from './Monogram.astro';
 
 interface Props { num: string; view: View }
 const { num, view } = Astro.props;
@@ -38,7 +39,8 @@ const edu = profile.education?.[0];
         </dl>
       </div>
 
-      <aside class="contact grid-paper" aria-label="Contact">
+      <aside class="contact" aria-label="Contact">
+        <div class="contact-seal"><Monogram variant="seal" size={88} /></div>
         <p class="label label-accent">Contact</p>
         <p class="contact-title">{profile.availability}.</p>
         <p class="contact-sub">{profile.graduation}. Happy to talk about any project on this site.</p>
@@ -72,8 +74,9 @@ const edu = profile.education?.[0];
   .about-facts dd { margin: 0; color: var(--ink); }
   .about-facts .mono { font-size: 12.5px; color: var(--muted); }
   .muted { color: var(--muted); }
-  .contact { position: sticky; top: 88px; border: 1px solid var(--ink); background-color: var(--card); padding: clamp(22px, 3vw, 32px); display: grid; gap: 12px; }
-  .contact-title { font-size: 26px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; }
+  .contact { position: sticky; top: 88px; border: 1px solid var(--rule); border-top: 3px solid var(--ink); border-radius: 6px; background: var(--card); box-shadow: var(--shadow); padding: clamp(22px, 3vw, 32px); display: grid; gap: 12px; }
+  .contact-seal { justify-self: start; margin-bottom: 6px; }
+  .contact-title { font-family: var(--display); font-stretch: 112%; font-size: 26px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.1; }
   .contact-sub { color: var(--ink-2); font-size: 15px; }
   .contact-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
   .contact-list { list-style: none; margin: 8px 0 0; padding: 0; font-size: 12.5px; display: grid; }

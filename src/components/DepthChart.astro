@@ -1,0 +1,46 @@
+---
+// The brand's signature graphic: contour lines whose relief is the last 12 months of
+// GitHub contributions, summed by week. Rebuilt with the site every day.
+import { depthChart } from '../../scripts/lib/depth.mjs';
+import { portfolio, fmtMonth } from '../lib/portfolio';
+
+interface Props { height?: number; lines?: number; caption?: boolean; draw?: boolean; bleed?: boolean; class?: string }
+const { height = 220, lines = 20, caption = true, draw = true, bleed = false, class: cls = '' } = Astro.props;
+const activity = (portfolio as { activity?: { from: string | null; to: string | null; weeks: number[] } }).activity ?? { from: null, to: null, weeks: [] };
+const chart = depthChart(activity.weeks, { width: 1200, height, lines });
+const total = activity.weeks.reduce((a, b) => a + b, 0);
+const peakWeek = chart.peak && activity.from ? new Date(new Date(activity.from).getTime() + chart.peak.week * 7 * 864e5).toISOString() : null;
+---
+
+<figure class={`depth ${cls}`}>
+  <svg class={`contours${draw ? ' draw' : ''}`} viewBox={`0 0 ${chart.width} ${chart.height}`} preserveAspectRatio="none" role="img" aria-label={`Contour chart of ${total.toLocaleString('en-US')} GitHub contributions over the last 12 months, by week`}>
+    {chart.lines.map((l) => <path d={l.d} class={l.index ? 'index' : undefined} />)}
+    {chart.peak && <line class="sounding" x1={chart.peak.x} y1={chart.peak.y} x2={chart.peak.x} y2={chart.height} />}
+  </svg>
+  {
+    caption && (
+      <figcaption class:list={['depth-cap mono', { wrap: bleed }]}>
+        <span>Depth chart · {total.toLocaleString('en-US')} GitHub contributions by week{activity.from && `, ${fmtMonth(activity.from)} – ${fmtMonth(activity.to!)}`}</span>
+        {chart.peak && peakWeek && <span><i class="cap-mark" aria-hidden="true" /> Busiest week: {chart.peak.value.toLocaleString('en-US')} ({fmtMonth(peakWeek)})</span>}
+      </figcaption>
+    )
+  }
+</figure>
+
+<style>
+  .depth { margin: 0; }
+  .depth svg { display: block; width: 100%; height: var(--depth-h, 200px); overflow: visible; }
+  .depth-cap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding-top: 12px; font-size: 11.5px; color: var(--muted); }
+  .depth > svg + .depth-cap:not(.wrap) { border-top: 1px solid var(--rule); }
+  .depth:has(.wrap) > svg { border-bottom: 1px solid var(--rule); }
+  .depth-cap span { display: inline-flex; align-items: center; gap: 8px; }
+  .cap-mark { width: 14px; border-top: 1.5px dashed var(--accent); display: inline-block; }
+
+  /* One orchestrated moment: the chart sweeps in from the left like a sonar pass. */
+  @media (prefers-reduced-motion: no-preference) {
+    svg.draw { animation: sweep 2.4s var(--ease) both; }
+    .draw .sounding { opacity: 0; animation: fade 0.6s ease 2s forwards; }
+  }
+  @keyframes sweep { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  @keyframes fade { to { opacity: 1; } }
+</style>

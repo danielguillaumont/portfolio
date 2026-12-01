@@ -1,11 +1,17 @@
 ---
-// Typographic stand-in for projects without a screenshot: a spec sheet, not decoration.
+// Stand-in for projects without a screenshot: a spec sheet over a depth chart of that
+// project's own commit history (last 26 weeks).
 import { KIND_LABEL, STATUS_LABEL, stack, type Project } from '../lib/portfolio';
+import { depthChart } from '../../scripts/lib/depth.mjs';
 interface Props { p: Project }
 const { p } = Astro.props;
+const chart = depthChart((p.sparkline as number[] | undefined) ?? [], { width: 600, height: 150, lines: 10, relief: 0.7, points: 28 });
 ---
 
-<div class="spec grid-paper" aria-hidden="true">
+<div class="spec" aria-hidden="true">
+  <svg class="contours spec-chart" viewBox={`0 0 ${chart.width} ${chart.height}`} preserveAspectRatio="none">
+    {chart.lines.map((l) => <path d={l.d} class={l.index ? 'index' : undefined} />)}
+  </svg>
   <p class="label">{KIND_LABEL[p.kind] ?? p.kind} · {STATUS_LABEL[p.status] ?? p.status}</p>
   <p class="spec-title">{p.title}</p>
   <p class="spec-tag">{p.tagline}</p>
@@ -14,15 +20,18 @@ const { p } = Astro.props;
 
 <style>
   .spec {
+    overflow: hidden;
     height: 100%;
-    min-height: 220px;
+    min-height: 260px;
     display: flex;
     flex-direction: column;
     gap: 10px;
     padding: clamp(20px, 3vw, 32px);
-    background-color: var(--raised);
+    background: var(--card);
+    border-radius: 6px;
   }
-  .spec-title { margin-top: auto; font-size: clamp(28px, 3.4vw, 44px); font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+  .spec-chart { flex: 1 1 90px; min-height: 90px; width: calc(100% + 2 * clamp(20px, 3vw, 32px)); margin-inline: calc(-1 * clamp(20px, 3vw, 32px)); }
+  .spec-title { font-family: var(--display); font-stretch: 112%; font-size: clamp(28px, 3.4vw, 42px); font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
   .spec-tag { color: var(--ink-2); max-width: 40ch; font-size: 15px; }
-  .spec-stack { font-size: 12px; color: var(--muted); padding-top: 12px; border-top: 1px solid var(--rule-2); }
+  .spec-stack { font-size: 12px; color: var(--muted); padding-top: 12px; border-top: 1px dashed var(--rule-2); }
 </style>
