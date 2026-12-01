@@ -1,0 +1,260 @@
+---
+import Base from '../../layouts/Base.astro';
+import Signature from '../../components/Signature.astro';
+import { DOMAINS, DOMAIN_BY_ID, projects, profile, ago, fmtDate, fmt, isScreenshot, topDomains, type Project } from '../../lib/portfolio';
+
+export function getStaticPaths() {
+  return projects.map((p, i) => ({
+    params: { slug: p.slug },
+    props: { p, prev: projects[(i - 1 + projects.length) % projects.length], next: projects[(i + 1) % projects.length] },
+  }));
+}
+interface Props { p: Project; prev: Project; next: Project }
+const { p, prev, next } = Astro.props;
+const color = DOMAIN_BY_ID[p.dominant].color;
+const shot = isScreenshot(p.image) ? p.image : p.image && !/logo|lockup/i.test(p.image) ? p.image : null;
+const caseStudy = [
+  ['Problem', p.problem],
+  ['Approach', p.approach],
+  ['Outcome', p.outcome],
+].filter(([, v]) => v);
+const doms = DOMAINS.filter((d) => (p.domains as Record<string, number>)[d.id] >= 0.1).sort(
+  (a, b) => (p.domains as Record<string, number>)[b.id] - (p.domains as Record<string, number>)[a.id],
+);
+const skillsByDomain = DOMAINS.map((d) => ({ d, s: p.skills.filter((s) => s.domain === d.id) })).filter((g) => g.s.length);
+const roles = topDomains(p, 0.5).map((d) => DOMAIN_BY_ID[d].label);
+---
+
+<Base
+  title={`${p.title} · ${p.tagline} | ${profile.name}`}
+  description={p.summary || p.tagline}
+  accent={p.dominant}
+  image={`/og/${p.slug}.png`}
+>
+  <article class="proj">
+    <div class="wrap">
+      <a class="back mono" href="/#work">← All work</a>
+    </div>
+
+    <header class="p-hero" style={`view-transition-name: card-${p.slug}; --glow:${color}`}>
+      <div class="p-art"><Signature slug={p.slug} domains={p.domains} width={1400} height={420} dense /></div>
+      <div class="wrap p-head">
+        <p class="p-kicker mono"><span style={`color:${color}`}>{roles.join(' · ') || DOMAIN_BY_ID[p.dominant].label}</span><span>/ {p.kind}</span><span>/ {p.status}</span></p>
+        <h1>{p.title}</h1>
+        <p class="p-tagline">{p.tagline}</p>
+        <div class="p-actions">
+          <a class="btn primary" href={p.url} target="_blank" rel="noopener">Source on GitHub ↗</a>
+          {p.homepage && <a class="btn" href={p.homepage} target="_blank" rel="noopener">Live site ↗</a>}
+          {p.release && <a class="chip" href={p.release.url} target="_blank" rel="noopener">Release {p.release.tagName}</a>}
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap p-grid">
+      <div class="p-main">
+        {p.summary && <p class="p-summary">{p.summary}</p>}
+
+        {
+          caseStudy.length > 0 && (
+            <section class="p-case">
+              {caseStudy.map(([k, v], i) => (
+                <div class="case-block">
+                  <span class="case-n mono">0{i + 1}</span>
+                  <h2>{k}</h2>
+                  <p>{v}</p>
+                </div>
+              ))}
+            </section>
+          )
+        }
+
+        {
+          p.highlights.length > 0 && (
+            <section class="p-section">
+              <h2 class="p-h mono">Evidence</h2>
+              <ol class="evidence">
+                {p.highlights.map((h) => (
+                  <li>{h}</li>
+                ))}
+              </ol>
+            </section>
+          )
+        }
+
+        {
+          shot && (
+            <figure class="p-shot">
+              <img src={shot} alt={`${p.title} screenshot from the README`} loading="lazy" decoding="async" />
+            </figure>
+          )
+        }
+
+        {
+          p.recentCommits.length > 0 && (
+            <section class="p-section">
+              <h2 class="p-h mono">Recent commits</h2>
+              <ol class="commits">
+                {p.recentCommits.map((c) => (
+                  <li>
+                    <time class="mono" datetime={c.date} data-ago>{ago(c.date)}</time>
+                    <a href={c.url} target="_blank" rel="noopener">{c.message}</a>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )
+        }
+
+        {
+          p.readmeHtml && (
+            <details class="readme">
+              <summary>
+                <span>Full README</span>
+                <span class="mono">synced from GitHub</span>
+              </summary>
+              <div class="prose" set:html={p.readmeHtml} />
+            </details>
+          )
+        }
+      </div>
+
+      <aside class="p-side">
+        <dl class="facts">
+          <div><dt>Started</dt><dd>{fmtDate(p.createdAt)}</dd></div>
+          <div><dt>Last push</dt><dd><time datetime={p.pushedAt} data-ago>{ago(p.pushedAt)}</time></dd></div>
+          <div><dt>Commits</dt><dd>{fmt(p.commits.total)}</dd></div>
+          {p.stars > 0 && <div><dt>Stars</dt><dd>{p.stars}</dd></div>}
+        </dl>
+
+        <div class="side-block">
+          <h3 class="p-h mono">Activity · 26 weeks</h3>
+          <div class="spark">
+            {p.sparkline.map((n) => <span style={`--h:${Math.min(100, (n / Math.max(1, ...p.sparkline)) * 100)}%`} title={`${n} commits`} />)}
+          </div>
+        </div>
+
+        <div class="side-block">
+          <h3 class="p-h mono">Disciplines</h3>
+          <ul class="doms">
+            {doms.map((d) => (
+              <li style={`--c:${d.color}`}>
+                <a href={`/${d.id}`}>{d.label}</a>
+                <span class="bar"><i style={`width:${Math.round((p.domains as Record<string, number>)[d.id] * 100)}%`} /></span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="side-block">
+          <h3 class="p-h mono">Languages</h3>
+          <div class="lang-bar">{p.languages.map((l) => <span style={`flex-grow:${l.share}; background:${l.color ?? '#666'}`} />)}</div>
+          <ul class="lang-list mono">
+            {p.languages.slice(0, 6).map((l) => (
+              <li><i style={`background:${l.color ?? '#666'}`} />{l.name}<span>{(l.share * 100).toFixed(1)}%</span></li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="side-block">
+          <h3 class="p-h mono">Stack & practices</h3>
+          {skillsByDomain.map(({ d, s }) => (
+            <div class="skill-group" style={`--c:${d.color}`}>
+              {s.map((x) => <span class="chip"><span class="dot" />{x.name}</span>)}
+            </div>
+          ))}
+        </div>
+      </aside>
+    </div>
+
+    <nav class="wrap p-nav" aria-label="More projects">
+      <a href={`/work/${prev.slug}`}><span class="mono">← Previous</span><b>{prev.title}</b></a>
+      <a href={`/work/${next.slug}`} class="next"><span class="mono">Next →</span><b>{next.title}</b></a>
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .back { display: inline-block; margin-top: 28px; font-size: 12px; color: var(--muted); letter-spacing: 0.04em; }
+  .back:hover { color: var(--text); }
+  .p-hero { position: relative; margin-top: 20px; }
+  .p-art { height: clamp(220px, 32vw, 380px); overflow: hidden; border-block: 1px solid var(--line); background: radial-gradient(80% 120% at 50% 0%, color-mix(in oklab, var(--glow) 14%, transparent), transparent 70%), #07080b; --sig-play: running; }
+  .p-head { margin-top: -80px; position: relative; }
+  .p-kicker { display: flex; gap: 8px; flex-wrap: wrap; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); }
+  .p-head h1 { margin-top: 14px; font-size: clamp(56px, 9vw, 140px); letter-spacing: -0.06em; font-weight: 600; text-shadow: 0 10px 60px rgb(0 0 0 / 0.8); }
+  .p-tagline { margin-top: 16px; font-size: clamp(19px, 2vw, 26px); color: var(--muted); max-width: 40ch; letter-spacing: -0.015em; }
+  .p-actions { margin-top: 28px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+
+  .p-grid { margin-top: 72px; display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 72px; align-items: start; }
+  @media (max-width: 960px) { .p-grid { grid-template-columns: 1fr; gap: 48px; } .p-side { order: -1; } }
+  .p-summary { font-size: clamp(20px, 1.9vw, 25px); line-height: 1.45; letter-spacing: -0.015em; }
+  .p-case { margin-top: 48px; display: grid; gap: 0; border-top: 1px solid var(--line); }
+  .case-block { display: grid; grid-template-columns: 48px 160px 1fr; gap: 16px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .case-n { color: var(--accent); font-size: 12px; padding-top: 4px; }
+  .case-block h2 { font-size: 20px; font-weight: 560; letter-spacing: -0.02em; }
+  .case-block p { color: var(--muted); }
+  @media (max-width: 640px) { .case-block { grid-template-columns: 36px 1fr; } .case-block p { grid-column: 2; } }
+
+  .p-section { margin-top: 56px; }
+  .p-h { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); font-weight: 400; margin-bottom: 14px; }
+  .evidence { list-style: none; margin: 0; padding: 0; counter-reset: ev; display: grid; gap: 10px; }
+  .evidence li { counter-increment: ev; position: relative; padding: 16px 18px 16px 58px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-2); }
+  .evidence li::before { content: counter(ev, decimal-leading-zero); position: absolute; left: 18px; top: 17px; font-family: var(--mono); font-size: 12px; color: var(--accent); }
+  .p-shot { margin: 56px 0 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--line-2); box-shadow: 0 40px 100px -40px color-mix(in oklab, var(--accent) 40%, black); }
+  .p-shot img { width: 100%; }
+  .commits { list-style: none; margin: 0; padding: 0; }
+  .commits li { display: grid; grid-template-columns: 80px 1fr; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 14.5px; }
+  .commits time { font-size: 12px; color: var(--dim); padding-top: 2px; }
+  .commits a { color: var(--muted); }
+  .commits a:hover { color: var(--text); }
+
+  .readme { margin-top: 56px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg-2); }
+  .readme summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 18px 22px; font-weight: 560; list-style: none; }
+  .readme summary::-webkit-details-marker { display: none; }
+  .readme summary .mono { font-size: 11px; color: var(--dim); font-weight: 400; }
+  .readme[open] summary { border-bottom: 1px solid var(--line); }
+  .prose { padding: 8px 26px 30px; color: #c9ccd6; font-size: 15px; line-height: 1.7; overflow-wrap: anywhere; }
+  .prose :global(h1), .prose :global(h2), .prose :global(h3) { margin: 1.6em 0 0.5em; color: var(--text); letter-spacing: -0.02em; line-height: 1.2; }
+  .prose :global(h1) { font-size: 28px; }
+  .prose :global(h2) { font-size: 22px; }
+  .prose :global(h3) { font-size: 18px; }
+  .prose :global(p), .prose :global(ul), .prose :global(ol), .prose :global(pre), .prose :global(table), .prose :global(blockquote) { margin: 0.9em 0; }
+  .prose :global(a) { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .prose :global(code) { font-family: var(--mono); font-size: 0.88em; background: rgb(255 255 255 / 0.06); padding: 0.15em 0.4em; border-radius: 5px; }
+  .prose :global(pre) { background: #08090d; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; }
+  .prose :global(pre code) { background: none; padding: 0; }
+  .prose :global(img) { display: inline-block; max-width: 100%; height: auto; border-radius: 8px; }
+  .prose :global(table) { border-collapse: collapse; display: block; overflow-x: auto; font-size: 14px; }
+  .prose :global(th), .prose :global(td) { border: 1px solid var(--line); padding: 6px 10px; text-align: left; }
+  .prose :global(blockquote) { border-left: 2px solid var(--line-2); padding-left: 14px; color: var(--muted); }
+  .prose :global(hr) { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+
+  .p-side { position: sticky; top: 96px; display: grid; gap: 28px; }
+  @media (max-width: 960px) { .p-side { position: static; } }
+  .facts { margin: 0; display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .facts div { padding: 14px 16px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); }
+  .facts div:nth-child(2n) { border-right: 0; }
+  .facts dt { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dim); }
+  .facts dd { margin: 4px 0 0; font-size: 17px; font-weight: 500; }
+  .spark { display: flex; align-items: end; gap: 3px; height: 54px; }
+  .spark span { flex: 1; height: max(2px, var(--h)); background: var(--accent); border-radius: 2px; opacity: 0.85; }
+  .doms { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .doms li { display: grid; grid-template-columns: 110px 1fr; align-items: center; gap: 12px; font-size: 14px; }
+  .doms a { color: var(--muted); }
+  .doms a:hover { color: var(--c); }
+  .bar { height: 6px; border-radius: 99px; background: rgb(255 255 255 / 0.05); overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--c); border-radius: inherit; box-shadow: 0 0 10px var(--c); }
+  .lang-bar { display: flex; gap: 2px; height: 8px; border-radius: 99px; overflow: hidden; }
+  .lang-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; font-size: 12px; color: var(--muted); }
+  .lang-list li { display: flex; align-items: center; gap: 8px; }
+  .lang-list i { width: 8px; height: 8px; border-radius: 50%; }
+  .lang-list span { margin-left: auto; color: var(--dim); }
+  .skill-group { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .skill-group .dot { color: var(--c); width: 6px; height: 6px; }
+
+  .p-nav { margin-top: 120px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .p-nav a { display: grid; gap: 6px; padding: 26px 28px; border: 1px solid var(--line); border-radius: var(--radius); transition: border-color 0.3s, background 0.3s; }
+  .p-nav a:hover { border-color: var(--line-2); background: var(--bg-2); }
+  .p-nav .mono { font-size: 11px; color: var(--dim); letter-spacing: 0.1em; text-transform: uppercase; }
+  .p-nav b { font-size: clamp(22px, 2.4vw, 32px); font-weight: 560; letter-spacing: -0.03em; }
+  .p-nav .next { text-align: right; }
+</style>

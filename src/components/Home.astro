@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from './Hero.astro';
+import Spectrum from './Spectrum.astro';
+import SelectedWork from './SelectedWork.astro';
+import ProjectIndex from './ProjectIndex.astro';
+import Instruments from './Instruments.astro';
+import Signal from './Signal.astro';
+import About from './About.astro';
+import { DOMAINS, LENSES, DOMAIN_BY_ID, portfolio, profile, indexOrder, resumeFor, type Lens } from '../lib/portfolio';
+
+interface Props { lens: Lens }
+const { lens } = Astro.props;
+
+function readoutFor(l: Lens) {
+  if (l === 'all')
+    return {
+      role: DOMAINS.map((d) => d.label.replace(' & DevOps', '')).join(' · '),
+      headline: profile.headline,
+      pitch: 'Security tools, network diagnostics, data pipelines, AI-agent defenses and native apps, designed, shipped and maintained end-to-end. Pick a discipline to re-focus the whole site.',
+    };
+  const lp = (portfolio.lenses as Record<string, { headline: string; pitch: string }>)[l];
+  return { role: `Viewing as · ${DOMAIN_BY_ID[l].role}`, headline: lp.headline || DOMAIN_BY_ID[l].blurb, pitch: lp.pitch || DOMAIN_BY_ID[l].blurb };
+}
+const titleFor = (l: Lens) =>
+  l === 'all' ? `${profile.name} · Engineer across the full spectrum` : `${profile.name} · ${DOMAIN_BY_ID[l].role}`;
+const lensData = Object.fromEntries(
+  LENSES.map((l) => [l, { ...readoutFor(l), title: titleFor(l), resume: resumeFor(l) }]),
+);
+const readout = readoutFor(lens);
+---
+
+<Base title={titleFor(lens)} description={`${readout.headline} ${readout.pitch}`} lens={lens} image={lens === 'all' ? '/og.png' : `/og-${lens}.png`} home>
+  <Hero lens={lens} readout={readout} />
+  <Spectrum />
+  <SelectedWork lens={lens} />
+  <ProjectIndex lens={lens} />
+  <Instruments />
+  <Signal />
+  <About />
+  <script type="application/json" id="lens-data" set:html={JSON.stringify({ lenses: lensData, indexOrder })} />
+</Base>

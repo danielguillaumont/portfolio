@@ -1,0 +1,40 @@
+# Render Blueprint — static site, auto-deploys on every push to main
+# (including the daily data commit from .github/workflows/refresh.yml).
+services:
+  - type: web
+    name: danielguillaumont
+    runtime: static
+    branch: main
+    autoDeploy: true
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    pullRequestPreviewsEnabled: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Set this to your custom domain once you add one (used for canonical URLs, sitemap, OG images)
+      - key: SITE_URL
+        value: https://danielguillaumont.onrender.com
+    headers:
+      # A security engineer's portfolio should pass securityheaders.com with an A.
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+      - path: /*
+        name: Strict-Transport-Security
+        value: max-age=63072000; includeSubDomains; preload
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+      - path: /*
+        name: Cross-Origin-Opener-Policy
+        value: same-origin
+      - path: /_astro/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

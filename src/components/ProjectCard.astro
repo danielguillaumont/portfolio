@@ -1,0 +1,87 @@
+---
+import Signature from './Signature.astro';
+import DomainStrip from './DomainStrip.astro';
+import { DOMAIN_BY_ID, ago, isScreenshot, type Project } from '../lib/portfolio';
+interface Props { p: Project; pos: number; size?: string; hidden?: boolean }
+const { p, pos, size = 'md', hidden = false } = Astro.props;
+const color = DOMAIN_BY_ID[p.dominant].color;
+const fresh = Date.now() - new Date(p.pushedAt).getTime() < 7 * 864e5;
+const shot = isScreenshot(p.image) ? p.image : null;
+const langs = p.languages.slice(0, 3);
+---
+
+<article class="card spot" data-slug={p.slug} data-pos={pos} data-size={size} hidden={hidden} style={`--glow:${color}; view-transition-name: card-${p.slug}`}>
+  <a href={`/work/${p.slug}`} class="card-link" aria-label={`${p.title}: ${p.tagline}`}></a>
+  <div class="card-art">
+    <Signature slug={p.slug} domains={p.domains} />
+    {
+      shot && (
+        <div class="card-shot" aria-hidden="true">
+          <img src={shot} alt="" loading="lazy" decoding="async" />
+        </div>
+      )
+    }
+  </div>
+  <div class="card-body">
+    <div class="card-top mono">
+      <span class="card-kind" style={`color:${color}`}>{DOMAIN_BY_ID[p.dominant].label}</span>
+      <span class="card-sep">/</span>
+      <span>{p.kind}</span>
+      <span class={`card-fresh ${fresh ? 'is-fresh' : ''}`}>{fresh && <i />}updated <time datetime={p.pushedAt} data-ago>{ago(p.pushedAt)}</time></span>
+    </div>
+    <h3 class="card-title">{p.title}</h3>
+    <p class="card-tag">{p.tagline}</p>
+    <div class="card-foot">
+      <DomainStrip domains={p.domains} />
+      <div class="card-meta mono">
+        {langs.map((l) => <span><i style={`background:${l.color ?? '#888'}`} />{l.name}</span>)}
+        <span class="card-commits">{p.commits.total} commits</span>
+      </div>
+    </div>
+  </div>
+</article>
+
+<style>
+  .card { border-radius: var(--radius); background: var(--bg-2); overflow: hidden; display: flex; flex-direction: column; min-height: 100%; transition: transform 0.5s var(--ease); }
+  .card:hover { transform: translateY(-3px); }
+  .card:hover { --sig-play: running; }
+  .card-link { position: absolute; inset: 0; z-index: 3; border-radius: inherit; }
+  .card-art { position: relative; height: 190px; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(120% 90% at 30% 0%, color-mix(in oklab, var(--glow) 12%, transparent), transparent 60%), #08090d; }
+  .card-shot { display: none; }
+  .card-body { padding: 22px 24px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card-top { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); }
+  .card-sep { opacity: 0.5; }
+  .card-fresh { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; text-transform: none; letter-spacing: 0.02em; }
+  .card-fresh i { width: 6px; height: 6px; border-radius: 50%; background: var(--software); box-shadow: 0 0 8px var(--software); }
+  .card-title { font-size: 28px; font-weight: 560; letter-spacing: -0.035em; }
+  .card-tag { color: var(--muted); font-size: 15px; max-width: 52ch; }
+  .card-foot { margin-top: auto; padding-top: 14px; display: grid; gap: 12px; }
+  .card-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 11.5px; color: var(--dim); }
+  .card-meta span { display: inline-flex; align-items: center; gap: 6px; }
+  .card-meta i { width: 7px; height: 7px; border-radius: 50%; }
+  .card-commits { margin-left: auto; }
+
+  /* big bento tiles get a floating product shot */
+  .card[data-size='xl'] .card-art, .card[data-size='lg'] .card-art { height: 300px; }
+  .card[data-size='xl'] .card-title { font-size: clamp(32px, 3.4vw, 46px); }
+  .card[data-size='xl'] .card-shot, .card[data-size='lg'] .card-shot {
+    display: block;
+    position: absolute;
+    right: -6%;
+    bottom: -18%;
+    width: 64%;
+    aspect-ratio: 16 / 10;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--line-2);
+    box-shadow: 0 30px 80px -20px rgb(0 0 0 / 0.9), 0 0 0 6px rgb(255 255 255 / 0.02);
+    transform: perspective(1200px) rotateY(-14deg) rotateX(6deg) rotateZ(-2deg);
+    transition: transform 0.8s var(--ease);
+  }
+  .card[data-size='lg'] .card-shot { width: 72%; right: -10%; }
+  .card:hover .card-shot { transform: perspective(1200px) rotateY(-6deg) rotateX(2deg) rotateZ(-1deg) translateY(-8px); }
+  .card-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+  @media (max-width: 720px) {
+    .card[data-size='xl'] .card-art, .card[data-size='lg'] .card-art { height: 220px; }
+  }
+</style>

@@ -1,0 +1,55 @@
+---
+// ⌘K / Ctrl+K command palette. Items are built client-side from #palette-data (see app.ts).
+---
+
+<dialog class="palette" id="palette" aria-label="Command palette">
+  <div class="pal-head">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+    <input id="palette-input" type="text" placeholder="Jump to a project, switch lens, or type a command…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" />
+    <kbd>Esc</kbd>
+  </div>
+  <ul id="palette-list" class="pal-list" role="listbox"></ul>
+  <div class="pal-foot mono">
+    <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+    <span><kbd>↵</kbd> select</span>
+    <span class="pal-hint">try <em>whoami</em></span>
+  </div>
+  <div class="pal-toast mono" role="status" aria-live="polite"></div>
+</dialog>
+
+<style is:global>
+  .palette {
+    width: min(640px, calc(100vw - 32px));
+    max-height: min(560px, 80vh);
+    margin: 12vh auto auto;
+    padding: 0;
+    border: 1px solid var(--line-2);
+    border-radius: 16px;
+    background: rgb(13 15 20 / 0.96);
+    color: var(--text);
+    box-shadow: 0 40px 120px -20px rgb(0 0 0 / 0.8), 0 0 0 1px rgb(255 255 255 / 0.03);
+    overflow: hidden;
+    flex-direction: column;
+  }
+  .palette[open] { display: flex; animation: p-in 0.22s var(--ease); }
+  .palette::backdrop { background: rgb(3 4 6 / 0.6); backdrop-filter: blur(4px); }
+  @keyframes p-in { from { opacity: 0; transform: translateY(-8px) scale(0.985); } }
+  .pal-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--line); color: var(--muted); }
+  .pal-head input { flex: 1; background: none; border: 0; outline: none; color: var(--text); font: inherit; font-size: 16px; min-width: 0; }
+  .pal-list { list-style: none; margin: 0; padding: 8px; overflow-y: auto; flex: 1; }
+  .pal-group { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); padding: 12px 10px 6px; }
+  .pal-item { display: flex; align-items: center; gap: 12px; padding: 10px 10px; border-radius: 10px; cursor: pointer; }
+  .pal-item[aria-selected='true'] { background: rgb(255 255 255 / 0.06); }
+  .pal-item .dot { color: var(--c, var(--muted)); }
+  .pal-item .pal-title { font-size: 14.5px; }
+  .pal-item .pal-sub { color: var(--dim); font-size: 13px; margin-left: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 55%; }
+  .pal-term { font-family: var(--mono); font-size: 13px; color: var(--muted); padding: 10px 12px; white-space: pre-wrap; line-height: 1.6; }
+  .pal-term b { color: var(--text); font-weight: 500; }
+  .pal-foot { display: flex; gap: 18px; padding: 10px 16px; border-top: 1px solid var(--line); font-size: 11px; color: var(--dim); }
+  .pal-foot kbd { margin-right: 3px; }
+  .pal-hint { margin-left: auto; }
+  .pal-hint em { color: var(--muted); font-style: normal; }
+  .pal-toast { position: absolute; bottom: 52px; left: 50%; transform: translateX(-50%); background: var(--text); color: var(--bg); padding: 6px 12px; border-radius: 8px; font-size: 12px; opacity: 0; transition: opacity 0.25s; pointer-events: none; }
+  .pal-toast.show { opacity: 1; }
+  @media (max-width: 560px) { .pal-foot span:not(.pal-hint) { display: none; } }
+</style>

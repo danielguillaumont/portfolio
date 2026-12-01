@@ -1,0 +1,142 @@
+---
+import { DOMAINS, portfolio, profile, projects, ago, fmt, resumeFor, type Lens } from '../lib/portfolio';
+interface Props { lens: Lens; readout: { role: string; headline: string; pitch: string } }
+const { lens, readout } = Astro.props;
+const stats = portfolio.stats;
+const lastPush = projects[0]?.pushedAt ?? portfolio.syncedAt;
+const share = (id: string) => Math.round((portfolio.domainStats as Record<string, { share: number }>)[id].share * 100);
+const certs = profile.certifications.map((c) => c.name.replace('CompTIA ', '').split(':')[0]).join(' · ');
+---
+
+<section class="hero" data-hero>
+  <canvas class="prism-canvas" aria-hidden="true"></canvas>
+  <div class="hero-grid wrap">
+    <div class="hero-copy">
+      <p class="status mono reveal">
+        <span class="live"><span></span></span>
+        Available · {profile.location} · last commit {ago(lastPush)}
+      </p>
+      <h1 class="hero-title reveal">
+        <span class="line">One engineer.</span>
+        <span class="line">The <span class="serif spectral-text">full spectrum.</span></span>
+      </h1>
+      <div class="readout reveal" aria-live="polite">
+        <p class="readout-role mono" data-lens-role>{readout.role}</p>
+        <p class="readout-headline" data-lens-headline>{readout.headline}</p>
+        <p class="readout-pitch" data-lens-pitch>{readout.pitch}</p>
+      </div>
+      <div class="hero-cta reveal">
+        <a class="btn primary" href="#work">
+          See the work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M6 13l6 6 6-6" /></svg>
+        </a>
+        {resumeFor(lens) && <a class="btn" href={resumeFor(lens)!} data-resume-link>Résumé</a>}
+        <a class="btn ghost" href={`https://github.com/${profile.github}`} target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+
+    <div class="prism-stage">
+      <div class="prism-anchor" aria-hidden="true"></div>
+      <ul class="rays" aria-label="Disciplines — choose one to re-focus the site">
+        {
+          DOMAINS.map((d) => (
+            <li>
+              <a
+                href={`/${d.id}`}
+                class="ray-label"
+                data-lens-link={d.id}
+                data-ray={d.id}
+                aria-current={lens === d.id ? 'true' : undefined}
+                style={`--c:${d.color}`}
+              >
+                <span class="ray-name">{d.label}</span>
+                <span class="ray-share mono">{share(d.id)}%</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+
+  <dl class="proof wrap reveal">
+    <div><dt>Public projects</dt><dd>{stats.projects}</dd></div>
+    <div><dt>Contributions / yr</dt><dd>{fmt(stats.contributions)}</dd></div>
+    <div><dt>Languages</dt><dd>{stats.languages}</dd></div>
+    <div><dt>Active last 30 days</dt><dd>{stats.activeLast30}</dd></div>
+    <div><dt>Certified</dt><dd class="small">{certs}</dd></div>
+    <div><dt>Refreshed</dt><dd class="small">Daily, by CI</dd></div>
+  </dl>
+  <script type="application/json" id="prism-data" set:html={JSON.stringify(DOMAINS.map((d) => ({ id: d.id, color: d.color, share: share(d.id) })))} />
+</section>
+
+<script>
+  import { mountPrism } from '../scripts/prism';
+  mountPrism();
+</script>
+
+<style>
+  .hero { position: relative; min-height: min(100svh, 980px); display: flex; flex-direction: column; justify-content: center; padding-block: 56px 40px; overflow: hidden; }
+  .prism-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+  .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: center; gap: 40px; }
+  .hero-title .line { white-space: nowrap; }
+  .status { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); letter-spacing: 0.04em; padding: 6px 12px 6px 10px; border: 1px solid var(--line); border-radius: 999px; background: rgb(6 7 10 / 0.6); }
+  .live { position: relative; width: 8px; height: 8px; }
+  .live span, .live::after { position: absolute; inset: 0; border-radius: 50%; background: var(--software); }
+  .live::after { content: ''; animation: ping 2s var(--ease) infinite; }
+  @keyframes ping { 75%, 100% { transform: scale(2.6); opacity: 0; } }
+
+  .hero-title { margin-top: 28px; font-size: clamp(50px, 6.9vw, 112px); font-weight: 600; letter-spacing: -0.055em; line-height: 0.92; }
+  .hero-title .line { display: block; }
+  .hero-title .serif { font-size: 1.08em; letter-spacing: -0.03em; padding-right: 0.06em; }
+
+  .readout { margin-top: 32px; max-width: 56ch; min-height: 150px; border-left: 2px solid var(--accent); padding-left: 18px; transition: border-color 0.6s var(--ease); }
+  .readout-role { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); transition: color 0.6s var(--ease); }
+  .readout-headline { font-size: clamp(19px, 1.7vw, 23px); font-weight: 500; letter-spacing: -0.015em; margin-top: 8px; }
+  .readout-pitch { color: var(--muted); margin-top: 8px; font-size: 15.5px; }
+  .readout.swap > * { animation: swap-in 0.6s var(--ease) both; }
+  .readout.swap > *:nth-child(2) { animation-delay: 0.05s; }
+  .readout.swap > *:nth-child(3) { animation-delay: 0.1s; }
+  @keyframes swap-in { from { opacity: 0; transform: translateY(8px); filter: blur(4px); } }
+
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
+  .btn.ghost { border-color: transparent; color: var(--muted); }
+  .btn.ghost:hover { color: var(--text); }
+
+  .prism-stage { position: relative; height: 460px; }
+  .prism-anchor { position: absolute; left: 18%; top: 50%; width: 1px; height: 1px; }
+  .rays { position: absolute; right: 0; top: 50%; transform: translateY(-50%); list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .ray-label { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; min-width: 168px; padding: 7px 12px 7px 14px; border-radius: 10px; color: var(--muted); font-size: 14.5px; transition: color 0.3s, background 0.3s, transform 0.4s var(--ease); }
+  .ray-label:hover, .ray-label[aria-current='true'] { color: var(--text); background: color-mix(in oklab, var(--c) 12%, transparent); transform: translateX(-4px); }
+  .ray-name { position: relative; }
+  .ray-name::before { content: ''; position: absolute; left: -14px; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: var(--c); box-shadow: 0 0 12px var(--c); }
+  .ray-share { font-size: 12px; color: var(--dim); }
+  .ray-label[aria-current='true'] .ray-share { color: var(--c); }
+
+  .proof { position: relative; z-index: 1; margin-top: 56px; display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: rgb(6 7 10 / 0.5); }
+  .proof div { padding: 18px 18px 16px; border-left: 1px solid var(--line); }
+  .proof div:first-child { border-left: 0; }
+  .proof dt { font-family: var(--mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--dim); }
+  .proof dd { margin: 6px 0 0; font-size: 28px; font-weight: 560; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+  .proof dd.small { font-size: 15px; letter-spacing: -0.01em; padding-top: 8px; }
+
+  @media (max-width: 960px) {
+    .hero { min-height: auto; padding-top: 40px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 8px; }
+    .prism-stage { height: 380px; }
+    .prism-anchor { left: 20%; }
+    .proof { grid-template-columns: repeat(3, 1fr); }
+    .proof div:nth-child(4) { border-left: 0; }
+    .proof div:nth-child(n + 4) { border-top: 1px solid var(--line); }
+  }
+  @media (max-width: 520px) {
+    .prism-stage { height: 360px; }
+    .prism-anchor { left: 16%; }
+    .ray-label { min-width: 150px; font-size: 13.5px; padding: 6px 10px 6px 14px; }
+    .proof { grid-template-columns: repeat(2, 1fr); }
+    .proof div:nth-child(odd) { border-left: 0; }
+    .proof div:nth-child(4) { border-left: 1px solid var(--line); }
+    .proof div:nth-child(n + 3) { border-top: 1px solid var(--line); }
+    .proof dd { font-size: 24px; }
+  }
+</style>

@@ -1,0 +1,126 @@
+---
+import { DOMAINS, portfolio, bySlug } from '../lib/portfolio';
+const stats = portfolio.domainStats as Record<string, { share: number; projects: number; top: string[] }>;
+const host = new URL(Astro.site ?? portfolio.profile.site).host.replace(/^www\./, '');
+const skillsFor =(id: string) => portfolio.skills.filter((s) => s.domain === id).slice(0, 5);
+---
+
+<section class="section" id="spectrum">
+  <div class="wrap">
+    <p class="kicker reveal"><span class="num">01</span> Spectrum</p>
+    <h2 class="section-title reveal">Seven disciplines. <span class="serif">One body of work.</span></h2>
+    <p class="lede reveal">
+      Every repository is scored across seven disciplines from its code, README and history, then weighted by how much work went into it.
+      This is where my time actually goes. It's computed from the repos, not a self-rating.
+    </p>
+
+    <div class="band reveal" role="img" aria-label={DOMAINS.map((d) => `${d.label} ${Math.round(stats[d.id].share * 100)}%`).join(', ')}>
+      {
+        DOMAINS.map((d, i) => (
+          <a href={`/${d.id}`} data-lens-link={d.id} class="seg" style={`--c:${d.color}; flex-grow:${stats[d.id].share}; --i:${i}`}>
+            <span class="seg-label">
+              <span class="seg-pct mono">{Math.round(stats[d.id].share * 100)}%</span>
+              <span class="seg-name">{d.label}</span>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+
+    <div class="domains">
+      {
+        DOMAINS.map((d) => (
+          <article class="domain spot reveal" data-domain={d.id} style={`--c:${d.color}; --glow:${d.color}`}>
+            <header>
+              <span class="d-role mono">{d.role}</span>
+              <h3>{d.label}</h3>
+            </header>
+            <p class="d-blurb">{d.blurb}</p>
+            <div class="d-evidence">
+              <span class="d-count">{stats[d.id].projects}</span>
+              <span class="d-count-label">project{stats[d.id].projects === 1 ? '' : 's'} with significant {d.id === 'ai' ? 'AI' : d.label.toLowerCase()} work</span>
+            </div>
+            <ul class="d-projects">
+              {stats[d.id].top.map((slug) => (
+                <li><a href={`/work/${slug}`}>{bySlug[slug].title} <span aria-hidden="true">→</span></a></li>
+              ))}
+            </ul>
+            <div class="d-skills">
+              {skillsFor(d.id).map((s) => <span class="chip">{s.name}</span>)}
+            </div>
+            <a class="d-focus mono" href={`/${d.id}`} data-lens-link={d.id}>View site as {d.role} ↗</a>
+          </article>
+        ))
+      }
+      <article class="domain roles reveal">
+        <header>
+          <span class="d-role mono">Hiring for one role?</span>
+          <h3>Every discipline has <span class="serif">its own page.</span></h3>
+        </header>
+        <p class="d-blurb">Same site, re-ranked for one discipline: hero, work, skills and accent color all change.</p>
+        <ul class="role-links mono">
+          {DOMAINS.map((d) => (
+            <li style={`--c:${d.color}`}><a href={`/${d.id}`}><span class="dot" />{host}/{d.id}</a></li>
+          ))}
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .band { margin-top: 64px; display: flex; height: 92px; gap: 3px; }
+  .seg { position: relative; min-width: 34px; border-radius: 6px; background: linear-gradient(180deg, color-mix(in oklab, var(--c) 92%, white), var(--c)); box-shadow: 0 0 40px -8px var(--c); transform-origin: left; transition: filter 0.3s, opacity 0.5s, flex-grow 0.6s var(--ease); }
+  .band.reveal .seg { transform: scaleY(0.02); transition: transform 0.9s var(--ease) calc(var(--i) * 70ms), filter 0.3s, opacity 0.5s; }
+  .band.reveal.in .seg { transform: none; }
+  .seg:hover { filter: brightness(1.15); }
+  html:not([data-lens='all']) .seg { opacity: 0.22; }
+  html[data-lens='security'] .seg[data-lens-link='security'],
+  html[data-lens='systems'] .seg[data-lens-link='systems'],
+  html[data-lens='networking'] .seg[data-lens-link='networking'],
+  html[data-lens='software'] .seg[data-lens-link='software'],
+  html[data-lens='cloud'] .seg[data-lens-link='cloud'],
+  html[data-lens='ai'] .seg[data-lens-link='ai'],
+  html[data-lens='data'] .seg[data-lens-link='data'] { opacity: 1; }
+  .seg-label { position: absolute; left: 10px; bottom: 10px; display: grid; color: #06070a; line-height: 1.15; }
+  .seg-pct { font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }
+  .seg-name { font-size: 12px; font-weight: 500; white-space: nowrap; }
+  @media (max-width: 1100px) { .seg-name { display: none; } }
+  @media (max-width: 640px) {
+    .band { height: 64px; }
+    .seg-pct { font-size: 12px; }
+    .seg-label { left: 50%; transform: translateX(-50%); bottom: 8px; }
+  }
+
+  .domains { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 14px; }
+  .domain { padding: 24px; border-radius: var(--radius); background: var(--bg-2); display: flex; flex-direction: column; gap: 16px; transition: opacity 0.5s, transform 0.5s var(--ease); }
+  .domain::after { background: radial-gradient(500px circle at var(--mx, -999px) var(--my, -999px), color-mix(in oklab, var(--c) 10%, transparent), transparent 40%); }
+  .domain header { display: grid; gap: 6px; }
+  .d-role { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--c); }
+  .domain h3 { font-size: 30px; letter-spacing: -0.035em; font-weight: 560; }
+  .d-blurb { color: var(--muted); font-size: 14.5px; }
+  .d-evidence { display: flex; align-items: baseline; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .d-count { font-size: 34px; font-weight: 600; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+  .d-count-label { color: var(--dim); font-size: 13px; }
+  .d-projects { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; font-size: 14.5px; }
+  .d-projects a { color: var(--text); display: inline-flex; gap: 6px; transition: color 0.2s, gap 0.3s var(--ease); }
+  .d-projects a:hover { color: var(--c); gap: 10px; }
+  .d-skills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .d-focus { margin-top: auto; font-size: 12px; color: var(--dim); transition: color 0.2s; }
+  .d-focus:hover { color: var(--c); }
+  html:not([data-lens='all']) .domain { opacity: 0.4; }
+  html[data-lens='security'] .domain[data-domain='security'],
+  html[data-lens='systems'] .domain[data-domain='systems'],
+  html[data-lens='networking'] .domain[data-domain='networking'],
+  html[data-lens='software'] .domain[data-domain='software'],
+  html[data-lens='cloud'] .domain[data-domain='cloud'],
+  html[data-lens='ai'] .domain[data-domain='ai'],
+  html[data-lens='data'] .domain[data-domain='data'] { opacity: 1; }
+  .domain:hover { opacity: 1 !important; }
+  .roles { background: linear-gradient(160deg, rgb(255 255 255 / 0.035), transparent 60%), var(--bg-2); border: 1px dashed var(--line-2); opacity: 1 !important; }
+  .roles .d-role { color: var(--text); }
+  .role-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 12.5px; }
+  .role-links a { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); overflow-wrap: anywhere; }
+  .role-links a:hover { color: var(--c); }
+  .role-links .dot { color: var(--c); }
+</style>

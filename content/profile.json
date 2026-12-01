@@ -1,0 +1,32 @@
+{
+  "name": "Daniel Guillaumont",
+  "shortName": "Daniel",
+  "monogram": "DG",
+  "github": "danielguillaumont",
+  "site": "https://danielguillaumont.onrender.com",
+  "email": "",
+  "linkedin": "",
+  "location": "Vancouver, BC",
+  "availability": "Open to full-time roles & co-ops — security, infrastructure, software, AI and data.",
+  "headline": "I build working software across the full spectrum of tech.",
+  "intro": "Security tools, network diagnostics, data pipelines, AI-agent defenses and native apps — designed, shipped and maintained end-to-end. Every project on this site is real, public and kept current by a pipeline that runs while I sleep.",
+  "certifications": [
+    { "name": "CompTIA Security+", "issuer": "CompTIA", "domain": "security" },
+    { "name": "SC-200: Security Operations Analyst", "issuer": "Microsoft", "domain": "security" }
+  ],
+  "education": [
+    { "school": "Sheridan College", "program": "", "years": "" }
+  ],
+  "resumes": {
+    "default": "/resume.pdf"
+  },
+  "lenses": {
+    "security": { "headline": "Security tooling that produces evidence, not noise." },
+    "systems": { "headline": "Endpoints diagnosed, hardened and scripted." },
+    "networking": { "headline": "Networks explained from the packet up." },
+    "software": { "headline": "Full-stack, native and CLI — in seven languages." },
+    "cloud": { "headline": "Azure, Kubernetes and pipelines that ship themselves." },
+    "ai": { "headline": "Building with AI agents — and defending them." },
+    "data": { "headline": "Daily, verified pipelines from raw feeds to answers." }
+  }
+}

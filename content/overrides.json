@@ -1,0 +1,15 @@
+{
+  "$comment": "Hand-curated controls. Wins over Claude enrichment and heuristics. New repos appear automatically; list a repo in `hidden` to keep it off the site.",
+  "hidden": ["Personal_website"],
+  "featured": ["gatehouse", "exploit-atlas", "argus", "fang-and-scale", "blink", "whyfi", "snare", "case-zero", "bomb-squad", "adjudicator"],
+  "projects": {
+    "whyfi": { "title": "WhyFi" },
+    "case-zero": { "title": "Case Zero" },
+    "exploit-atlas": { "title": "Exploit Atlas" },
+    "fang-and-scale": { "title": "Fang & Scale" },
+    "wayne-enterprises-diagnostic": { "title": "Wayne Enterprises Diagnostic" },
+    "wheres-the-mini": { "title": "Where's the Mini" },
+    "Job_BoardApplication": { "title": "Job Board" },
+    "cybershield-toolkit": { "title": "CyberShield Toolkit" }
+  }
+}

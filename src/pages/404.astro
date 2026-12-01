@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { projects } from '../lib/portfolio';
+const open = projects.slice(0, 5);
+---
+
+<Base title="404 · Packet lost" description="This page dropped off the network.">
+  <section class="wrap nf">
+    <pre class="mono" aria-hidden="true">$ traceroute {'{'}this-page{'}'}
+ 1  gateway (10.0.0.1)          0.41 ms
+ 2  isp-edge (100.64.0.1)       6.12 ms
+ 3  * * *
+ 4  * * *   request timed out</pre>
+    <h1>404. <span class="serif spectral-text">Packet lost.</span></h1>
+    <p class="lede">That route doesn't exist. Try one of these hosts, or press <kbd data-mod>Ctrl K</kbd>.</p>
+    <ul>
+      <li><a href="/">/ home</a></li>
+      {open.map((p) => <li><a href={`/work/${p.slug}`}>/work/{p.slug}</a></li>)}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .nf { padding-block: 100px 40px; }
+  pre { color: var(--dim); font-size: 13px; line-height: 1.7; margin: 0 0 40px; }
+  h1 { font-size: clamp(56px, 10vw, 140px); letter-spacing: -0.06em; }
+  ul { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 8px; font-family: var(--mono); font-size: 14px; }
+  a { color: var(--muted); }
+  a:hover { color: var(--text); }
+</style>

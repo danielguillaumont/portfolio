@@ -1,0 +1,67 @@
+# Keeps the portfolio alive: every morning, re-sync all public repos from GitHub,
+# let Claude (re)write copy for any repo whose README changed, merge the data, check the
+# site builds, and commit data/. Render auto-deploys on the push (and renders OG images itself).
+name: Refresh portfolio
+
+on:
+  schedule:
+    - cron: '0 13 * * *' # 13:00 UTC ≈ 05:00–06:00 Pacific, daily
+  workflow_dispatch:
+    inputs:
+      force_enrich:
+        description: 'Regenerate Claude copy for every repo (ignores cache)'
+        type: boolean
+        default: false
+  repository_dispatch:
+    types: [refresh] # optional: ping from other repos for an instant update
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Sync repos from GitHub
+        run: npm run sync
+        env:
+          # The default token can read all public data. Add a PORTFOLIO_GH_TOKEN secret
+          # (fine-grained, read-only) if you also want private contribution counts.
+          GITHUB_TOKEN: ${{ secrets.PORTFOLIO_GH_TOKEN || github.token }}
+
+      - name: Enrich with Claude (skipped if no API key)
+        run: npm run enrich -- ${{ inputs.force_enrich && '--force' || '' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      - name: Merge data
+        run: npm run data
+
+      - name: Verify the site builds
+        run: npm run build
+
+      - name: Commit changes
+        run: |
+          git config user.name "portfolio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "chore(data): daily refresh $(date -u +%Y-%m-%d)"
+            git push
+          fi
