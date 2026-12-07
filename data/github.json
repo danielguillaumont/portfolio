@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T18:19:31.353Z",
+  "syncedAt": "2026-12-07T18:53:50.835Z",
   "login": "danielguillaumont",
   "user": {
     "name": "Daniel Guillaumont",
@@ -10,7 +10,7 @@
     "followers": 4
   },
   "contributions": {
-    "total": 2661,
+    "total": 2664,
     "days": [
       [
         "2025-12-07",
@@ -462,11 +462,11 @@
       ],
       [
         "2026-03-29",
-        19
+        17
       ],
       [
         "2026-03-30",
-        0
+        2
       ],
       [
         "2026-03-31",
@@ -1178,11 +1178,11 @@
       ],
       [
         "2026-09-24",
-        2
+        1
       ],
       [
         "2026-09-25",
-        23
+        24
       ],
       [
         "2026-09-26",
@@ -1194,11 +1194,11 @@
       ],
       [
         "2026-09-28",
-        4
+        3
       ],
       [
         "2026-09-29",
-        9
+        10
       ],
       [
         "2026-09-30",
@@ -1334,11 +1334,11 @@
       ],
       [
         "2026-11-02",
-        25
+        24
       ],
       [
         "2026-11-03",
-        24
+        25
       ],
       [
         "2026-11-04",
@@ -1418,7 +1418,7 @@
       ],
       [
         "2026-11-23",
-        10
+        9
       ],
       [
         "2026-11-24",
@@ -1430,7 +1430,7 @@
       ],
       [
         "2026-11-26",
-        323
+        324
       ],
       [
         "2026-11-27",
@@ -1442,7 +1442,7 @@
       ],
       [
         "2026-11-29",
-        124
+        123
       ],
       [
         "2026-11-30",
@@ -1450,7 +1450,7 @@
       ],
       [
         "2026-12-01",
-        244
+        245
       ],
       [
         "2026-12-02",
@@ -1474,11 +1474,106 @@
       ],
       [
         "2026-12-07",
-        0
+        3
       ]
     ]
   },
   "repos": [
+    {
+      "name": "portfolio",
+      "description": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
+      "url": "https://github.com/danielguillaumont/portfolio",
+      "homepage": null,
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:08:35Z",
+      "pushedAt": "2026-12-07T18:35:44Z",
+      "socialImage": null,
+      "branch": "main",
+      "topics": [],
+      "languages": [
+        {
+          "name": "Astro",
+          "color": "#ff5a03",
+          "share": 0.4579
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "share": 0.3667
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "share": 0.1073
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "share": 0.068
+        }
+      ],
+      "release": null,
+      "commits": {
+        "total": 10,
+        "lastYear": 10,
+        "recent": [
+          {
+            "date": "2026-12-07T18:35:16Z",
+            "message": "README: Claude enrichment is optional; no secrets needed for the dail…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/8acfdf05936abe9c590fe0c1798de56e68aeb67a"
+          },
+          {
+            "date": "2026-12-07T18:32:17Z",
+            "message": "Case studies and README-backed results for Daredevil, The Professor, …",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/9440c0addc6221031322d6842f9a351d8ac22ef2"
+          },
+          {
+            "date": "2026-12-07T18:22:43Z",
+            "message": "Refresh data (25 projects) and fall back to the README summary for ta…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/5e6178c0eccd22dcc659f86553596995ad46c8b9"
+          },
+          {
+            "date": "2026-12-01T05:26:56Z",
+            "message": "Rebrand as Cold Water: DG seal, fog/deep-water palette, depth chart hero",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/8769272a3093ac1e629df8631427fdec65134afd"
+          },
+          {
+            "date": "2026-12-01T04:54:17Z",
+            "message": "Rebuild as a lab-report portfolio: result figures, role pages, case s…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/a7dadd50ddd6ffcbd25f1d91ab1e6e8a5b1edff7"
+          },
+          {
+            "date": "2026-12-01T04:30:26Z",
+            "message": "README: build step now merges data",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/bf15e2de9cc99dae0d8a88dc8de120ea05f2c521"
+          },
+          {
+            "date": "2026-12-01T04:29:23Z",
+            "message": "Build: always merge profile/overrides into portfolio.json before buil…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/df8016335dee227952d695a6c3c63a1f07761242"
+          },
+          {
+            "date": "2026-12-01T04:27:15Z",
+            "message": "Profile: email, LinkedIn, Sheridan program and dates",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/771da272b4abf946e43f56f73c6be015502a3f38"
+          },
+          {
+            "date": "2026-12-01T04:09:20Z",
+            "message": "chore(data): daily refresh 2026-12-01",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/73caa7ef5b7867feee1f5381c3611721db222e49"
+          },
+          {
+            "date": "2026-12-01T04:08:27Z",
+            "message": "Full Spectrum portfolio: Astro site, GitHub/Claude data pipeline, Ren…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/bdfbdd51e816f871984d4bd7cac2c649a304ff23"
+          }
+        ]
+      },
+      "readme": "# Daniel Guillaumont: portfolio\n\nA self-updating portfolio with a **\"Cold Water\"** brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver's coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*\n\n- **Result figures.** Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).\n- **Role pages.** `/security`, `/software`, `/networking`, `/cloud`, `/ai`, `/data` re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.\n- **Case studies** (problem, approach, outcome, evidence) for every featured project, plus the full README.\n- **Low-maintenance content.** A GitHub Action re-syncs every public repo each morning, and new repos show up automatically with a tagline taken from their description or README. Case studies and result figures are written by hand in `content/overrides.json`. Claude enrichment can draft them automatically, but it is optional and off unless you add an API key (see [Optional: Claude enrichment](#optional-claude-enrichment)).\n- **⌘K / Ctrl+K search** over projects, role pages and contact actions.\n- **Depth chart** hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo's own commits.\n- Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, `public/seal.svg` for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.\n\n## How it works\n\n```\nGitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)\n                                    │\nClaude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (optional; skipped without ANTHROPIC_API_KEY)\n                                    │\ncontent/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)\n                                    │\n               scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render\n```\n\nPriority for every field is **`content/overrides.json` > Claude enrichment (if enabled) > README and keyword heuristics**. You always have the last word.\n\n## Run it locally\n\n```powershell\nnpm install\nnpm run refresh   # sync + enrich + data (enrich is skipped without an API key)\nnpm run dev       # http://localhost:4321\n```\n\n| Script | What it does |\n| --- | --- |\n| `npm run sync` | Pulls public, non-fork repos via `gh auth token` or `GITHUB_TOKEN` |\n| `npm run enrich` | Optional. With `ANTHROPIC_API_KEY` set, Claude drafts copy for new or changed repos (`-- --force` regenerates everything). Without it, does nothing |\n| `npm run data` | Merges everything into `data/portfolio.json` |\n| `npm run build` | Merges the data, renders the OG images, then builds the static site |\n\n## Customize\n\n- **`content/profile.json`**: name, role line and pitch, contact, availability, education, certifications, the language list, the About text, and each role page's `headline`/`pitch` under `roles`. If `email` or `linkedin` is empty, the site hides those buttons.\n- **`content/overrides.json`**: `hidden` repos, `featured` order for the home page (the first six become case-study rows), and per-project overrides (`title`, `tagline`, `summary`, `problem`, `approach`, `outcome`, `highlights`, `results`, `domains`, `skills`, `image`, `homepage`).\n- **`results`** entries look like `{ \"value\": \"#4\", \"label\": \"worst rank of 3 planted attacks\", \"baseline\": { \"value\": \"#260\", \"label\": \"AIDE 0.18.6\" }, \"bar\": { \"ours\": 4, \"base\": 260, \"better\": \"lower\" }, \"source\": \"Head-to-head on Ubuntu 24.04.5\" }`. `baseline` and `bar` are optional. The first result is the headline figure.\n- **Résumés**: drop `public/resume.pdf` in place and the buttons appear. For role-specific versions, add e.g. `\"security\": \"/resume-security.pdf\"` under `resumes`. Each role page links its own résumé and falls back to the default.\n\n## Deploy (Render + GitHub Actions)\n\n1. Push this folder to a new GitHub repo.\n2. In Render, choose **New → Blueprint**, pick the repo, and it reads `render.yaml`: a static site with security headers and auto-deploy on push.\n3. The **Refresh portfolio** workflow runs daily at 13:00 UTC. No secrets are required. It takes about a minute, well inside GitHub's free Actions minutes. If runs fail within seconds with a billing annotation, check the account's payment settings on GitHub; the code is not at fault.\n\nThe daily commit also keeps the repo active, so GitHub won't auto-disable the scheduled workflow.\n\n### Optional: Claude enrichment\n\nThe site does not need an Anthropic API key. Without one, the enrich step is skipped. New repos then get a tagline from their description or README, and case studies are written in `content/overrides.json`.\n\nTo have Claude draft copy automatically instead, set the GitHub repo secret `ANTHROPIC_API_KEY` (billed per use by Anthropic). Then run **Actions → Refresh portfolio → Run workflow** once with *force_enrich* on. Overrides still win over anything Claude writes.\n",
+      "readmeHash": "830ca1e58d7f80fc"
+    },
     {
       "name": "exploit-atlas",
       "description": "How fast CVEs get exploited, which new ones are next, and whether they're in your dependencies. A daily, verified pipeline over CISA KEV, NVD, EPSS, OSV and public exploit data. Python · DuckDB · dbt · React.",
