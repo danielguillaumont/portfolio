@@ -314,6 +314,148 @@
           "source": "Local run, November 3, 2026, zero failures or skips"
         }
       ]
+    },
+    "daredevil": {
+      "problem": "Attackers who reach a Windows host often blind its EDR first: they kill it, cut it off from the network, fake a healthy antivirus or erase its logs. A SOC that only watches the EDR sees nothing, because silence raises no alert.",
+      "approach": "Daredevil treats silence as a signal. It cross-checks independent telemetry sources (EDR, event logs, Sysmon, network, DNS and identity) and flags a host whose EDR goes quiet while the others still see it. It ships as detection content rather than an agent: 13 detections as KQL for Sentinel and Defender XDR, Sigma rules validated with pySigma, and a Python reference implementation with scenario tests for the true positive and every listed false positive. Findings on one host within two hours are grouped into one case.",
+      "outcome": "On fixture replay all 13 detections fire on their scenario, labelled simulated everywhere they appear. In the bundled blinded-host fixture the EDR sent 0 events against about 24,744 expected over 585 minutes while other sources kept reporting, and it raised a critical case. None of the 13 has been run in a lab yet; the README tracks that as 0 of 13 on a separate lab scorecard.",
+      "highlights": [
+        "13 detections (DD-001 to DD-013) covering kill, silence, deceive and erase, mapped to ATT&CK v20.1",
+        "Each detection ships KQL, a Python reference, scenario tests and a Kingpin lab emulation with a revert script",
+        "Kingpin safety enforced in code: allowed-hosts list plus lab marker, mandatory revert, audit log",
+        "Radar web view (React, Vite, D3) replays the hunt window host by host"
+      ],
+      "results": [
+        {
+          "value": "13/13",
+          "label": "detections fire on their fixture scenario (simulated, not lab)",
+          "source": "README simulated scorecard; lab scorecard: 0 of 13 run so far"
+        },
+        {
+          "value": "0 / ~24,744",
+          "label": "EDR events seen vs expected in 585 min, flagged as a blinded host",
+          "source": "Bundled blinded_wfp fixture, simulated"
+        }
+      ]
+    },
+    "theprofessor": {
+      "title": "The Professor",
+      "problem": "BloodHound shows every attack path to Tier Zero in Active Directory and Entra ID, but not which few fixes an admin team can afford that cut the most risk, or what to do when the change board vetoes one.",
+      "approach": "The Professor prices every attack edge with a cost card that cites its sources, then solves budgeted shortest-path interdiction against three attacker personas at once: an exact MIP in OR-Tools as ground truth and a double-oracle solver for scale. A fix is either a removal or a detection, so a vetoed removal can still be covered by one of 31 Sigma rules compiled to KQL. It plans and never executes: no code path connects to a target or handles credentials.",
+      "outcome": "On the hybrid Bank of Spain scenario with a 57 admin-hour budget, 13 fixes take exposure from 95.6% to 0%. Up to 10k nodes both solvers prove optimality and agree exactly; on the 12,070-edge hybrid graph the double oracle finds the optimal plan in 0.20 s against 1.14 s for the exact MIP. At 100k nodes the double oracle does not converge in 60 s, and the README says to use the exact solver at that size.",
+      "highlights": [
+        "Ingests BloodHound CE, SharpHound and OpenGraph exports into one hybrid AD and Entra ID graph",
+        "Veto loop re-plans around a blocked fix and writes change tickets with owners and reasons",
+        "31 Sigma rules with positive and negative log samples, compiled to KQL",
+        "Browser demo runs the re-planning code locally with Pyodide; nothing is uploaded"
+      ],
+      "results": [
+        {
+          "value": "0%",
+          "label": "principals with a path to Tier Zero after 13 fixes",
+          "baseline": {
+            "value": "95.6%",
+            "label": "before the plan"
+          },
+          "bar": {
+            "ours": 0,
+            "base": 95.6,
+            "better": "lower"
+          },
+          "source": "Bank of Spain hybrid scenario, seed 11, exact solver, 57 admin-hours"
+        },
+        {
+          "value": "0.20 s",
+          "label": "optimal plan on a 3,510-node, 12,070-edge hybrid graph",
+          "baseline": {
+            "value": "1.14 s",
+            "label": "exact MIP (OR-Tools)"
+          },
+          "bar": {
+            "ours": 0.2,
+            "base": 1.14,
+            "better": "lower"
+          },
+          "source": "bench/RESULTS.md: Windows 11, 8 CPUs, 60 s limit; both optimal"
+        }
+      ]
+    },
+    "ex-machina": {
+      "problem": "In March 2026 attackers reportedly used Intune's own remote wipe to erase Stryker's devices without malware. Most tenants cannot say which identities could do the same, how many devices each could destroy, or whether Multi Admin Approval would stop them.",
+      "approach": "Ex Machina is a read-only Go CLI that collects a tenant snapshot from Microsoft Graph and answers two questions: Reach (who can wipe, retire, delete, run scripts on or deploy apps to which devices, by which path) and Four Eyes (can an attacker supply the MAA second approval themselves). The Graph client refuses every request except GET and all-GET batches, which tests and fuzzing check. Every finding has a stable ID and a page explaining how it is derived and how to fix it.",
+      "outcome": "v1.0.0 shipped on 2026-12-03 with signed releases, SBOMs and SLSA build provenance for Linux, macOS and Windows. It is validated on synthetic BlueBook tenants with answer keys that CI checks for any missed or extra finding; live-tenant validation is planned for v1.1. Four Eyes findings are marked modelled, since they follow Microsoft's documentation rather than lab evidence.",
+      "highlights": [
+        "Counts the devices each identity can wipe, retire or delete per path, scope group and scope tag; the README's comparison shows Maester, IntuneAccess and BloodHound CE do not",
+        "Models the ways to forge the MAA second key: group adders, new approver accounts, credential resets, excluded apps and PIM-eligible roles",
+        "Reports as terminal, HTML, Markdown, JSON and SARIF 2.1.0, plus BloodHound OpenGraph export",
+        "Tests never touch the network: a no-dial transport in every test package and an offline network namespace in CI"
+      ],
+      "results": [
+        {
+          "value": "GET only",
+          "label": "Graph requests the client will send; tests and fuzzing enforce it",
+          "source": "internal/graphhttp; no code path writes to a tenant"
+        }
+      ],
+      "domains": {
+        "security": 1,
+        "cloud": 0.6,
+        "software": 0.6,
+        "systems": 0.4
+      },
+      "skills": [
+        "Go",
+        "Microsoft Intune",
+        "Microsoft Graph",
+        "Entra ID",
+        "Sigstore",
+        "SBOM",
+        "SARIF",
+        "BloodHound"
+      ]
+    },
+    "bifrost": {
+      "title": "Bifröst",
+      "problem": "Hospitals are moving their PACS, the system radiologists read scans from, into the cloud. The work around it (security audits, monitoring, patching, backups and disaster recovery) is hard to learn without a real hospital and a real Azure bill.",
+      "approach": "Bifröst is a small working model: a simulated hospital sends real DICOM images and HL7 orders over a VPN-style bridge to a PACS in a simulated Azure estate. Each cloud-operations job is one Python module: a security audit that writes the fix, health monitoring, patch planning, checksummed backups, incident notes and a disaster drill. The Azure side is written as Bicep that compiles, with KQL monitoring queries.",
+      "outcome": "The whole demo runs in about 10 seconds and writes a dashboard. The disaster drill deletes everything and restores it from backup, and the one scan that arrived after the last backup is lost, which shows recovery point objective (RPO) in practice. Nothing is deployed to Azure; the estate and server health numbers are simulated, which the README states.",
+      "highlights": [
+        "Real DICOM and HL7 traffic across the bridge; the PACS flags orders that do not match their images",
+        "Security audit catches planted issues such as remote desktop open to the internet and a guest account that can edit production",
+        "Bicep for network, VPN, storage, Key Vault, monitoring, backup vault and servers",
+        "A PowerShell exporter lets the audit run against a real Azure account; 12 automated tests"
+      ],
+      "results": [
+        {
+          "value": "1 scan",
+          "label": "lost in the restore drill: the one after the last backup (RPO, shown)",
+          "source": "bifrost demo, Ragnarök step"
+        }
+      ]
+    },
+    "speak-friend": {
+      "title": "Speak, Friend",
+      "problem": "Many break-ins start with a phone call from someone claiming to be IT; in October 2026 the Canadian Centre for Cyber Security warned of exactly that campaign. Practice calls teach staff the lesson safely, but only with permission, firm rules and a report that blames no one.",
+      "approach": "Speak, Friend models a vishing engagement for a made-up BC health organization. Twelve ethics rules (tell the truth if asked, never ask for money, no faked caller ID, record outcomes and never secrets) are checked on every call plan, and a plan that breaks one never runs and fails CI. It simulates 49 calls from each team's habits and safeguards, stores outcomes only behind a lock that refuses anything resembling a password or code, and writes a report by team, never by person.",
+      "outcome": "In the simulated run, 42 of 49 calls are answered and 17 people would have said yes; passkeys and a callback rule stop 3 of them. The report argues that a click rate is the wrong number and ranks fixes by which safeguards held. A deliberately bad call plan breaks all 12 rules and is refused with a reason for each. Team responses are estimated from made-up habits, not measured.",
+      "highlights": [
+        "12 Riddle Rules checked on every call plan in CI; a plan that breaks one fails the build",
+        "Outcome-only storage that refuses anything resembling a password or code",
+        "Team-by-team report separating people who stopped the call from those saved by a safeguard",
+        "Practice call you can take in the terminal or on the website; 28 automated tests, including one per rule"
+      ],
+      "results": [
+        {
+          "value": "12/12",
+          "label": "ethics rules broken by the bad call plan, each one caught and refused",
+          "source": "speakfriend check calls/rejected/bill-fernys-call.toml, run in CI"
+        },
+        {
+          "value": "3 of 17",
+          "label": "would-be yeses stopped by a safeguard such as passkeys (simulated)",
+          "source": "Simulated run: 49 calls, 42 answered, made-up organization"
+        }
+      ]
     }
   }
 }
