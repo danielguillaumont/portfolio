@@ -86,6 +86,25 @@ function cleanResults(list) {
     }));
 }
 
+/** First summary line of a README (its opening blockquote or paragraph) as plain text, for repos with no description. */
+function readmeLead(md = '') {
+  const blocks = String(md).replace(/\r/g, '').split(/\n\s*\n/);
+  for (const b of blocks) {
+    const t = b.trim();
+    // Skip headings, images, HTML, tables, code, lists and "Status:" notes.
+    if (!t || /^(#|!\[|<|\||```|- |\* |\d+\. )/.test(t) || /^>\s*\*\*Status/i.test(t)) continue;
+    const plain = t
+      .replace(/^>\s?/gm, '')
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replace(/[*_`]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (plain.length >= 20) return plain.length > 240 ? plain.slice(0, 237).replace(/\s+\S*$/, '') + '…' : plain;
+  }
+  return '';
+}
+
 const projects = [];
 for (const repo of snapshot.repos) {
   if (hidden.has(repo.name)) continue;
@@ -106,13 +125,14 @@ for (const repo of snapshot.repos) {
     }
   }
   const rank = featured.indexOf(repo.name);
+  const fallback = repo.description || readmeLead(repo.readme);
   const readmeHtml = renderReadme(repo.readme, repo);
   projects.push({
     slug: repo.name.toLowerCase(),
     name: repo.name,
     title: ov.title ?? ai.title ?? prettify(repo.name),
-    tagline: ov.tagline ?? ai.tagline ?? repo.description ?? '',
-    summary: ov.summary ?? ai.summary ?? repo.description ?? '',
+    tagline: ov.tagline ?? ai.tagline ?? fallback,
+    summary: ov.summary ?? ai.summary ?? fallback,
     problem: ov.problem ?? ai.problem ?? '',
     approach: ov.approach ?? ai.approach ?? '',
     outcome: ov.outcome ?? ai.outcome ?? '',
