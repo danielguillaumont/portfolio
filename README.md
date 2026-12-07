@@ -5,7 +5,7 @@ A self-updating portfolio with a **"Cold Water"** brand: fog, deep water and one
 - **Result figures.** Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).
 - **Role pages.** `/security`, `/software`, `/networking`, `/cloud`, `/ai`, `/data` re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.
 - **Case studies** (problem, approach, outcome, evidence) for every featured project, plus the full README.
-- **Zero-maintenance content.** A GitHub Action re-syncs every public repo each morning. Claude writes copy and result figures only for repos whose README changed. New repos show up automatically.
+- **Low-maintenance content.** A GitHub Action re-syncs every public repo each morning, and new repos show up automatically with a tagline taken from their description or README. Case studies and result figures are written by hand in `content/overrides.json`. Claude enrichment can draft them automatically, but it is optional and off unless you add an API key (see [Optional: Claude enrichment](#optional-claude-enrichment)).
 - **⌘K / Ctrl+K search** over projects, role pages and contact actions.
 - **Depth chart** hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo's own commits.
 - Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, `public/seal.svg` for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.
@@ -15,14 +15,14 @@ A self-updating portfolio with a **"Cold Water"** brand: fog, deep water and one
 ```
 GitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)
                                     │
-Claude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (tagline, case study, result figures, skills; cached per README hash)
+Claude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (optional; skipped without ANTHROPIC_API_KEY)
                                     │
 content/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)
                                     │
                scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render
 ```
 
-Priority for every field is **`content/overrides.json` > Claude enrichment > keyword heuristics**. You always have the last word.
+Priority for every field is **`content/overrides.json` > Claude enrichment (if enabled) > README and keyword heuristics**. You always have the last word.
 
 ## Run it locally
 
@@ -35,7 +35,7 @@ npm run dev       # http://localhost:4321
 | Script | What it does |
 | --- | --- |
 | `npm run sync` | Pulls public, non-fork repos via `gh auth token` or `GITHUB_TOKEN` |
-| `npm run enrich` | Claude writes or refreshes copy for new or changed repos. `-- --force` regenerates everything |
+| `npm run enrich` | Optional. With `ANTHROPIC_API_KEY` set, Claude drafts copy for new or changed repos (`-- --force` regenerates everything). Without it, does nothing |
 | `npm run data` | Merges everything into `data/portfolio.json` |
 | `npm run build` | Merges the data, renders the OG images, then builds the static site |
 
@@ -50,7 +50,12 @@ npm run dev       # http://localhost:4321
 
 1. Push this folder to a new GitHub repo.
 2. In Render, choose **New → Blueprint**, pick the repo, and it reads `render.yaml`: a static site with security headers and auto-deploy on push.
-3. Set the GitHub repo secret `ANTHROPIC_API_KEY` to turn on Claude copy. Without it, the pipeline still runs on the seed copy plus heuristics.
-4. Run **Actions → Refresh portfolio → Run workflow** once with *force_enrich* on. After that it runs daily at 13:00 UTC.
+3. The **Refresh portfolio** workflow runs daily at 13:00 UTC. No secrets are required. It takes about a minute, well inside GitHub's free Actions minutes. If runs fail within seconds with a billing annotation, check the account's payment settings on GitHub; the code is not at fault.
 
 The daily commit also keeps the repo active, so GitHub won't auto-disable the scheduled workflow.
+
+### Optional: Claude enrichment
+
+The site does not need an Anthropic API key. Without one, the enrich step is skipped. New repos then get a tagline from their description or README, and case studies are written in `content/overrides.json`.
+
+To have Claude draft copy automatically instead, set the GitHub repo secret `ANTHROPIC_API_KEY` (billed per use by Anthropic). Then run **Actions → Refresh portfolio → Run workflow** once with *force_enrich* on. Overrides still win over anything Claude writes.
