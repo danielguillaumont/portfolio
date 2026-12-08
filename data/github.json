@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T02:44:50.419Z",
+  "syncedAt": "2026-12-08T23:53:00.419Z",
   "login": "danielguillaumont",
   "user": {
     "name": "Daniel Guillaumont",
@@ -1484,6 +1484,596 @@
   },
   "repos": [
     {
+      "name": "daredevil",
+      "description": "Detects EDR blinding (kill, silence, deceive, erase) by treating silence as a signal. It cross-checks independent telemetry senses in Microsoft Sentinel and Defender XDR, and every detection is proven by a safe lab emulation.",
+      "url": "https://github.com/danielguillaumont/daredevil",
+      "homepage": "https://danielguillaumont.github.io/daredevil/",
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T05:33:54Z",
+      "pushedAt": "2026-12-08T04:46:05Z",
+      "socialImage": null,
+      "branch": "main",
+      "topics": [
+        "bicep",
+        "blue-team",
+        "cybersecurity",
+        "d3",
+        "defender-for-endpoint",
+        "detection-engineering",
+        "edr",
+        "edr-evasion",
+        "fastapi",
+        "kql",
+        "microsoft-sentinel",
+        "mitre-attack",
+        "purple-team",
+        "python",
+        "react",
+        "security-tools",
+        "siem",
+        "sigma",
+        "threat-detection",
+        "windows-security"
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "share": 0.62
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "share": 0.1466
+        },
+        {
+          "name": "Bicep",
+          "color": "#519aba",
+          "share": 0.093
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "share": 0.061
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "share": 0.0379
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "share": 0.0322
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "share": 0.0073
+        },
+        {
+          "name": "C",
+          "color": "#555555",
+          "share": 0.0021
+        }
+      ],
+      "release": {
+        "tagName": "v1.0.0",
+        "publishedAt": "2026-12-01T16:43:15Z",
+        "url": "https://github.com/danielguillaumont/daredevil/releases/tag/v1.0.0"
+      },
+      "commits": {
+        "total": 103,
+        "lastYear": 103,
+        "recent": [
+          {
+            "date": "2026-12-01T21:26:38Z",
+            "message": "Merge pull request #10 from danielguillaumont/chore-deps-policy",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/cb1995a2248ed9621953c5ee068e1ec091a0f6c4"
+          },
+          {
+            "date": "2026-12-01T21:18:57Z",
+            "message": "docs: remove the git and attribution section from CLAUDE.md",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ef6bff46f54ed1019f60ca404e38d42c889b5d73"
+          },
+          {
+            "date": "2026-12-01T21:18:55Z",
+            "message": "chore(deps): skip semver-major npm updates in Dependabot",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/2111ea550bceacc283a5d895fab5d8e63baf882d"
+          },
+          {
+            "date": "2026-12-01T21:18:28Z",
+            "message": "Merge pull request #6 from danielguillaumont/dependabot/npm_and_yarn/…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/4679e0ca130cc48ae73f6360b0abf70f42eb2973"
+          },
+          {
+            "date": "2026-12-01T18:55:38Z",
+            "message": "Merge pull request #9 from danielguillaumont/docs-launch-notes",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/67b8632c649ea8bd4e9a4735e41e604129671444"
+          },
+          {
+            "date": "2026-12-01T18:44:42Z",
+            "message": "docs(dev-notes): record the public launch; pin setup-uv by commit SHA",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/6e5fd450d7c200852012e36b57a3db474ab757b3"
+          },
+          {
+            "date": "2026-12-01T18:09:17Z",
+            "message": "Merge pull request #8 from danielguillaumont/docs-live-site",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/2560250dd35f1dc6a090c71fbefc86e0d6ccffd1"
+          },
+          {
+            "date": "2026-12-01T18:01:32Z",
+            "message": "ci(pages): run Lighthouse against the deployed site after each deploy",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/84763536993f2c3929c68bb87fe0679025a89a6b"
+          },
+          {
+            "date": "2026-12-01T18:01:28Z",
+            "message": "docs: add screenshots of the live landing page and demo",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/e2d768659faf3387c4f89fc044ef35ff1e669eb0"
+          },
+          {
+            "date": "2026-12-01T18:00:01Z",
+            "message": "chore(deps-dev): bump @types/node from 24.19.4 to 26.6.11 in /web",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/5df4454b2622719c3e11d7571285b42f63a6d293"
+          },
+          {
+            "date": "2026-12-01T17:58:42Z",
+            "message": "Merge pull request #5 from danielguillaumont/site-and-launch",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/b1e44fd634fe8a810c166f1680b13f1fdea197f9"
+          },
+          {
+            "date": "2026-12-01T17:49:20Z",
+            "message": "perf(web): rotate the radar sweep on the compositor",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/dbf4f9a8071c1f813ec88412e2eb55c953449091"
+          },
+          {
+            "date": "2026-12-01T17:38:05Z",
+            "message": "docs: refresh the Radar screenshots and demo GIF with the brand",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/5f4085baca850570c5aa9acc7d6ddba73be9f9ab"
+          },
+          {
+            "date": "2026-12-01T17:38:01Z",
+            "message": "docs(readme): add the banner, badges and the live demo link",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ab6af75cd6354de0039a317a932d34ee9a925bf7"
+          },
+          {
+            "date": "2026-12-01T17:37:57Z",
+            "message": "docs: add the security policy, contributing guide, code of conduct an…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/4509fc6dd882062a57cb4b121e76265d8a3a1c75"
+          },
+          {
+            "date": "2026-12-01T17:37:53Z",
+            "message": "ci: add Dependabot (uv, npm, actions) and CodeQL (python, javascript-…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/71961e5d9aa9cecf475d12c8b7455758355464a3"
+          },
+          {
+            "date": "2026-12-01T17:37:34Z",
+            "message": "ci(release): build and attach the Sentinel package and scorecards on …",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/9cfeeb2c27a5f9889f6f233954ed6085b4bfb792"
+          },
+          {
+            "date": "2026-12-01T17:37:29Z",
+            "message": "ci: build, smoke-test and Lighthouse the site; deploy it to GitHub Pages",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/d28ca4527a2c6460ec52b89877ce20ca2de9d2a8"
+          },
+          {
+            "date": "2026-12-01T17:37:12Z",
+            "message": "feat(site): add the project site with a landing page and the live Rad…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/dad9f6ab3cc5d31e173b66a55fba543a4d743e57"
+          },
+          {
+            "date": "2026-12-01T17:37:08Z",
+            "message": "test(web): allow for the replay's cold start in the Radar suite",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ecfc0b360a032587df23e832cb308163f6153318"
+          },
+          {
+            "date": "2026-12-01T17:37:04Z",
+            "message": "feat(web): add a static demo mode with a persistent synthetic-data ba…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/23a3865a7324c86ea0c105fef48ebe689b69f258"
+          },
+          {
+            "date": "2026-12-01T17:07:32Z",
+            "message": "feat(cli): add 'daredevil export site' for the static demo and site data",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/bfe4a1141a2b7fe2bea63a2142015e8c0efd908c"
+          },
+          {
+            "date": "2026-12-01T17:05:27Z",
+            "message": "style(web): apply the brand tokens and fonts to the Radar app",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ffd4a3a43aa9807fbaff4885ab721a947fa67ff3"
+          },
+          {
+            "date": "2026-12-01T17:05:16Z",
+            "message": "feat(brand): add the sonar identity, favicon set, tokens and social p…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/51e5611193e623a516268e3eacbdd2e39eaf5cf8"
+          },
+          {
+            "date": "2026-12-01T16:59:54Z",
+            "message": "docs(dev-notes): record the pre-public history audit",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/e585e817f9540b2f8683aacb81678e1e44882603"
+          },
+          {
+            "date": "2026-12-01T16:42:07Z",
+            "message": "Merge pull request #4 from danielguillaumont/phase-4-fight-back",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/138da16acfc6113eded81a05377c9d00f6946d9b"
+          },
+          {
+            "date": "2026-12-01T16:34:27Z",
+            "message": "docs: record v1.0.0 test and coverage results",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/4ccabafe642d1bd2f5d60018591e7e38e6a1f979"
+          },
+          {
+            "date": "2026-12-01T16:28:06Z",
+            "message": "docs: refresh screenshots and demo GIF for v1.0.0",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/063738f06d3b3da7dcb48f935258375c854e6f4d"
+          },
+          {
+            "date": "2026-12-01T16:26:47Z",
+            "message": "chore(release): prepare v1.0.0",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/718e74b6b58798c2d2ba55c922de728ef9115027"
+          },
+          {
+            "date": "2026-12-01T16:05:14Z",
+            "message": "docs: record the release-readiness review and the ingestion-lag lab item",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/bd67b507cc0963962b751ceee05ad4915628b873"
+          },
+          {
+            "date": "2026-12-01T16:04:30Z",
+            "message": "docs(demo): match the script to a run-through on a fresh clone",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/68cc11adc8e8372150463a9c0888541e88b2171b"
+          },
+          {
+            "date": "2026-12-01T16:01:56Z",
+            "message": "docs(readme): show real hunt output and say there is no Daredevil agent",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/47d42de03c3a17f6d7fc7a9a125646f293eee42f"
+          },
+          {
+            "date": "2026-12-01T16:01:45Z",
+            "message": "docs(readme): describe Kingpin as written and fake-tested, not proven",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/0b65136345d17cea46ce5c7c1ffb6e688dc19e43"
+          },
+          {
+            "date": "2026-12-01T16:01:30Z",
+            "message": "docs(readme): label the workspace, KQL and model paths as not yet run…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/6efaabf7f5156f42c37d02c94a0af71633f1f275"
+          },
+          {
+            "date": "2026-12-01T16:01:11Z",
+            "message": "docs(readme): write the quickstart and commands in PowerShell",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/96cb9971e411ef0511de844320bdeb7416974d25"
+          },
+          {
+            "date": "2026-12-01T16:00:12Z",
+            "message": "docs(demo): make the 3-minute script runnable word for word in PowerS…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/54c8a55fe41e17ca237038affcbca7aabf8d8cbb"
+          },
+          {
+            "date": "2026-12-01T15:58:19Z",
+            "message": "docs(threat-model): add residuals for the Radar API and clarify .env",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/09ca3fc79fd4bb2a1f6ebeedece45dd29834670b"
+          },
+          {
+            "date": "2026-12-01T15:58:09Z",
+            "message": "docs(threat-model): add API key handling and state Verdict's real inj…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/da1e8a6e221bc50c29d3de6ec84b90acbbdb8307"
+          },
+          {
+            "date": "2026-12-01T15:57:39Z",
+            "message": "docs(threat-model): state the Kingpin guard's limits and the evidence…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ccf150b84c6ff0df7b94c3670700d9378a8e7cb1"
+          },
+          {
+            "date": "2026-12-01T15:57:13Z",
+            "message": "docs(threat-model): cover ingestion delay, identity spoofing, AMA tam…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/bc3fbc15a4d8b248397df3344c6c36e23c28f7fa"
+          },
+          {
+            "date": "2026-12-01T15:55:50Z",
+            "message": "fix(detections): DD-008's Defender rule also watches the Azure Monito…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/8f4a69a8ba28acbb7167158073525e4ebfa4ce9c"
+          },
+          {
+            "date": "2026-12-01T15:53:40Z",
+            "message": "ci: hold kingpin/guard.py at 100% coverage",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/1509ed98aa9ccda7acaef74e846f6966eccd1b6f"
+          },
+          {
+            "date": "2026-12-01T15:53:24Z",
+            "message": "fix(radar): reject requests whose Host header is not this machine",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/811a6b5a18b18ac1ef5b12f75c41154970e67cf6"
+          },
+          {
+            "date": "2026-12-01T15:51:48Z",
+            "message": "fix(verdict): treat telemetry as untrusted data in the model prompt",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/a3a4b94f76fc023737e4fa8be6e0c9600c4c6b6d"
+          },
+          {
+            "date": "2026-12-01T15:49:08Z",
+            "message": "docs(report): fill in the v1.0.0 test and coverage figures from CI",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/10839f9edec7866788caa64235f45d3aaa115c80"
+          },
+          {
+            "date": "2026-12-01T15:39:19Z",
+            "message": "docs: add the build report and Phase 4 gate results",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/f19566fa241aeeb9b8927c05523616c5813e92fa"
+          },
+          {
+            "date": "2026-12-01T09:05:28Z",
+            "message": "docs: add Radar screenshots, the demo GIF and a README tour",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/db6470fddb9102259bbf79202078188d67c8e245"
+          },
+          {
+            "date": "2026-12-01T09:04:49Z",
+            "message": "docs: add architecture, generated detection catalog, threat model and…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/e49fe21e55aa5ef3b0ba5bb9b8b3cb6fdadcd94b"
+          },
+          {
+            "date": "2026-12-01T09:02:01Z",
+            "message": "feat(demo): add daredevil demo, the offline end-to-end story",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/67b0bf28c89b9a582623925d086cb369d1390f11"
+          },
+          {
+            "date": "2026-12-01T08:58:25Z",
+            "message": "feat(radar): add the Radar web UI with sense rings, replay and case f…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/7a572ca36d1fe3f6597912172b8f0b18c8e71710"
+          },
+          {
+            "date": "2026-12-01T08:49:48Z",
+            "message": "feat(verdict): add Verdict case files with read-only tools and an off…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/80fcdeda5dae600971589ebf0b2362cd40e3e597"
+          },
+          {
+            "date": "2026-12-01T08:42:48Z",
+            "message": "feat(radar): add the Radar API, the text Radar view and the demo scen…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/5f5b64c2bf8ff05e17662f758747e53b5982e1cc"
+          },
+          {
+            "date": "2026-12-01T08:36:01Z",
+            "message": "chore(release): v0.3.0",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/e5056c9df665c81fe6b64b4319305b0e74406fae"
+          },
+          {
+            "date": "2026-12-01T08:35:28Z",
+            "message": "Merge pull request #3 from danielguillaumont/phase-3-echolocation",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/569ffe9313b3a3e5a6b1549a0e8790c0d1ac21bf"
+          },
+          {
+            "date": "2026-12-01T08:29:14Z",
+            "message": "docs(plan): list the exact Phase 3 VERIFY-IN-LAB markers",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/15912411bd3b305102a89774bdb9f00417a3bba5"
+          },
+          {
+            "date": "2026-12-01T08:29:02Z",
+            "message": "docs(plan): record Phase 3 offline gate results and LAB-PENDING items",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/af46cbf7c2bd93022e8cfa674aaf96e2ae6b640c"
+          },
+          {
+            "date": "2026-12-01T08:28:24Z",
+            "message": "feat(kingpin): add the kingpin run/all loop, lab and simulated scorec…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/106f2902c08f105743d718093de62695f3b012ed"
+          },
+          {
+            "date": "2026-12-01T08:14:35Z",
+            "message": "feat(heartbeat): add DD-012 channel silenced and KP-ERASE-ETW",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/891821edff7a09da47dd7f3b6c84e1bfb288bb80"
+          },
+          {
+            "date": "2026-12-01T08:08:17Z",
+            "message": "feat(scent): add scent update, DD-007 vulnerable driver and KP-KILL-D…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ec8425f32072c2c5eb41462c1a4591aabc625537"
+          },
+          {
+            "date": "2026-12-01T07:54:49Z",
+            "message": "feat(echolocation): add the Echolocation engine and DD-001 blinded host",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/b1f1120691d35268a0d39aec911ee2337faac823"
+          },
+          {
+            "date": "2026-12-01T07:44:58Z",
+            "message": "feat(hostmap): resolve host keys with time-bound IP claims and confid…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/f7df351f87bb333c8982a2639e1c7a804f02e318"
+          },
+          {
+            "date": "2026-12-01T07:41:36Z",
+            "message": "fix(config): repair mis-encoded section signs in docstrings",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/0a9b590bd7f1a4826f2cce941c0741f98104ccea"
+          },
+          {
+            "date": "2026-12-01T07:41:13Z",
+            "message": "chore(release): v0.2.0",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/66d3a86f62d30fdf639cda8ef3e40f47707a30d9"
+          },
+          {
+            "date": "2026-12-01T07:40:13Z",
+            "message": "Merge pull request #2 from danielguillaumont/phase-2-tripwires",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/363c121e6356c5e8fa12080eb581f8e14cd75fa5"
+          },
+          {
+            "date": "2026-12-01T07:36:45Z",
+            "message": "docs(plan): list the Phase 2 VERIFY-IN-LAB items as written in the KQL",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/5cb304007baf26a8727d376b49b860280850e108"
+          },
+          {
+            "date": "2026-12-01T07:36:29Z",
+            "message": "docs(plan): record Phase 2 offline gate results and lab-pending items",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/13691158927cb5dc4d82e23fcf492a7bab4a09de"
+          },
+          {
+            "date": "2026-12-01T07:35:59Z",
+            "message": "fix(sigma): take OUTDIR as a positional argument, as in BUILD_PLAN §8",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ddedcdf68f4476e64b74912670b6fd8e189f4d21"
+          },
+          {
+            "date": "2026-12-01T07:35:40Z",
+            "message": "feat(sigma): add daredevil export sigma with pySigma validation",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/d344888045e0514a1de6fe6f15cbbaa89b8bbed1"
+          },
+          {
+            "date": "2026-12-01T07:32:58Z",
+            "message": "fix(attack): map detections to ATT&CK v20.1 (T1562 -> T1685)",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/a21dec626788e29e898eb97143591d6ecc4cb97e"
+          },
+          {
+            "date": "2026-12-01T07:25:37Z",
+            "message": "feat(correlate): group findings into per-host cases",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/82a65c746860bb0a2ee9d458cd398d51dd715e15"
+          },
+          {
+            "date": "2026-12-01T07:23:36Z",
+            "message": "feat(kingpin): add the Phase 2 Tripwire techniques",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/f8d834f5c090387069e1a2f61e58722a7ce91b5c"
+          },
+          {
+            "date": "2026-12-01T07:13:24Z",
+            "message": "feat(tripwire): add DD-013 EDR cloud domains sinkholed",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/181564fc02f706beb51585af2966a590eb5f2c14"
+          },
+          {
+            "date": "2026-12-01T07:11:14Z",
+            "message": "feat(tripwire): add DD-011 Sysmon tampering",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/b4f42677226e33ba2d9dea4394b4f6480ce8f679"
+          },
+          {
+            "date": "2026-12-01T07:09:49Z",
+            "message": "feat(tripwire): add DD-010 audit policy weakened",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/e39bfb8ebea92ca4eda83a8ccef37a51443b7388"
+          },
+          {
+            "date": "2026-12-01T07:07:43Z",
+            "message": "fix(deploy): regenerate analytics rules for DD-003, DD-004, DD-006 an…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/4b072e8f4577a7043434af92713c09c54815796f"
+          },
+          {
+            "date": "2026-12-01T07:06:56Z",
+            "message": "feat(tripwire): add DD-008 security service stopped or disabled",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/dc08503134c5d3cf2164c90841354a2dd0185da7"
+          },
+          {
+            "date": "2026-12-01T07:04:37Z",
+            "message": "feat(tripwire): add DD-006 Tamper Protection blocked a change",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/b3028855230c568ddd852b67d661d0d43c043401"
+          },
+          {
+            "date": "2026-12-01T07:03:22Z",
+            "message": "feat(tripwire): add DD-004 fake AV registered in Security Center",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/471ddcbb51df877423a7cd2daca9bc5df44a832c"
+          },
+          {
+            "date": "2026-12-01T07:02:02Z",
+            "message": "feat(tripwire): add DD-003 WFP filter targeting a security process",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/8106f4e487a94dd046268f9b23b0c0ddf9867d80"
+          },
+          {
+            "date": "2026-12-01T06:57:16Z",
+            "message": "fix(lab): audit Other Policy Change Events for WFP filter changes (5447)",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/80ba0722d368be7813f7bc6520f6affc836646d8"
+          },
+          {
+            "date": "2026-12-01T06:56:27Z",
+            "message": "feat(products): add security_products.yaml catalog and shared matchers",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/e9aca01207c63529f06431d60cd0d0dd6e597385"
+          },
+          {
+            "date": "2026-12-01T06:51:47Z",
+            "message": "chore(release): v0.1.0",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ac4dece8aadb924faff88fc8325d05ee227e5bf6"
+          },
+          {
+            "date": "2026-12-01T06:51:11Z",
+            "message": "Merge pull request #1 from danielguillaumont/phase-1-heartbeat",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/f0da1cc7488fe5211db201f8a66b73fa9cd5cc8d"
+          },
+          {
+            "date": "2026-12-01T06:48:05Z",
+            "message": "test(lab): shadow Hyper-V and Defender cmdlets with stubs on every ru…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/d67277e5a6bf5fc97f01a6923e6d36654d3bae7e"
+          },
+          {
+            "date": "2026-12-01T06:44:53Z",
+            "message": "docs(plan): record Phase 1 offline gate results and lab-pending items",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ad87ac53f308cbb7010b98ab36aac713a76ad2f3"
+          },
+          {
+            "date": "2026-12-01T06:44:19Z",
+            "message": "docs: write README v0.1 with pitch, architecture diagram and quickstart",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/ce6909acadf3b87e7d1c16107034fd5b925913e6"
+          },
+          {
+            "date": "2026-12-01T06:42:58Z",
+            "message": "feat(kingpin): add safety guard and KP-DECEIVE-RTP, KP-ERASE-LOG emul…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/9d15150c46f8feaa77a7653d4c9bd0fb9a0756ad"
+          },
+          {
+            "date": "2026-12-01T06:35:41Z",
+            "message": "fix(lab): use the HKLM\\SOFTWARE\\Daredevil\\Lab = 1 marker from BUILD_P…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/a8e7aabf24c807eec5e9943dc0d981fef8d043d4"
+          },
+          {
+            "date": "2026-12-01T06:34:55Z",
+            "message": "docs(lab): add lab build guide with Hyper-V, onboarding and marker sc…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/8c16a02ae9781f2a92ad0e3f14b9e8df5b7670c6"
+          },
+          {
+            "date": "2026-12-01T06:28:39Z",
+            "message": "feat(deploy): add Bicep for DCRs, generated analytics rules and Radar…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/54c994d908808b2578172db5befcb868a9094a25"
+          },
+          {
+            "date": "2026-12-01T06:25:03Z",
+            "message": "feat(sources): implement live LogAnalyticsSource and daredevil doctor",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/fd617fc3c88bd018b07d80a57f7055374b8eb785"
+          },
+          {
+            "date": "2026-12-01T06:21:13Z",
+            "message": "feat(tripwire): add DD-005 RTP disabled and DD-009 event log cleared",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/97a3a085b9088bced1a58ee433b8a7c5f9ec6ed6"
+          },
+          {
+            "date": "2026-12-01T06:17:19Z",
+            "message": "feat(heartbeat): add heartbeat engine and DD-002 per-source heartbeat…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/7a136b0eb226f04b9b0ab40d30dce4cf10b7c472"
+          },
+          {
+            "date": "2026-12-01T05:57:22Z",
+            "message": "fix(ci): pin setup-uv to an exact release tag",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/720120edac6292cc6c342c6cefa3561b03a883a3"
+          },
+          {
+            "date": "2026-12-01T05:55:51Z",
+            "message": "ci: add lint, test matrix, coverage gate and PowerShell analysis work…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/805e4693c76f7498f737f4b31d7b77a7676c378f"
+          },
+          {
+            "date": "2026-12-01T05:54:06Z",
+            "message": "fix(cli): write UTF-8 on legacy Windows consoles",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/db54a5776ba7c4ae7c66eb2a73b93bf91bcbaab9"
+          },
+          {
+            "date": "2026-12-01T05:54:04Z",
+            "message": "test(fixtures): add synthetic multi-sense telemetry generator and sce…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/353f3ebed69b9eeb0576e37d3cbf6a805037adb1"
+          },
+          {
+            "date": "2026-12-01T05:46:14Z",
+            "message": "feat(detections): add registry, JSON schema, runner and hunt command",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/3331fb94380db5b9f880a278d20bcf7a96a4f126"
+          },
+          {
+            "date": "2026-12-01T05:43:12Z",
+            "message": "feat(sources): add TelemetrySource protocol, FixtureSource and LogAna…",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/1a1c904f0de52c0cef6a914411b6c391b280a8a7"
+          },
+          {
+            "date": "2026-12-01T05:40:57Z",
+            "message": "feat(core): add data models and layered configuration",
+            "url": "https://github.com/danielguillaumont/daredevil/commit/aa782cde65a54ce6c7245c99ff161e26e4af2980"
+          }
+        ]
+      },
+      "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/banner-dark.svg\" />\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/brand/banner-light.svg\" />\n    <img src=\"docs/brand/banner-dark.svg\" alt=\"Daredevil: silence is a signal\" width=\"560\" />\n  </picture>\n</p>\n\n<h1 align=\"center\">Daredevil</h1>\n\n<p align=\"center\"><strong>When your EDR goes blind, Daredevil still fights.</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://danielguillaumont.github.io/daredevil/demo/\"><strong>Try the live demo</strong></a> ·\n  <a href=\"https://danielguillaumont.github.io/daredevil/\">Project site</a> ·\n  <a href=\"docs/demo.md\">3-minute walkthrough</a> ·\n  <a href=\"docs/detections.md\">Detection catalog</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/danielguillaumont/daredevil/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/danielguillaumont/daredevil/actions/workflows/ci.yml/badge.svg\" /></a>\n  <a href=\"https://github.com/danielguillaumont/daredevil/releases/latest\"><img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/danielguillaumont/daredevil?color=e5202e\" /></a>\n  <a href=\"LICENSE\"><img alt=\"License: Apache-2.0\" src=\"https://img.shields.io/badge/license-Apache--2.0-blue\" /></a>\n  <a href=\"https://danielguillaumont.github.io/daredevil/\"><img alt=\"Pages\" src=\"https://github.com/danielguillaumont/daredevil/actions/workflows/pages.yml/badge.svg\" /></a>\n  <a href=\"docs/scorecard-simulated.md\"><img alt=\"Kingpin simulated scorecard\" src=\"docs/img/kingpin-badge-simulated.svg\" /></a>\n  <a href=\"docs/scorecard.md\"><img alt=\"Kingpin lab scorecard\" src=\"docs/img/kingpin-badge.svg\" /></a>\n</p>\n\nAttackers who want to stay hidden go after the EDR first. They **kill** it (stop the\nservice, load a vulnerable driver), **silence** it (block its cloud traffic with WFP filters\nor a hosts-file sinkhole), **deceive** it (turn off real-time protection, register a fake AV)\nor **erase** its trail (clear logs, weaken audit policy). After that, the EDR console looks\ncalm, because the sensor can no longer tell you anything.\n\nDaredevil detects those attacks by treating **silence as a signal**. Each Windows host is\nobserved through independent telemetry *senses*: EDR, Windows event logs, Sysmon, network,\nDNS and identity. Daredevil cross-checks them. If the EDR has gone quiet while the host is\nstill busy on every other sense, that host has been blinded, not switched off.\n\nIt ships as detection content for **Microsoft Defender for Endpoint / Defender XDR +\nMicrosoft Sentinel** (KQL, Bicep), with Sigma for portability, plus a small Python service.\nThere is no Daredevil agent on the endpoint: it reads the telemetry Defender, the Azure\nMonitor Agent and Sysmon already send, and watches those for being killed too.\n\n![Radar replay of the demo day (SIMULATED — fixture replay, not lab evidence): a laptop sleeps and stays quiet, then WFP filters cut WIN11-LAB-02's EDR off, DD-003 and DD-001 fire, the host pulses red, and the Verdict case file opens](docs/img/radar-demo.gif)\n\n*Above: `daredevil serve` replaying the bundled demo day. **SIMULATED — fixture replay, not\nlab evidence.** The 3-minute walkthrough is in [`docs/demo.md`](docs/demo.md).*\n\n## How it works\n\n```mermaid\nflowchart LR\n    subgraph Host[\"Windows host (no Daredevil agent)\"]\n        EDR[MDE sensor]\n        EL[Event logs]\n        SM[Sysmon]\n    end\n    subgraph Net[\"Around the host\"]\n        NW[Firewall / network]\n        DNS[DNS server]\n        ID[Entra ID / AD]\n    end\n    EDR -->|Defender XDR connector| LA[(Sentinel /<br/>Log Analytics)]\n    EL -->|AMA + DCR| LA\n    SM -->|AMA + DCR| LA\n    NW --> LA\n    DNS --> LA\n    ID --> LA\n    LA -->|KQL analytics rules| Alerts[Sentinel incidents]\n    LA -->|read-only queries| DD\n    FX[(Offline fixtures)] --> DD\n    subgraph DD[\"Daredevil service\"]\n        HB[Heartbeat<br/>sources quieter than baseline]\n        TW[Tripwire<br/>controls touched]\n        EC[Echolocation<br/>alive but EDR-silent]\n        SC[Scent<br/>killer drivers]\n    end\n    DD --> Findings[Findings / cases]\n    KP[Kingpin<br/>lab emulations] -.proves.-> Alerts\n```\n\n| Module | Question it answers | Status |\n|---|---|---|\n| **Heartbeat** | Has one of a host's sources gone quieter than its own baseline while the others carry on? | ✅ DD-002 (per sense), DD-012 (per channel) |\n| **Tripwire** | Did someone touch the controls used to blind sensors? | ✅ DD-003, DD-004, DD-005, DD-006, DD-008, DD-009, DD-010, DD-011, DD-013 |\n| **Echolocation** | Is the host still active on network/DNS/identity while its EDR is silent? (flagship) | ✅ DD-001 |\n| **Scent** | Is a known EDR killer or vulnerable driver on the box? | ✅ DD-007 (LOLDrivers + Microsoft blocklist snapshot) |\n| **Kingpin** | Safe, reversible lab emulation that proves each detection | guard + 11 techniques (1 replay) |\n| **Radar** | Live map of every host and the state of each sense | ✅ web UI (`serve`), text view (`hosts`) |\n| **Verdict** | Case file: timeline, senses that disagreed, ATT&CK, containment advice | ✅ rule-based offline; Claude with read-only tools ⏳ LIVE-PENDING (tested with a fake client only) |\n\n## Quickstart (offline, no Azure needed)\n\nYou need [uv](https://docs.astral.sh/uv/), git and, for the Radar view, Node.js 20 or later.\nThe commands are PowerShell (Windows PowerShell 5.1 or 7). `npm.cmd` is spelled out because a\nfresh Windows install blocks `npm.ps1` under the default execution policy; on macOS or Linux,\ntype `npm`.\n\n```powershell\ngit clone https://github.com/danielguillaumont/daredevil.git\ncd daredevil\nuv sync\nuv run daredevil demo                                       # the 3-minute story, offline (SIMULATED fixture replay)\nuv run daredevil detections list\nuv run daredevil hunt --offline tests/fixtures/blinded_wfp   # EDR silenced, host still busy\nuv run daredevil hunt --offline tests/fixtures/laptop_sleep  # lid closed: no alert\nuv run daredevil hunt --offline tests/fixtures/svc_stop      # Sysmon killed: findings grouped into one case\nuv run daredevil export sigma                                # pySigma-validated rules -> sigma-export/\nuv run daredevil hosts --demo                                # text Radar: one laptop asleep, one host blinded\nuv run daredevil verdict --demo                              # case file: senses, timeline, containment via network/identity\nuv run daredevil doctor\n\nnpm.cmd --prefix web ci                                      # once: build the Radar view\nnpm.cmd --prefix web run build\nuv run daredevil serve                                       # http://127.0.0.1:8000 (demo data)\n```\n\nFrom `uv run daredevil hunt --offline tests/fixtures/blinded_wfp` (columns trimmed):\n\n```text\nSIMULATED — fixture replay, not lab evidence\n│ critical │ DD-001 Blinded host │ WIN11-LAB-02 │ 11-09 14:15 │ 0.99 │ EDR silent (EDR heartbeat gap) for 585 min\n│          │                     │              │             │      │ while dns, eventlog, identity, network stayed active; follows DD-003\n│ high     │ DD-003 WFP filter   │ WIN11-LAB-02 │ 11-09 14:02 │ 0.99 │ WFP block filter added for msmpeng.exe, mssense.exe,\n│          │                     │              │             │      │ sensecncproxy.exe, senseir.exe (EDRSilencer filter name)\n│ medium   │ DD-002 Heartbeat gap│ WIN11-LAB-02 │ 11-09 14:15 │ 0.90 │ edr silent for 585 min (0 events vs ~24744 expected)\n│          │                     │              │             │      │ while eventlog, sysmon kept reporting\n```\n\nThe three findings are grouped into one critical case, `C-405e1d9cfe38`.\n\nFixtures are a synthetic week of telemetry for three lab hosts, with one incident per\nscenario. They are generated by [`tests/fixtures/gen.py`](tests/fixtures/gen.py) and\nlabelled **simulated** everywhere they are shown.\n\n### Against a real workspace (⏳ LIVE-PENDING)\n\nThese paths are written and tested against mocked Azure clients. None of them has run\nagainst a real workspace yet (see the [build report](docs/BUILD_REPORT.md), \"What is still pending\").\n\n```powershell\n$env:DAREDEVIL_WORKSPACE_ID = 'your-log-analytics-workspace-guid'   # run az login first\nuv run daredevil doctor                # tables present, workspace mode, DCR coverage\nuv run daredevil hunt --since 24h      # read-only KQL\nuv run daredevil deploy sentinel --what-if -g your-resource-group -w your-workspace\n```\n\nSee [`deploy/README.md`](deploy/README.md) for the Bicep (DCR, analytics rules generated from\nthe catalog, Radar v0 workbook) and [`lab/README.md`](lab/README.md) to build the lab.\n\n## Detections\n\n✅ in the Sentinel and Defender columns means the query is written and checked offline (the\nSentinel rules build into Bicep). None has run in Sentinel or Defender XDR yet, and the KQL\ncarries `// VERIFY-IN-LAB` markers for every table, column or event ID still to confirm\n(counts per detection in the [catalog](docs/detections.md)). Sigma rules are validated with\npySigma.\n\n| ID | Detects | Family | ATT&CK | Sentinel | Defender | Sigma |\n|---|---|---|---|---|---|---|\n| [DD-001](detections/DD-001-blinded-host/README.md) | EDR silent while network, DNS, identity or the event log keep seeing the host | kill/silence | T1685 | ✅ | — | n/a (cross-sense) |\n| [DD-002](detections/DD-002-heartbeat-gap/README.md) | One host-local source goes quiet while another keeps reporting | all four | T1685 | ✅ | — | n/a (baseline) |\n| [DD-003](detections/DD-003-wfp-security-filter/README.md) | WFP block filter naming an EDR/AV binary (EDRSilencer-style) | silence | T1685, T1686.003 | ✅ | — | ✅ |\n| [DD-004](detections/DD-004-fake-av-registered/README.md) | Unknown AV registered in Security Center, no install, Defender steps down | deceive | T1685 | ✅ | — | ✅ (subset) |\n| [DD-005](detections/DD-005-rtp-disabled/README.md) | Defender real-time or related on-access protection turned off | deceive | T1685 | ✅ | ✅ | ✅ |\n| [DD-006](detections/DD-006-tamper-blocked/README.md) | Tamper Protection blocked a change (fleet-wide policy conflicts dropped) | deceive | T1685 | ✅ | ✅ | ✅ |\n| [DD-007](detections/DD-007-vulnerable-driver/README.md) | A known vulnerable or malicious driver loaded (file SHA256 on LOLDrivers, tagged when Microsoft's blocklist agrees) | kill | T1068, T1685 | ✅ | ✅ | SigmaHQ's LOLDrivers rule |\n| [DD-008](detections/DD-008-security-service-stopped/README.md) | Security service disabled, stopped (not a restart or shutdown) or crashed | kill | T1685, T1489 | ✅ | ✅ | ✅ |\n| [DD-009](detections/DD-009-log-cleared/README.md) | Security or other event log cleared | erase | T1685.005 | ✅ | ✅ | ✅ |\n| [DD-010](detections/DD-010-audit-policy-weakened/README.md) | Success/failure auditing removed (noisy subcategories excepted) | erase | T1685.001 | ✅ | — | ✅ |\n| [DD-011](detections/DD-011-sysmon-tampering/README.md) | Unknown Sysmon configuration or Sysmon stopped | erase | T1685 | ✅ | — | ✅ (subset) |\n| [DD-012](detections/DD-012-channel-silenced/README.md) | One event channel far below its own baseline while other channels on the host keep logging | erase | T1685, T1685.001 | ✅ | — | — (absence, not an event) |\n| [DD-013](detections/DD-013-edr-dns-tampering/README.md) | EDR cloud domains sinkholed, or vanishing from DNS after a hosts edit | silence | T1685 | ✅ | ✅ | ✅ (subset) |\n\nEach detection folder has `detection.yaml`, KQL, a Python `reference.py` that runs the same\nlogic over fixtures, scenario tests for the true positive and every listed false positive, a\n`kingpin.yaml`, and a README with triage steps and a \"To verify\" list. ATT&CK IDs follow\nATT&CK v20.1 ([ADR 0010](docs/decisions/0010-attack-v20.md)); `detections validate` rejects\nrevoked IDs. Findings on one host within two hours are grouped into a **case** with one\ntimeline.\n\n## Radar and Verdict\n\nThe Radar view replays the hunt window frame by frame. Each host is a node with a ring of six\nsense segments: green at baseline, amber below it, red when silenced *and* explained by a\ndetection, grey when quiet. A blinded host pulses red; a sleeping laptop just greys out.\n\n| Before the attack | Blinded vs asleep |\n|---|---|\n| ![Radar at 12:00, SIMULATED fixture replay: three hosts, every sense green](docs/img/radar-normal.png) | ![Radar at 15:00, SIMULATED fixture replay: WIN11-LAB-02 blinded with a red EDR segment, WIN11-LAB-01 asleep](docs/img/radar-blinded.png) |\n\nClicking a case opens the **Verdict** case file: the timeline, which senses disagreed,\nATT&CK, and containment that assumes the EDR can't act (network quarantine, identity session\nrevocation), plus evidence preservation and the next KQL queries.\n\n![Verdict case file, SIMULATED fixture replay: headline, sense states, recommended containment and timeline](docs/img/radar-case.png)\n\nThe case files in the demo and the screenshots come from the rule-based builder. With\n`ANTHROPIC_API_KEY` set, Verdict asks Claude instead (`verdict.model`, default\n`claude-sonnet-5-5`), with read-only tools, a structured-output schema and untrusted-data\nframing for telemetry. The timeline always comes from the case, and nothing it recommends is\nexecuted. If the call fails, the rule-based builder takes over\n([ADR 0012](docs/decisions/0012-verdict-loop.md); prompt-injection risks in the\n[threat model](docs/threat-model.md#verdict-ai-case-file)). **⏳ LIVE-PENDING:** the model\npath is tested with a scripted fake client only and has not called the real API yet.\n\n## Kingpin: prove it, don't claim it\n\nEvery detection has a lab emulation written for it. Each one saves state first, uses\nbuilt-in Windows tooling and ships a `revert.ps1`. There are two exceptions: KP-DECEIVE-WSC\nreplays recorded telemetry instead of registering a fake antivirus\n([ADR 0003](docs/decisions/0003-wsc-replay.md)), and KP-KILL-DRIVER needs a benign,\nself-built, test-signed driver, shipped as source only. No emulation or revert has run on a\nreal host yet.\n\n**Lab evidence so far: 0 of 13 detections have been run in the lab.** The lab hasn't been\nbuilt yet. Everything above is proven against fixtures only, which is why every offline\nresult says *simulated*.\n\n| Scorecard | What it is | Result |\n|---|---|---|\n| [Lab](docs/scorecard.md) | Built only from evidence real runs wrote to [`docs/evidence/`](docs/evidence/README.md) | 0 of 13 run in lab |\n| [Simulated](docs/scorecard-simulated.md) | **SIMULATED — fixture replay, not lab evidence**: each detection's offline proof scenario | 13 of 13 detected |\n\n`daredevil kingpin all --host WIN11-LAB-02` is built to run the full loop for every\ntechnique: guard, Hyper-V checkpoint, `emulate.ps1` over PowerShell remoting, poll Sentinel\nfor the expected alert, `revert.ps1`, restore the checkpoint, write evidence, regenerate the\nscorecard. The revert and the restore run even when the emulation or the polling fails. So\nfar the runner is tested with a fake executor, a fake poller and fake clocks\n(⏳ LAB-PENDING).\n\nSafety is enforced in code, not by convention ([ADR 0009](docs/decisions/0009-kingpin-guard.md)):\n\n- Kingpin runs a technique only on a host that is in `kingpin.allowed_hosts` **and** carries\n  the lab marker (`HKLM\\SOFTWARE\\Daredevil\\Lab = 1` or the `daredevil-lab` device tag). It\n  never targets the machine it runs on, and there is no `--force`.\n- It refuses techniques without a `revert.ps1`, and logs every decision to\n  `kingpin/audit.jsonl`. On the host, every emulate and revert script checks the lab\n  computer name and the registry marker again before it changes anything.\n- No real vulnerable drivers, EDR killers or WFP-API tools. BYOVD is emulated with a benign,\n  self-built test driver.\n- Lab scripts are checked by PSScriptAnalyzer and Pester tests that mock every\n  system-changing cmdlet.\n\n## Project layout\n\n```\nsrc/daredevil/   CLI, config, models, sources, senses, detections, correlate, radar, verdict, kingpin\ndetections/      DD-XXX-*/ detection content (YAML, KQL, Sigma, reference.py, README)\ndeploy/          Bicep: DCR, generated analytics rules, Radar v0 workbook\nweb/             Radar view (React, Vite, TypeScript strict, D3) + Playwright checks\nlab/             Hyper-V lab build, onboarding, Kingpin emulations, Pester tests\ntests/           unit + scenario tests, fixtures and their generator, live parity (opt-in)\ndocs/            architecture, detection catalog, threat model, demo script, ADRs, scorecards\n```\n\n## Documentation\n\n| Doc | What |\n|---|---|\n| [Architecture](docs/architecture.md) | Senses, data flow, the four forms of a detection, the Kingpin loop |\n| [Detection catalog](docs/detections.md) | All 13 detections, generated from the detection folders |\n| [Threat model](docs/threat-model.md) | How an attacker would evade Daredevil, and the risks Daredevil adds |\n| [Demo script](docs/demo.md) | The 3-minute interview walkthrough |\n| [Decisions](docs/decisions/README.md) | Architecture decision records |\n| [Build report](docs/BUILD_REPORT.md) | What was built, test numbers, and what is still lab-pending |\n| [Brand](docs/brand/BRAND.md) | The sonar identity, colour tokens and type |\n| [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) | How to help, how to report a vulnerability, and the safety posture |\n\n## Development\n\n```powershell\nuv sync; uv run pre-commit install\nuv run ruff check .; uv run ruff format --check .; uv run mypy src; uv run pytest\n\n# Radar view: lint, types, build, then Playwright (installs Chromium once)\nPush-Location web\nnpm.cmd run lint; npm.cmd run typecheck; npm.cmd run build\nnpx.cmd playwright install chromium; npx.cmd playwright test\nPop-Location\n\n# Project site (landing page + static demo, ADR 0013): export the data, build, smoke-test\nuv run daredevil export site\nPush-Location web\nnpm.cmd run build:site; npm.cmd run test:site\nPop-Location\n\n# PowerShell 7: static analysis, then the Pester tests (every system-changing cmdlet is\n# mocked; nothing under lab/ runs for real). Once: Install-Module PSScriptAnalyzer, Pester -Scope CurrentUser\npwsh -NoProfile -File ./lab/tools/Invoke-LabLint.ps1\npwsh -NoProfile -Command \"Invoke-Pester -Path ./lab/tests\"\n```\n\n## License\n\nApache-2.0. Copyright 2026 Daniel Guillaumont.\n",
+      "readmeHash": "ba5a34eca6ceedf7"
+    },
+    {
       "name": "portfolio",
       "description": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
       "url": "https://github.com/danielguillaumont/portfolio",
@@ -1492,7 +2082,7 @@
       "forks": 0,
       "archived": false,
       "createdAt": "2026-12-01T04:08:35Z",
-      "pushedAt": "2026-12-07T18:53:55Z",
+      "pushedAt": "2026-12-08T02:44:55Z",
       "socialImage": null,
       "branch": "main",
       "topics": [],
@@ -1520,9 +2110,14 @@
       ],
       "release": null,
       "commits": {
-        "total": 11,
-        "lastYear": 11,
+        "total": 12,
+        "lastYear": 12,
         "recent": [
+          {
+            "date": "2026-12-08T02:44:54Z",
+            "message": "chore(data): daily refresh 2026-12-08",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/9c5cf490f71b714d465c336cfab4dad7ec70cc7c"
+          },
           {
             "date": "2026-12-07T18:53:54Z",
             "message": "chore(data): daily refresh 2026-12-07",
@@ -4564,596 +5159,6 @@
       },
       "readme": "# The Professor\n\n**Attack-path remediation planner for Active Directory and Entra ID. Plans, never executes.**\n\n[![CI](https://github.com/danielguillaumont/theprofessor/actions/workflows/ci.yml/badge.svg)](https://github.com/danielguillaumont/theprofessor/actions/workflows/ci.yml)\n[![License: Apache-2.0](https://img.shields.io/github/license/danielguillaumont/theprofessor)](LICENSE)\n[![Latest release](https://img.shields.io/github/v/release/danielguillaumont/theprofessor)](https://github.com/danielguillaumont/theprofessor/releases/latest)\n[![Python 3.12](https://img.shields.io/badge/python-3.12-blue)](pyproject.toml)\n\n![The Heist Board re-planning live on the Royal Mint scenario](docs/media/heist-board.gif)\n\n*The Heist Board on the synthetic Royal Mint scenario (seed 7). Each cut removes one edge, and\nthree attacker personas re-plan at once. Run log:\n[`bench/phase2/heist-run.json`](bench/phase2/heist-run.json).*\n\n**[Try it in your browser →](https://danielguillaumont.github.io/theprofessor/)**\n(live site: https://danielguillaumont.github.io/theprofessor/). The demo runs the planner's\nre-planning code locally with Pyodide. Nothing is uploaded.\n\nThe Professor reads a BloodHound export and prices every attack edge with a cost card that\ncites its sources. It then picks the few changes that make the attackers' routes to Tier Zero\nas costly as your admin-hours allow, against three attacker personas at once. With enough\nhours it cuts every route off. When your change board vetoes a fix, it re-plans around the\nveto.\n\n## Quickstart\n\n```bash\ndocker compose up                        # http://127.0.0.1:8000, Royal Mint loaded\n```\n\nor, from source (Python 3.12 with [uv](https://docs.astral.sh/uv/), Node 22+):\n\n```bash\nuv sync\n(cd web && npm ci && npm run build)\nuv run professor serve --ui web/dist     # http://127.0.0.1:8000\n```\n\nThe command line does the same work without the UI:\n\n```bash\nuv run professor scenario royal-mint                       # generate a synthetic domain\nuv run professor plan --scenario royal-mint --budget 11.5  # or: professor plan FILES... --budget B\nuv run professor veto <edge_id> --reason \"payroll needs it\"  # lock it, show impact, re-solve\nuv run professor tickets --format markdown                 # change tickets with owners and reasons\nuv run professor detections --kql                          # Sigma rules for kept edges, as KQL\nuv run professor export attack-flow --redact               # or markdown | navigator\n```\n\n`professor plan FILES...` takes BloodHound CE JSON exports, SharpHound collections (JSON or\nzip) and OpenGraph JSON. It merges them, so AD and Entra ID become one hybrid graph.\n\n## How it works\n\n| Module | Job |\n| --- | --- |\n| **Rio** | Ingests BloodHound CE, SharpHound and OpenGraph files. Prices each edge with a versioned [cost card](docs/cost-cards.md): effort, noise and reliability ranges, removal cost, rationale and sources. |\n| **Moscow** | Prunes to what can reach Tier Zero, contracts group chains, finds the k cheapest paths (Yen) and the minimum cut. |\n| **The Professor** | Budgeted shortest-path interdiction: an exact MIP (OR-Tools) as ground truth, a double oracle for scale, three weighted personas, robust mode over sampled cost tables, and counterplay re-planning. |\n| **Lisbon** | The veto loop, change tickets with owners and reasons, and Arturo's impact estimates (each labelled `estimate`). |\n| **Denver** | 31 Sigma rules with positive and negative log samples, compiled to KQL. Exports to Attack Flow 2.0 (STIX 2.1), ATT&CK Navigator and Markdown, with a redaction mode. |\n\nA fix is either a **removal** (the edge is gone) or a **detection** (the edge stays, but using\nit becomes noisy). Both are in one model. A vetoed removal can still be covered by a detection\nwhen the edge kind has a tested rule.\n\n**What the objective does.** Today's objective, *Harden*, maximizes the attackers' cheapest\nroute cost to Tier Zero. Below the full-containment budget it makes routes costlier rather\nthan counting principals cut off. On the hybrid Bank of Spain scenario (seed 11, exact solver,\nrecorded in [`web/site-public/data/endgame.json`](web/site-public/data/endgame.json)):\n\n- **Full budget, 57 admin-hours:** 13 fixes take exposure from **95.6% to 0%**. No principal\n  has a path to Tier Zero.\n- **Half budget, 28.5 admin-hours:** 6 fixes raise every persona's cheapest route: Tokyo 1.60 →\n  2.60, Berlin 6.50 → 9.00, Palermo 3.00 → 3.50. Exposure barely moves (95.6% → 95.4%).\n\nA *Contain* objective, which maximizes principals cut off within the budget, is on the\n[roadmap](#roadmap).\n\n## Benchmarks\n\nAll figures come from [`bench/RESULTS.md`](bench/RESULTS.md) and\n[`bench/results/solvers.json`](bench/results/solvers.json). Setup: Windows 11, 8 CPUs,\nOR-Tools 9.15, a 60 s limit, and a budget of half the min-cut cost.\n\n| Graph | Nodes / edges | Exact MIP | Double oracle |\n| --- | --- | --- | --- |\n| Royal Mint | 300 / 1,175 | 0.06 s, optimal | 0.01 s, optimal |\n| Bank of Spain (hybrid) | 3,510 / 12,070 | 1.14 s, optimal | 0.20 s, optimal |\n| scaled 1k | 1,001 / 4,184 | 1.14 s, optimal | 0.08 s, optimal |\n| scaled 10k | 9,932 / 50,540 | 11.37 s, optimal | 4.21 s, optimal |\n| scaled 100k | 99,238 / 1,311,320 | not proven in 60 s | not proven in 60 s |\n\nWhat to take from it, including the weak spots:\n\n- Up to 10k nodes, both solvers prove optimality at every recorded budget and agree exactly.\n- At 100k, exact proves optimality only at full budget (38.78 s). The double oracle does not\n  converge within 60 s at any budget, and at full budget its plan is far weaker than exact's.\n  Use exact at that size.\n- Both tools were run on the same reduced graphs as the\n  [IJCAI 2024 published code](docs/research.md#comparison-with-the-ijcai-2024-code), which used\n  Gurobi under the pip size-limited license. Only Royal Mint and a 400-node graph fit that\n  license. Graphs of 1k nodes and up were not compared.\n- Robust mode on Bank of Spain at 28.5 h (200 samples) swaps out the nominal plan's DCSync fix,\n  which appears in only 59.5% of the sample optima, for removing an app-role grant. That raises\n  the mean objective over samples from 4.767 to 4.914 but lowers the worst sample from 3.187 to\n  3.091. The `worst` objective keeps the nominal plan.\n\n## Safety: Plans. Never executes.\n\n- No code path authenticates to, connects to, scans or runs commands on a target, and none\n  handles credentials. `src/professor/` makes no network calls and has no telemetry or AI\n  calls.\n- The API binds to `127.0.0.1`, refuses non-loopback `Host` headers, and accepts only scenario\n  names, never paths.\n- `--redact` replaces names, ids and input paths with stable pseudonyms in every export, and\n  drops free-text veto reasons.\n- Everything in the repository is synthetic and seeded, on reserved `.test` domains. Same input\n  and seed, same plan.\n- Plans are as sensitive as the BloodHound data they came from. Store them that way.\n\nThe [threat model](docs/threat-model.md) lists each threat with its control and the test that\nenforces it. To report a vulnerability, see [SECURITY.md](SECURITY.md).\n\n## Research credits\n\nThe model is budgeted shortest-path interdiction (Israeli & Wood, 2002). It builds on the\nUniversity of Adelaide's Active Directory hardening work (AAAI 2022, AAAI 2023, AsiaCCS 2023,\nIJCAI 2024, IJCAI 2025). The math is theirs. The Professor adds robust mode, the veto loop,\ndetection as partial interdiction, hybrid identity, and the tooling. See\n[docs/research.md](docs/research.md) for the papers and how this tool differs, and\n[CITATION.cff](CITATION.cff) to cite it.\n\n## Roadmap\n\n- **v1.1: a *Contain* objective**, next to today's *Harden*. *Harden* maximizes the attackers'\n  cheapest route cost. *Contain* will maximize the number of principals cut off from Tier Zero\n  within the budget. You pick the one that fits the question you're asked.\n\n## Contributing\n\nSee [CONTRIBUTING.md](CONTRIBUTING.md). Please never attach real BloodHound data to an issue\nor pull request.\n\n## License\n\nApache-2.0. No affiliation with any TV production. Character names are module names only, and\nall art is original and abstract.\n",
       "readmeHash": "920c919fb26b2a71"
-    },
-    {
-      "name": "daredevil",
-      "description": "Detects EDR blinding (kill, silence, deceive, erase) by treating silence as a signal. It cross-checks independent telemetry senses in Microsoft Sentinel and Defender XDR, and every detection is proven by a safe lab emulation.",
-      "url": "https://github.com/danielguillaumont/daredevil",
-      "homepage": "https://danielguillaumont.github.io/daredevil/",
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2026-12-01T05:33:54Z",
-      "pushedAt": "2026-12-01T21:26:41Z",
-      "socialImage": null,
-      "branch": "main",
-      "topics": [
-        "bicep",
-        "blue-team",
-        "cybersecurity",
-        "d3",
-        "defender-for-endpoint",
-        "detection-engineering",
-        "edr",
-        "edr-evasion",
-        "fastapi",
-        "kql",
-        "microsoft-sentinel",
-        "mitre-attack",
-        "purple-team",
-        "python",
-        "react",
-        "security-tools",
-        "siem",
-        "sigma",
-        "threat-detection",
-        "windows-security"
-      ],
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "share": 0.62
-        },
-        {
-          "name": "PowerShell",
-          "color": "#012456",
-          "share": 0.1466
-        },
-        {
-          "name": "Bicep",
-          "color": "#519aba",
-          "share": 0.093
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "share": 0.061
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "share": 0.0379
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "share": 0.0322
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "share": 0.0073
-        },
-        {
-          "name": "C",
-          "color": "#555555",
-          "share": 0.0021
-        }
-      ],
-      "release": {
-        "tagName": "v1.0.0",
-        "publishedAt": "2026-12-01T16:43:15Z",
-        "url": "https://github.com/danielguillaumont/daredevil/releases/tag/v1.0.0"
-      },
-      "commits": {
-        "total": 103,
-        "lastYear": 103,
-        "recent": [
-          {
-            "date": "2026-12-01T21:26:38Z",
-            "message": "Merge pull request #10 from danielguillaumont/chore-deps-policy",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/cb1995a2248ed9621953c5ee068e1ec091a0f6c4"
-          },
-          {
-            "date": "2026-12-01T21:18:57Z",
-            "message": "docs: remove the git and attribution section from CLAUDE.md",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ef6bff46f54ed1019f60ca404e38d42c889b5d73"
-          },
-          {
-            "date": "2026-12-01T21:18:55Z",
-            "message": "chore(deps): skip semver-major npm updates in Dependabot",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/2111ea550bceacc283a5d895fab5d8e63baf882d"
-          },
-          {
-            "date": "2026-12-01T21:18:28Z",
-            "message": "Merge pull request #6 from danielguillaumont/dependabot/npm_and_yarn/…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/4679e0ca130cc48ae73f6360b0abf70f42eb2973"
-          },
-          {
-            "date": "2026-12-01T18:55:38Z",
-            "message": "Merge pull request #9 from danielguillaumont/docs-launch-notes",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/67b8632c649ea8bd4e9a4735e41e604129671444"
-          },
-          {
-            "date": "2026-12-01T18:44:42Z",
-            "message": "docs(dev-notes): record the public launch; pin setup-uv by commit SHA",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/6e5fd450d7c200852012e36b57a3db474ab757b3"
-          },
-          {
-            "date": "2026-12-01T18:09:17Z",
-            "message": "Merge pull request #8 from danielguillaumont/docs-live-site",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/2560250dd35f1dc6a090c71fbefc86e0d6ccffd1"
-          },
-          {
-            "date": "2026-12-01T18:01:32Z",
-            "message": "ci(pages): run Lighthouse against the deployed site after each deploy",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/84763536993f2c3929c68bb87fe0679025a89a6b"
-          },
-          {
-            "date": "2026-12-01T18:01:28Z",
-            "message": "docs: add screenshots of the live landing page and demo",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/e2d768659faf3387c4f89fc044ef35ff1e669eb0"
-          },
-          {
-            "date": "2026-12-01T18:00:01Z",
-            "message": "chore(deps-dev): bump @types/node from 24.19.4 to 26.6.11 in /web",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/5df4454b2622719c3e11d7571285b42f63a6d293"
-          },
-          {
-            "date": "2026-12-01T17:58:42Z",
-            "message": "Merge pull request #5 from danielguillaumont/site-and-launch",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/b1e44fd634fe8a810c166f1680b13f1fdea197f9"
-          },
-          {
-            "date": "2026-12-01T17:49:20Z",
-            "message": "perf(web): rotate the radar sweep on the compositor",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/dbf4f9a8071c1f813ec88412e2eb55c953449091"
-          },
-          {
-            "date": "2026-12-01T17:38:05Z",
-            "message": "docs: refresh the Radar screenshots and demo GIF with the brand",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/5f4085baca850570c5aa9acc7d6ddba73be9f9ab"
-          },
-          {
-            "date": "2026-12-01T17:38:01Z",
-            "message": "docs(readme): add the banner, badges and the live demo link",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ab6af75cd6354de0039a317a932d34ee9a925bf7"
-          },
-          {
-            "date": "2026-12-01T17:37:57Z",
-            "message": "docs: add the security policy, contributing guide, code of conduct an…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/4509fc6dd882062a57cb4b121e76265d8a3a1c75"
-          },
-          {
-            "date": "2026-12-01T17:37:53Z",
-            "message": "ci: add Dependabot (uv, npm, actions) and CodeQL (python, javascript-…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/71961e5d9aa9cecf475d12c8b7455758355464a3"
-          },
-          {
-            "date": "2026-12-01T17:37:34Z",
-            "message": "ci(release): build and attach the Sentinel package and scorecards on …",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/9cfeeb2c27a5f9889f6f233954ed6085b4bfb792"
-          },
-          {
-            "date": "2026-12-01T17:37:29Z",
-            "message": "ci: build, smoke-test and Lighthouse the site; deploy it to GitHub Pages",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/d28ca4527a2c6460ec52b89877ce20ca2de9d2a8"
-          },
-          {
-            "date": "2026-12-01T17:37:12Z",
-            "message": "feat(site): add the project site with a landing page and the live Rad…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/dad9f6ab3cc5d31e173b66a55fba543a4d743e57"
-          },
-          {
-            "date": "2026-12-01T17:37:08Z",
-            "message": "test(web): allow for the replay's cold start in the Radar suite",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ecfc0b360a032587df23e832cb308163f6153318"
-          },
-          {
-            "date": "2026-12-01T17:37:04Z",
-            "message": "feat(web): add a static demo mode with a persistent synthetic-data ba…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/23a3865a7324c86ea0c105fef48ebe689b69f258"
-          },
-          {
-            "date": "2026-12-01T17:07:32Z",
-            "message": "feat(cli): add 'daredevil export site' for the static demo and site data",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/bfe4a1141a2b7fe2bea63a2142015e8c0efd908c"
-          },
-          {
-            "date": "2026-12-01T17:05:27Z",
-            "message": "style(web): apply the brand tokens and fonts to the Radar app",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ffd4a3a43aa9807fbaff4885ab721a947fa67ff3"
-          },
-          {
-            "date": "2026-12-01T17:05:16Z",
-            "message": "feat(brand): add the sonar identity, favicon set, tokens and social p…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/51e5611193e623a516268e3eacbdd2e39eaf5cf8"
-          },
-          {
-            "date": "2026-12-01T16:59:54Z",
-            "message": "docs(dev-notes): record the pre-public history audit",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/e585e817f9540b2f8683aacb81678e1e44882603"
-          },
-          {
-            "date": "2026-12-01T16:42:07Z",
-            "message": "Merge pull request #4 from danielguillaumont/phase-4-fight-back",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/138da16acfc6113eded81a05377c9d00f6946d9b"
-          },
-          {
-            "date": "2026-12-01T16:34:27Z",
-            "message": "docs: record v1.0.0 test and coverage results",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/4ccabafe642d1bd2f5d60018591e7e38e6a1f979"
-          },
-          {
-            "date": "2026-12-01T16:28:06Z",
-            "message": "docs: refresh screenshots and demo GIF for v1.0.0",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/063738f06d3b3da7dcb48f935258375c854e6f4d"
-          },
-          {
-            "date": "2026-12-01T16:26:47Z",
-            "message": "chore(release): prepare v1.0.0",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/718e74b6b58798c2d2ba55c922de728ef9115027"
-          },
-          {
-            "date": "2026-12-01T16:05:14Z",
-            "message": "docs: record the release-readiness review and the ingestion-lag lab item",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/bd67b507cc0963962b751ceee05ad4915628b873"
-          },
-          {
-            "date": "2026-12-01T16:04:30Z",
-            "message": "docs(demo): match the script to a run-through on a fresh clone",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/68cc11adc8e8372150463a9c0888541e88b2171b"
-          },
-          {
-            "date": "2026-12-01T16:01:56Z",
-            "message": "docs(readme): show real hunt output and say there is no Daredevil agent",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/47d42de03c3a17f6d7fc7a9a125646f293eee42f"
-          },
-          {
-            "date": "2026-12-01T16:01:45Z",
-            "message": "docs(readme): describe Kingpin as written and fake-tested, not proven",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/0b65136345d17cea46ce5c7c1ffb6e688dc19e43"
-          },
-          {
-            "date": "2026-12-01T16:01:30Z",
-            "message": "docs(readme): label the workspace, KQL and model paths as not yet run…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/6efaabf7f5156f42c37d02c94a0af71633f1f275"
-          },
-          {
-            "date": "2026-12-01T16:01:11Z",
-            "message": "docs(readme): write the quickstart and commands in PowerShell",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/96cb9971e411ef0511de844320bdeb7416974d25"
-          },
-          {
-            "date": "2026-12-01T16:00:12Z",
-            "message": "docs(demo): make the 3-minute script runnable word for word in PowerS…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/54c8a55fe41e17ca237038affcbca7aabf8d8cbb"
-          },
-          {
-            "date": "2026-12-01T15:58:19Z",
-            "message": "docs(threat-model): add residuals for the Radar API and clarify .env",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/09ca3fc79fd4bb2a1f6ebeedece45dd29834670b"
-          },
-          {
-            "date": "2026-12-01T15:58:09Z",
-            "message": "docs(threat-model): add API key handling and state Verdict's real inj…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/da1e8a6e221bc50c29d3de6ec84b90acbbdb8307"
-          },
-          {
-            "date": "2026-12-01T15:57:39Z",
-            "message": "docs(threat-model): state the Kingpin guard's limits and the evidence…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ccf150b84c6ff0df7b94c3670700d9378a8e7cb1"
-          },
-          {
-            "date": "2026-12-01T15:57:13Z",
-            "message": "docs(threat-model): cover ingestion delay, identity spoofing, AMA tam…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/bc3fbc15a4d8b248397df3344c6c36e23c28f7fa"
-          },
-          {
-            "date": "2026-12-01T15:55:50Z",
-            "message": "fix(detections): DD-008's Defender rule also watches the Azure Monito…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/8f4a69a8ba28acbb7167158073525e4ebfa4ce9c"
-          },
-          {
-            "date": "2026-12-01T15:53:40Z",
-            "message": "ci: hold kingpin/guard.py at 100% coverage",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/1509ed98aa9ccda7acaef74e846f6966eccd1b6f"
-          },
-          {
-            "date": "2026-12-01T15:53:24Z",
-            "message": "fix(radar): reject requests whose Host header is not this machine",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/811a6b5a18b18ac1ef5b12f75c41154970e67cf6"
-          },
-          {
-            "date": "2026-12-01T15:51:48Z",
-            "message": "fix(verdict): treat telemetry as untrusted data in the model prompt",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/a3a4b94f76fc023737e4fa8be6e0c9600c4c6b6d"
-          },
-          {
-            "date": "2026-12-01T15:49:08Z",
-            "message": "docs(report): fill in the v1.0.0 test and coverage figures from CI",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/10839f9edec7866788caa64235f45d3aaa115c80"
-          },
-          {
-            "date": "2026-12-01T15:39:19Z",
-            "message": "docs: add the build report and Phase 4 gate results",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/f19566fa241aeeb9b8927c05523616c5813e92fa"
-          },
-          {
-            "date": "2026-12-01T09:05:28Z",
-            "message": "docs: add Radar screenshots, the demo GIF and a README tour",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/db6470fddb9102259bbf79202078188d67c8e245"
-          },
-          {
-            "date": "2026-12-01T09:04:49Z",
-            "message": "docs: add architecture, generated detection catalog, threat model and…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/e49fe21e55aa5ef3b0ba5bb9b8b3cb6fdadcd94b"
-          },
-          {
-            "date": "2026-12-01T09:02:01Z",
-            "message": "feat(demo): add daredevil demo, the offline end-to-end story",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/67b0bf28c89b9a582623925d086cb369d1390f11"
-          },
-          {
-            "date": "2026-12-01T08:58:25Z",
-            "message": "feat(radar): add the Radar web UI with sense rings, replay and case f…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/7a572ca36d1fe3f6597912172b8f0b18c8e71710"
-          },
-          {
-            "date": "2026-12-01T08:49:48Z",
-            "message": "feat(verdict): add Verdict case files with read-only tools and an off…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/80fcdeda5dae600971589ebf0b2362cd40e3e597"
-          },
-          {
-            "date": "2026-12-01T08:42:48Z",
-            "message": "feat(radar): add the Radar API, the text Radar view and the demo scen…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/5f5b64c2bf8ff05e17662f758747e53b5982e1cc"
-          },
-          {
-            "date": "2026-12-01T08:36:01Z",
-            "message": "chore(release): v0.3.0",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/e5056c9df665c81fe6b64b4319305b0e74406fae"
-          },
-          {
-            "date": "2026-12-01T08:35:28Z",
-            "message": "Merge pull request #3 from danielguillaumont/phase-3-echolocation",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/569ffe9313b3a3e5a6b1549a0e8790c0d1ac21bf"
-          },
-          {
-            "date": "2026-12-01T08:29:14Z",
-            "message": "docs(plan): list the exact Phase 3 VERIFY-IN-LAB markers",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/15912411bd3b305102a89774bdb9f00417a3bba5"
-          },
-          {
-            "date": "2026-12-01T08:29:02Z",
-            "message": "docs(plan): record Phase 3 offline gate results and LAB-PENDING items",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/af46cbf7c2bd93022e8cfa674aaf96e2ae6b640c"
-          },
-          {
-            "date": "2026-12-01T08:28:24Z",
-            "message": "feat(kingpin): add the kingpin run/all loop, lab and simulated scorec…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/106f2902c08f105743d718093de62695f3b012ed"
-          },
-          {
-            "date": "2026-12-01T08:14:35Z",
-            "message": "feat(heartbeat): add DD-012 channel silenced and KP-ERASE-ETW",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/891821edff7a09da47dd7f3b6c84e1bfb288bb80"
-          },
-          {
-            "date": "2026-12-01T08:08:17Z",
-            "message": "feat(scent): add scent update, DD-007 vulnerable driver and KP-KILL-D…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ec8425f32072c2c5eb41462c1a4591aabc625537"
-          },
-          {
-            "date": "2026-12-01T07:54:49Z",
-            "message": "feat(echolocation): add the Echolocation engine and DD-001 blinded host",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/b1f1120691d35268a0d39aec911ee2337faac823"
-          },
-          {
-            "date": "2026-12-01T07:44:58Z",
-            "message": "feat(hostmap): resolve host keys with time-bound IP claims and confid…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/f7df351f87bb333c8982a2639e1c7a804f02e318"
-          },
-          {
-            "date": "2026-12-01T07:41:36Z",
-            "message": "fix(config): repair mis-encoded section signs in docstrings",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/0a9b590bd7f1a4826f2cce941c0741f98104ccea"
-          },
-          {
-            "date": "2026-12-01T07:41:13Z",
-            "message": "chore(release): v0.2.0",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/66d3a86f62d30fdf639cda8ef3e40f47707a30d9"
-          },
-          {
-            "date": "2026-12-01T07:40:13Z",
-            "message": "Merge pull request #2 from danielguillaumont/phase-2-tripwires",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/363c121e6356c5e8fa12080eb581f8e14cd75fa5"
-          },
-          {
-            "date": "2026-12-01T07:36:45Z",
-            "message": "docs(plan): list the Phase 2 VERIFY-IN-LAB items as written in the KQL",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/5cb304007baf26a8727d376b49b860280850e108"
-          },
-          {
-            "date": "2026-12-01T07:36:29Z",
-            "message": "docs(plan): record Phase 2 offline gate results and lab-pending items",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/13691158927cb5dc4d82e23fcf492a7bab4a09de"
-          },
-          {
-            "date": "2026-12-01T07:35:59Z",
-            "message": "fix(sigma): take OUTDIR as a positional argument, as in BUILD_PLAN §8",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ddedcdf68f4476e64b74912670b6fd8e189f4d21"
-          },
-          {
-            "date": "2026-12-01T07:35:40Z",
-            "message": "feat(sigma): add daredevil export sigma with pySigma validation",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/d344888045e0514a1de6fe6f15cbbaa89b8bbed1"
-          },
-          {
-            "date": "2026-12-01T07:32:58Z",
-            "message": "fix(attack): map detections to ATT&CK v20.1 (T1562 -> T1685)",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/a21dec626788e29e898eb97143591d6ecc4cb97e"
-          },
-          {
-            "date": "2026-12-01T07:25:37Z",
-            "message": "feat(correlate): group findings into per-host cases",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/82a65c746860bb0a2ee9d458cd398d51dd715e15"
-          },
-          {
-            "date": "2026-12-01T07:23:36Z",
-            "message": "feat(kingpin): add the Phase 2 Tripwire techniques",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/f8d834f5c090387069e1a2f61e58722a7ce91b5c"
-          },
-          {
-            "date": "2026-12-01T07:13:24Z",
-            "message": "feat(tripwire): add DD-013 EDR cloud domains sinkholed",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/181564fc02f706beb51585af2966a590eb5f2c14"
-          },
-          {
-            "date": "2026-12-01T07:11:14Z",
-            "message": "feat(tripwire): add DD-011 Sysmon tampering",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/b4f42677226e33ba2d9dea4394b4f6480ce8f679"
-          },
-          {
-            "date": "2026-12-01T07:09:49Z",
-            "message": "feat(tripwire): add DD-010 audit policy weakened",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/e39bfb8ebea92ca4eda83a8ccef37a51443b7388"
-          },
-          {
-            "date": "2026-12-01T07:07:43Z",
-            "message": "fix(deploy): regenerate analytics rules for DD-003, DD-004, DD-006 an…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/4b072e8f4577a7043434af92713c09c54815796f"
-          },
-          {
-            "date": "2026-12-01T07:06:56Z",
-            "message": "feat(tripwire): add DD-008 security service stopped or disabled",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/dc08503134c5d3cf2164c90841354a2dd0185da7"
-          },
-          {
-            "date": "2026-12-01T07:04:37Z",
-            "message": "feat(tripwire): add DD-006 Tamper Protection blocked a change",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/b3028855230c568ddd852b67d661d0d43c043401"
-          },
-          {
-            "date": "2026-12-01T07:03:22Z",
-            "message": "feat(tripwire): add DD-004 fake AV registered in Security Center",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/471ddcbb51df877423a7cd2daca9bc5df44a832c"
-          },
-          {
-            "date": "2026-12-01T07:02:02Z",
-            "message": "feat(tripwire): add DD-003 WFP filter targeting a security process",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/8106f4e487a94dd046268f9b23b0c0ddf9867d80"
-          },
-          {
-            "date": "2026-12-01T06:57:16Z",
-            "message": "fix(lab): audit Other Policy Change Events for WFP filter changes (5447)",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/80ba0722d368be7813f7bc6520f6affc836646d8"
-          },
-          {
-            "date": "2026-12-01T06:56:27Z",
-            "message": "feat(products): add security_products.yaml catalog and shared matchers",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/e9aca01207c63529f06431d60cd0d0dd6e597385"
-          },
-          {
-            "date": "2026-12-01T06:51:47Z",
-            "message": "chore(release): v0.1.0",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ac4dece8aadb924faff88fc8325d05ee227e5bf6"
-          },
-          {
-            "date": "2026-12-01T06:51:11Z",
-            "message": "Merge pull request #1 from danielguillaumont/phase-1-heartbeat",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/f0da1cc7488fe5211db201f8a66b73fa9cd5cc8d"
-          },
-          {
-            "date": "2026-12-01T06:48:05Z",
-            "message": "test(lab): shadow Hyper-V and Defender cmdlets with stubs on every ru…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/d67277e5a6bf5fc97f01a6923e6d36654d3bae7e"
-          },
-          {
-            "date": "2026-12-01T06:44:53Z",
-            "message": "docs(plan): record Phase 1 offline gate results and lab-pending items",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ad87ac53f308cbb7010b98ab36aac713a76ad2f3"
-          },
-          {
-            "date": "2026-12-01T06:44:19Z",
-            "message": "docs: write README v0.1 with pitch, architecture diagram and quickstart",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/ce6909acadf3b87e7d1c16107034fd5b925913e6"
-          },
-          {
-            "date": "2026-12-01T06:42:58Z",
-            "message": "feat(kingpin): add safety guard and KP-DECEIVE-RTP, KP-ERASE-LOG emul…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/9d15150c46f8feaa77a7653d4c9bd0fb9a0756ad"
-          },
-          {
-            "date": "2026-12-01T06:35:41Z",
-            "message": "fix(lab): use the HKLM\\SOFTWARE\\Daredevil\\Lab = 1 marker from BUILD_P…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/a8e7aabf24c807eec5e9943dc0d981fef8d043d4"
-          },
-          {
-            "date": "2026-12-01T06:34:55Z",
-            "message": "docs(lab): add lab build guide with Hyper-V, onboarding and marker sc…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/8c16a02ae9781f2a92ad0e3f14b9e8df5b7670c6"
-          },
-          {
-            "date": "2026-12-01T06:28:39Z",
-            "message": "feat(deploy): add Bicep for DCRs, generated analytics rules and Radar…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/54c994d908808b2578172db5befcb868a9094a25"
-          },
-          {
-            "date": "2026-12-01T06:25:03Z",
-            "message": "feat(sources): implement live LogAnalyticsSource and daredevil doctor",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/fd617fc3c88bd018b07d80a57f7055374b8eb785"
-          },
-          {
-            "date": "2026-12-01T06:21:13Z",
-            "message": "feat(tripwire): add DD-005 RTP disabled and DD-009 event log cleared",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/97a3a085b9088bced1a58ee433b8a7c5f9ec6ed6"
-          },
-          {
-            "date": "2026-12-01T06:17:19Z",
-            "message": "feat(heartbeat): add heartbeat engine and DD-002 per-source heartbeat…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/7a136b0eb226f04b9b0ab40d30dce4cf10b7c472"
-          },
-          {
-            "date": "2026-12-01T05:57:22Z",
-            "message": "fix(ci): pin setup-uv to an exact release tag",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/720120edac6292cc6c342c6cefa3561b03a883a3"
-          },
-          {
-            "date": "2026-12-01T05:55:51Z",
-            "message": "ci: add lint, test matrix, coverage gate and PowerShell analysis work…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/805e4693c76f7498f737f4b31d7b77a7676c378f"
-          },
-          {
-            "date": "2026-12-01T05:54:06Z",
-            "message": "fix(cli): write UTF-8 on legacy Windows consoles",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/db54a5776ba7c4ae7c66eb2a73b93bf91bcbaab9"
-          },
-          {
-            "date": "2026-12-01T05:54:04Z",
-            "message": "test(fixtures): add synthetic multi-sense telemetry generator and sce…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/353f3ebed69b9eeb0576e37d3cbf6a805037adb1"
-          },
-          {
-            "date": "2026-12-01T05:46:14Z",
-            "message": "feat(detections): add registry, JSON schema, runner and hunt command",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/3331fb94380db5b9f880a278d20bcf7a96a4f126"
-          },
-          {
-            "date": "2026-12-01T05:43:12Z",
-            "message": "feat(sources): add TelemetrySource protocol, FixtureSource and LogAna…",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/1a1c904f0de52c0cef6a914411b6c391b280a8a7"
-          },
-          {
-            "date": "2026-12-01T05:40:57Z",
-            "message": "feat(core): add data models and layered configuration",
-            "url": "https://github.com/danielguillaumont/daredevil/commit/aa782cde65a54ce6c7245c99ff161e26e4af2980"
-          }
-        ]
-      },
-      "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/banner-dark.svg\" />\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/brand/banner-light.svg\" />\n    <img src=\"docs/brand/banner-dark.svg\" alt=\"Daredevil: silence is a signal\" width=\"560\" />\n  </picture>\n</p>\n\n<h1 align=\"center\">Daredevil</h1>\n\n<p align=\"center\"><strong>When your EDR goes blind, Daredevil still fights.</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://danielguillaumont.github.io/daredevil/demo/\"><strong>Try the live demo</strong></a> ·\n  <a href=\"https://danielguillaumont.github.io/daredevil/\">Project site</a> ·\n  <a href=\"docs/demo.md\">3-minute walkthrough</a> ·\n  <a href=\"docs/detections.md\">Detection catalog</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/danielguillaumont/daredevil/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/danielguillaumont/daredevil/actions/workflows/ci.yml/badge.svg\" /></a>\n  <a href=\"https://github.com/danielguillaumont/daredevil/releases/latest\"><img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/danielguillaumont/daredevil?color=e5202e\" /></a>\n  <a href=\"LICENSE\"><img alt=\"License: Apache-2.0\" src=\"https://img.shields.io/badge/license-Apache--2.0-blue\" /></a>\n  <a href=\"https://danielguillaumont.github.io/daredevil/\"><img alt=\"Pages\" src=\"https://github.com/danielguillaumont/daredevil/actions/workflows/pages.yml/badge.svg\" /></a>\n  <a href=\"docs/scorecard-simulated.md\"><img alt=\"Kingpin simulated scorecard\" src=\"docs/img/kingpin-badge-simulated.svg\" /></a>\n  <a href=\"docs/scorecard.md\"><img alt=\"Kingpin lab scorecard\" src=\"docs/img/kingpin-badge.svg\" /></a>\n</p>\n\nAttackers who want to stay hidden go after the EDR first. They **kill** it (stop the\nservice, load a vulnerable driver), **silence** it (block its cloud traffic with WFP filters\nor a hosts-file sinkhole), **deceive** it (turn off real-time protection, register a fake AV)\nor **erase** its trail (clear logs, weaken audit policy). After that, the EDR console looks\ncalm, because the sensor can no longer tell you anything.\n\nDaredevil detects those attacks by treating **silence as a signal**. Each Windows host is\nobserved through independent telemetry *senses*: EDR, Windows event logs, Sysmon, network,\nDNS and identity. Daredevil cross-checks them. If the EDR has gone quiet while the host is\nstill busy on every other sense, that host has been blinded, not switched off.\n\nIt ships as detection content for **Microsoft Defender for Endpoint / Defender XDR +\nMicrosoft Sentinel** (KQL, Bicep), with Sigma for portability, plus a small Python service.\nThere is no Daredevil agent on the endpoint: it reads the telemetry Defender, the Azure\nMonitor Agent and Sysmon already send, and watches those for being killed too.\n\n![Radar replay of the demo day (SIMULATED — fixture replay, not lab evidence): a laptop sleeps and stays quiet, then WFP filters cut WIN11-LAB-02's EDR off, DD-003 and DD-001 fire, the host pulses red, and the Verdict case file opens](docs/img/radar-demo.gif)\n\n*Above: `daredevil serve` replaying the bundled demo day. **SIMULATED — fixture replay, not\nlab evidence.** The 3-minute walkthrough is in [`docs/demo.md`](docs/demo.md).*\n\n## How it works\n\n```mermaid\nflowchart LR\n    subgraph Host[\"Windows host (no Daredevil agent)\"]\n        EDR[MDE sensor]\n        EL[Event logs]\n        SM[Sysmon]\n    end\n    subgraph Net[\"Around the host\"]\n        NW[Firewall / network]\n        DNS[DNS server]\n        ID[Entra ID / AD]\n    end\n    EDR -->|Defender XDR connector| LA[(Sentinel /<br/>Log Analytics)]\n    EL -->|AMA + DCR| LA\n    SM -->|AMA + DCR| LA\n    NW --> LA\n    DNS --> LA\n    ID --> LA\n    LA -->|KQL analytics rules| Alerts[Sentinel incidents]\n    LA -->|read-only queries| DD\n    FX[(Offline fixtures)] --> DD\n    subgraph DD[\"Daredevil service\"]\n        HB[Heartbeat<br/>sources quieter than baseline]\n        TW[Tripwire<br/>controls touched]\n        EC[Echolocation<br/>alive but EDR-silent]\n        SC[Scent<br/>killer drivers]\n    end\n    DD --> Findings[Findings / cases]\n    KP[Kingpin<br/>lab emulations] -.proves.-> Alerts\n```\n\n| Module | Question it answers | Status |\n|---|---|---|\n| **Heartbeat** | Has one of a host's sources gone quieter than its own baseline while the others carry on? | ✅ DD-002 (per sense), DD-012 (per channel) |\n| **Tripwire** | Did someone touch the controls used to blind sensors? | ✅ DD-003, DD-004, DD-005, DD-006, DD-008, DD-009, DD-010, DD-011, DD-013 |\n| **Echolocation** | Is the host still active on network/DNS/identity while its EDR is silent? (flagship) | ✅ DD-001 |\n| **Scent** | Is a known EDR killer or vulnerable driver on the box? | ✅ DD-007 (LOLDrivers + Microsoft blocklist snapshot) |\n| **Kingpin** | Safe, reversible lab emulation that proves each detection | guard + 11 techniques (1 replay) |\n| **Radar** | Live map of every host and the state of each sense | ✅ web UI (`serve`), text view (`hosts`) |\n| **Verdict** | Case file: timeline, senses that disagreed, ATT&CK, containment advice | ✅ rule-based offline; Claude with read-only tools ⏳ LIVE-PENDING (tested with a fake client only) |\n\n## Quickstart (offline, no Azure needed)\n\nYou need [uv](https://docs.astral.sh/uv/), git and, for the Radar view, Node.js 20 or later.\nThe commands are PowerShell (Windows PowerShell 5.1 or 7). `npm.cmd` is spelled out because a\nfresh Windows install blocks `npm.ps1` under the default execution policy; on macOS or Linux,\ntype `npm`.\n\n```powershell\ngit clone https://github.com/danielguillaumont/daredevil.git\ncd daredevil\nuv sync\nuv run daredevil demo                                       # the 3-minute story, offline (SIMULATED fixture replay)\nuv run daredevil detections list\nuv run daredevil hunt --offline tests/fixtures/blinded_wfp   # EDR silenced, host still busy\nuv run daredevil hunt --offline tests/fixtures/laptop_sleep  # lid closed: no alert\nuv run daredevil hunt --offline tests/fixtures/svc_stop      # Sysmon killed: findings grouped into one case\nuv run daredevil export sigma                                # pySigma-validated rules -> sigma-export/\nuv run daredevil hosts --demo                                # text Radar: one laptop asleep, one host blinded\nuv run daredevil verdict --demo                              # case file: senses, timeline, containment via network/identity\nuv run daredevil doctor\n\nnpm.cmd --prefix web ci                                      # once: build the Radar view\nnpm.cmd --prefix web run build\nuv run daredevil serve                                       # http://127.0.0.1:8000 (demo data)\n```\n\nFrom `uv run daredevil hunt --offline tests/fixtures/blinded_wfp` (columns trimmed):\n\n```text\nSIMULATED — fixture replay, not lab evidence\n│ critical │ DD-001 Blinded host │ WIN11-LAB-02 │ 11-09 14:15 │ 0.99 │ EDR silent (EDR heartbeat gap) for 585 min\n│          │                     │              │             │      │ while dns, eventlog, identity, network stayed active; follows DD-003\n│ high     │ DD-003 WFP filter   │ WIN11-LAB-02 │ 11-09 14:02 │ 0.99 │ WFP block filter added for msmpeng.exe, mssense.exe,\n│          │                     │              │             │      │ sensecncproxy.exe, senseir.exe (EDRSilencer filter name)\n│ medium   │ DD-002 Heartbeat gap│ WIN11-LAB-02 │ 11-09 14:15 │ 0.90 │ edr silent for 585 min (0 events vs ~24744 expected)\n│          │                     │              │             │      │ while eventlog, sysmon kept reporting\n```\n\nThe three findings are grouped into one critical case, `C-405e1d9cfe38`.\n\nFixtures are a synthetic week of telemetry for three lab hosts, with one incident per\nscenario. They are generated by [`tests/fixtures/gen.py`](tests/fixtures/gen.py) and\nlabelled **simulated** everywhere they are shown.\n\n### Against a real workspace (⏳ LIVE-PENDING)\n\nThese paths are written and tested against mocked Azure clients. None of them has run\nagainst a real workspace yet (see the [build report](docs/BUILD_REPORT.md), \"What is still pending\").\n\n```powershell\n$env:DAREDEVIL_WORKSPACE_ID = 'your-log-analytics-workspace-guid'   # run az login first\nuv run daredevil doctor                # tables present, workspace mode, DCR coverage\nuv run daredevil hunt --since 24h      # read-only KQL\nuv run daredevil deploy sentinel --what-if -g your-resource-group -w your-workspace\n```\n\nSee [`deploy/README.md`](deploy/README.md) for the Bicep (DCR, analytics rules generated from\nthe catalog, Radar v0 workbook) and [`lab/README.md`](lab/README.md) to build the lab.\n\n## Detections\n\n✅ in the Sentinel and Defender columns means the query is written and checked offline (the\nSentinel rules build into Bicep). None has run in Sentinel or Defender XDR yet, and the KQL\ncarries `// VERIFY-IN-LAB` markers for every table, column or event ID still to confirm\n(counts per detection in the [catalog](docs/detections.md)). Sigma rules are validated with\npySigma.\n\n| ID | Detects | Family | ATT&CK | Sentinel | Defender | Sigma |\n|---|---|---|---|---|---|---|\n| [DD-001](detections/DD-001-blinded-host/README.md) | EDR silent while network, DNS, identity or the event log keep seeing the host | kill/silence | T1685 | ✅ | — | n/a (cross-sense) |\n| [DD-002](detections/DD-002-heartbeat-gap/README.md) | One host-local source goes quiet while another keeps reporting | all four | T1685 | ✅ | — | n/a (baseline) |\n| [DD-003](detections/DD-003-wfp-security-filter/README.md) | WFP block filter naming an EDR/AV binary (EDRSilencer-style) | silence | T1685, T1686.003 | ✅ | — | ✅ |\n| [DD-004](detections/DD-004-fake-av-registered/README.md) | Unknown AV registered in Security Center, no install, Defender steps down | deceive | T1685 | ✅ | — | ✅ (subset) |\n| [DD-005](detections/DD-005-rtp-disabled/README.md) | Defender real-time or related on-access protection turned off | deceive | T1685 | ✅ | ✅ | ✅ |\n| [DD-006](detections/DD-006-tamper-blocked/README.md) | Tamper Protection blocked a change (fleet-wide policy conflicts dropped) | deceive | T1685 | ✅ | ✅ | ✅ |\n| [DD-007](detections/DD-007-vulnerable-driver/README.md) | A known vulnerable or malicious driver loaded (file SHA256 on LOLDrivers, tagged when Microsoft's blocklist agrees) | kill | T1068, T1685 | ✅ | ✅ | SigmaHQ's LOLDrivers rule |\n| [DD-008](detections/DD-008-security-service-stopped/README.md) | Security service disabled, stopped (not a restart or shutdown) or crashed | kill | T1685, T1489 | ✅ | ✅ | ✅ |\n| [DD-009](detections/DD-009-log-cleared/README.md) | Security or other event log cleared | erase | T1685.005 | ✅ | ✅ | ✅ |\n| [DD-010](detections/DD-010-audit-policy-weakened/README.md) | Success/failure auditing removed (noisy subcategories excepted) | erase | T1685.001 | ✅ | — | ✅ |\n| [DD-011](detections/DD-011-sysmon-tampering/README.md) | Unknown Sysmon configuration or Sysmon stopped | erase | T1685 | ✅ | — | ✅ (subset) |\n| [DD-012](detections/DD-012-channel-silenced/README.md) | One event channel far below its own baseline while other channels on the host keep logging | erase | T1685, T1685.001 | ✅ | — | — (absence, not an event) |\n| [DD-013](detections/DD-013-edr-dns-tampering/README.md) | EDR cloud domains sinkholed, or vanishing from DNS after a hosts edit | silence | T1685 | ✅ | ✅ | ✅ (subset) |\n\nEach detection folder has `detection.yaml`, KQL, a Python `reference.py` that runs the same\nlogic over fixtures, scenario tests for the true positive and every listed false positive, a\n`kingpin.yaml`, and a README with triage steps and a \"To verify\" list. ATT&CK IDs follow\nATT&CK v20.1 ([ADR 0010](docs/decisions/0010-attack-v20.md)); `detections validate` rejects\nrevoked IDs. Findings on one host within two hours are grouped into a **case** with one\ntimeline.\n\n## Radar and Verdict\n\nThe Radar view replays the hunt window frame by frame. Each host is a node with a ring of six\nsense segments: green at baseline, amber below it, red when silenced *and* explained by a\ndetection, grey when quiet. A blinded host pulses red; a sleeping laptop just greys out.\n\n| Before the attack | Blinded vs asleep |\n|---|---|\n| ![Radar at 12:00, SIMULATED fixture replay: three hosts, every sense green](docs/img/radar-normal.png) | ![Radar at 15:00, SIMULATED fixture replay: WIN11-LAB-02 blinded with a red EDR segment, WIN11-LAB-01 asleep](docs/img/radar-blinded.png) |\n\nClicking a case opens the **Verdict** case file: the timeline, which senses disagreed,\nATT&CK, and containment that assumes the EDR can't act (network quarantine, identity session\nrevocation), plus evidence preservation and the next KQL queries.\n\n![Verdict case file, SIMULATED fixture replay: headline, sense states, recommended containment and timeline](docs/img/radar-case.png)\n\nThe case files in the demo and the screenshots come from the rule-based builder. With\n`ANTHROPIC_API_KEY` set, Verdict asks Claude instead (`verdict.model`, default\n`claude-sonnet-5-5`), with read-only tools, a structured-output schema and untrusted-data\nframing for telemetry. The timeline always comes from the case, and nothing it recommends is\nexecuted. If the call fails, the rule-based builder takes over\n([ADR 0012](docs/decisions/0012-verdict-loop.md); prompt-injection risks in the\n[threat model](docs/threat-model.md#verdict-ai-case-file)). **⏳ LIVE-PENDING:** the model\npath is tested with a scripted fake client only and has not called the real API yet.\n\n## Kingpin: prove it, don't claim it\n\nEvery detection has a lab emulation written for it. Each one saves state first, uses\nbuilt-in Windows tooling and ships a `revert.ps1`. There are two exceptions: KP-DECEIVE-WSC\nreplays recorded telemetry instead of registering a fake antivirus\n([ADR 0003](docs/decisions/0003-wsc-replay.md)), and KP-KILL-DRIVER needs a benign,\nself-built, test-signed driver, shipped as source only. No emulation or revert has run on a\nreal host yet.\n\n**Lab evidence so far: 0 of 13 detections have been run in the lab.** The lab hasn't been\nbuilt yet. Everything above is proven against fixtures only, which is why every offline\nresult says *simulated*.\n\n| Scorecard | What it is | Result |\n|---|---|---|\n| [Lab](docs/scorecard.md) | Built only from evidence real runs wrote to [`docs/evidence/`](docs/evidence/README.md) | 0 of 13 run in lab |\n| [Simulated](docs/scorecard-simulated.md) | **SIMULATED — fixture replay, not lab evidence**: each detection's offline proof scenario | 13 of 13 detected |\n\n`daredevil kingpin all --host WIN11-LAB-02` is built to run the full loop for every\ntechnique: guard, Hyper-V checkpoint, `emulate.ps1` over PowerShell remoting, poll Sentinel\nfor the expected alert, `revert.ps1`, restore the checkpoint, write evidence, regenerate the\nscorecard. The revert and the restore run even when the emulation or the polling fails. So\nfar the runner is tested with a fake executor, a fake poller and fake clocks\n(⏳ LAB-PENDING).\n\nSafety is enforced in code, not by convention ([ADR 0009](docs/decisions/0009-kingpin-guard.md)):\n\n- Kingpin runs a technique only on a host that is in `kingpin.allowed_hosts` **and** carries\n  the lab marker (`HKLM\\SOFTWARE\\Daredevil\\Lab = 1` or the `daredevil-lab` device tag). It\n  never targets the machine it runs on, and there is no `--force`.\n- It refuses techniques without a `revert.ps1`, and logs every decision to\n  `kingpin/audit.jsonl`. On the host, every emulate and revert script checks the lab\n  computer name and the registry marker again before it changes anything.\n- No real vulnerable drivers, EDR killers or WFP-API tools. BYOVD is emulated with a benign,\n  self-built test driver.\n- Lab scripts are checked by PSScriptAnalyzer and Pester tests that mock every\n  system-changing cmdlet.\n\n## Project layout\n\n```\nsrc/daredevil/   CLI, config, models, sources, senses, detections, correlate, radar, verdict, kingpin\ndetections/      DD-XXX-*/ detection content (YAML, KQL, Sigma, reference.py, README)\ndeploy/          Bicep: DCR, generated analytics rules, Radar v0 workbook\nweb/             Radar view (React, Vite, TypeScript strict, D3) + Playwright checks\nlab/             Hyper-V lab build, onboarding, Kingpin emulations, Pester tests\ntests/           unit + scenario tests, fixtures and their generator, live parity (opt-in)\ndocs/            architecture, detection catalog, threat model, demo script, ADRs, scorecards\n```\n\n## Documentation\n\n| Doc | What |\n|---|---|\n| [Architecture](docs/architecture.md) | Senses, data flow, the four forms of a detection, the Kingpin loop |\n| [Detection catalog](docs/detections.md) | All 13 detections, generated from the detection folders |\n| [Threat model](docs/threat-model.md) | How an attacker would evade Daredevil, and the risks Daredevil adds |\n| [Demo script](docs/demo.md) | The 3-minute interview walkthrough |\n| [Decisions](docs/decisions/README.md) | Architecture decision records |\n| [Build report](docs/BUILD_REPORT.md) | What was built, test numbers, and what is still lab-pending |\n| [Brand](docs/brand/BRAND.md) | The sonar identity, colour tokens and type |\n| [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) | How to help, how to report a vulnerability, and the safety posture |\n\n## Development\n\n```powershell\nuv sync; uv run pre-commit install\nuv run ruff check .; uv run ruff format --check .; uv run mypy src; uv run pytest\n\n# Radar view: lint, types, build, then Playwright (installs Chromium once)\nPush-Location web\nnpm.cmd run lint; npm.cmd run typecheck; npm.cmd run build\nnpx.cmd playwright install chromium; npx.cmd playwright test\nPop-Location\n\n# Project site (landing page + static demo, ADR 0013): export the data, build, smoke-test\nuv run daredevil export site\nPush-Location web\nnpm.cmd run build:site; npm.cmd run test:site\nPop-Location\n\n# PowerShell 7: static analysis, then the Pester tests (every system-changing cmdlet is\n# mocked; nothing under lab/ runs for real). Once: Install-Module PSScriptAnalyzer, Pester -Scope CurrentUser\npwsh -NoProfile -File ./lab/tools/Invoke-LabLint.ps1\npwsh -NoProfile -Command \"Invoke-Pester -Path ./lab/tests\"\n```\n\n## License\n\nApache-2.0. Copyright 2026 Daniel Guillaumont.\n",
-      "readmeHash": "ba5a34eca6ceedf7"
     },
     {
       "name": "argus",
