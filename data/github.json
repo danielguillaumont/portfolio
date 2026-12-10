@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T23:53:00.419Z",
+  "syncedAt": "2026-12-10T03:53:21.367Z",
   "login": "danielguillaumont",
   "user": {
     "name": "Daniel Guillaumont",
@@ -1479,10 +1479,128 @@
       [
         "2026-12-08",
         0
+      ],
+      [
+        "2026-12-09",
+        0
+      ],
+      [
+        "2026-12-10",
+        0
       ]
     ]
   },
   "repos": [
+    {
+      "name": "portfolio",
+      "description": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
+      "url": "https://github.com/danielguillaumont/portfolio",
+      "homepage": null,
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:08:35Z",
+      "pushedAt": "2026-12-08T23:53:04Z",
+      "socialImage": null,
+      "branch": "main",
+      "topics": [],
+      "languages": [
+        {
+          "name": "Astro",
+          "color": "#ff5a03",
+          "share": 0.4552
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "share": 0.3704
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "share": 0.1067
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "share": 0.0677
+        }
+      ],
+      "release": null,
+      "commits": {
+        "total": 13,
+        "lastYear": 13,
+        "recent": [
+          {
+            "date": "2026-12-08T23:53:03Z",
+            "message": "chore(data): daily refresh 2026-12-08",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/27c1360b4caf9d46a7e950cf75622a4f4adad029"
+          },
+          {
+            "date": "2026-12-08T02:44:54Z",
+            "message": "chore(data): daily refresh 2026-12-08",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/9c5cf490f71b714d465c336cfab4dad7ec70cc7c"
+          },
+          {
+            "date": "2026-12-07T18:53:54Z",
+            "message": "chore(data): daily refresh 2026-12-07",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/cae76dd13ecf0ef37d08b99a6cd88a9663b0042b"
+          },
+          {
+            "date": "2026-12-07T18:35:16Z",
+            "message": "README: Claude enrichment is optional; no secrets needed for the dail…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/8acfdf05936abe9c590fe0c1798de56e68aeb67a"
+          },
+          {
+            "date": "2026-12-07T18:32:17Z",
+            "message": "Case studies and README-backed results for Daredevil, The Professor, …",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/9440c0addc6221031322d6842f9a351d8ac22ef2"
+          },
+          {
+            "date": "2026-12-07T18:22:43Z",
+            "message": "Refresh data (25 projects) and fall back to the README summary for ta…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/5e6178c0eccd22dcc659f86553596995ad46c8b9"
+          },
+          {
+            "date": "2026-12-01T05:26:56Z",
+            "message": "Rebrand as Cold Water: DG seal, fog/deep-water palette, depth chart hero",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/8769272a3093ac1e629df8631427fdec65134afd"
+          },
+          {
+            "date": "2026-12-01T04:54:17Z",
+            "message": "Rebuild as a lab-report portfolio: result figures, role pages, case s…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/a7dadd50ddd6ffcbd25f1d91ab1e6e8a5b1edff7"
+          },
+          {
+            "date": "2026-12-01T04:30:26Z",
+            "message": "README: build step now merges data",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/bf15e2de9cc99dae0d8a88dc8de120ea05f2c521"
+          },
+          {
+            "date": "2026-12-01T04:29:23Z",
+            "message": "Build: always merge profile/overrides into portfolio.json before buil…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/df8016335dee227952d695a6c3c63a1f07761242"
+          },
+          {
+            "date": "2026-12-01T04:27:15Z",
+            "message": "Profile: email, LinkedIn, Sheridan program and dates",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/771da272b4abf946e43f56f73c6be015502a3f38"
+          },
+          {
+            "date": "2026-12-01T04:09:20Z",
+            "message": "chore(data): daily refresh 2026-12-01",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/73caa7ef5b7867feee1f5381c3611721db222e49"
+          },
+          {
+            "date": "2026-12-01T04:08:27Z",
+            "message": "Full Spectrum portfolio: Astro site, GitHub/Claude data pipeline, Ren…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/bdfbdd51e816f871984d4bd7cac2c649a304ff23"
+          }
+        ]
+      },
+      "readme": "# Daniel Guillaumont: portfolio\n\nA self-updating portfolio with a **\"Cold Water\"** brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver's coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*\n\n- **Result figures.** Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).\n- **Role pages.** `/security`, `/software`, `/networking`, `/cloud`, `/ai`, `/data` re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.\n- **Case studies** (problem, approach, outcome, evidence) for every featured project, plus the full README.\n- **Low-maintenance content.** A GitHub Action re-syncs every public repo each morning, and new repos show up automatically with a tagline taken from their description or README. Case studies and result figures are written by hand in `content/overrides.json`. Claude enrichment can draft them automatically, but it is optional and off unless you add an API key (see [Optional: Claude enrichment](#optional-claude-enrichment)).\n- **⌘K / Ctrl+K search** over projects, role pages and contact actions.\n- **Depth chart** hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo's own commits.\n- Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, `public/seal.svg` for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.\n\n## How it works\n\n```\nGitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)\n                                    │\nClaude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (optional; skipped without ANTHROPIC_API_KEY)\n                                    │\ncontent/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)\n                                    │\n               scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render\n```\n\nPriority for every field is **`content/overrides.json` > Claude enrichment (if enabled) > README and keyword heuristics**. You always have the last word.\n\n## Run it locally\n\n```powershell\nnpm install\nnpm run refresh   # sync + enrich + data (enrich is skipped without an API key)\nnpm run dev       # http://localhost:4321\n```\n\n| Script | What it does |\n| --- | --- |\n| `npm run sync` | Pulls public, non-fork repos via `gh auth token` or `GITHUB_TOKEN` |\n| `npm run enrich` | Optional. With `ANTHROPIC_API_KEY` set, Claude drafts copy for new or changed repos (`-- --force` regenerates everything). Without it, does nothing |\n| `npm run data` | Merges everything into `data/portfolio.json` |\n| `npm run build` | Merges the data, renders the OG images, then builds the static site |\n\n## Customize\n\n- **`content/profile.json`**: name, role line and pitch, contact, availability, education, certifications, the language list, the About text, and each role page's `headline`/`pitch` under `roles`. If `email` or `linkedin` is empty, the site hides those buttons.\n- **`content/overrides.json`**: `hidden` repos, `featured` order for the home page (the first six become case-study rows), and per-project overrides (`title`, `tagline`, `summary`, `problem`, `approach`, `outcome`, `highlights`, `results`, `domains`, `skills`, `image`, `homepage`).\n- **`results`** entries look like `{ \"value\": \"#4\", \"label\": \"worst rank of 3 planted attacks\", \"baseline\": { \"value\": \"#260\", \"label\": \"AIDE 0.18.6\" }, \"bar\": { \"ours\": 4, \"base\": 260, \"better\": \"lower\" }, \"source\": \"Head-to-head on Ubuntu 24.04.5\" }`. `baseline` and `bar` are optional. The first result is the headline figure.\n- **Résumés**: drop `public/resume.pdf` in place and the buttons appear. For role-specific versions, add e.g. `\"security\": \"/resume-security.pdf\"` under `resumes`. Each role page links its own résumé and falls back to the default.\n\n## Deploy (Render + GitHub Actions)\n\n1. Push this folder to a new GitHub repo.\n2. In Render, choose **New → Blueprint**, pick the repo, and it reads `render.yaml`: a static site with security headers and auto-deploy on push.\n3. The **Refresh portfolio** workflow runs daily at 13:00 UTC. No secrets are required. It takes about a minute, well inside GitHub's free Actions minutes. If runs fail within seconds with a billing annotation, check the account's payment settings on GitHub; the code is not at fault.\n\nThe daily commit also keeps the repo active, so GitHub won't auto-disable the scheduled workflow.\n\n### Optional: Claude enrichment\n\nThe site does not need an Anthropic API key. Without one, the enrich step is skipped. New repos then get a tagline from their description or README, and case studies are written in `content/overrides.json`.\n\nTo have Claude draft copy automatically instead, set the GitHub repo secret `ANTHROPIC_API_KEY` (billed per use by Anthropic). Then run **Actions → Refresh portfolio → Run workflow** once with *force_enrich* on. Overrides still win over anything Claude writes.\n",
+      "readmeHash": "830ca1e58d7f80fc"
+    },
     {
       "name": "daredevil",
       "description": "Detects EDR blinding (kill, silence, deceive, erase) by treating silence as a signal. It cross-checks independent telemetry senses in Microsoft Sentinel and Defender XDR, and every detection is proven by a safe lab emulation.",
@@ -2072,111 +2190,6 @@
       },
       "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/banner-dark.svg\" />\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/brand/banner-light.svg\" />\n    <img src=\"docs/brand/banner-dark.svg\" alt=\"Daredevil: silence is a signal\" width=\"560\" />\n  </picture>\n</p>\n\n<h1 align=\"center\">Daredevil</h1>\n\n<p align=\"center\"><strong>When your EDR goes blind, Daredevil still fights.</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://danielguillaumont.github.io/daredevil/demo/\"><strong>Try the live demo</strong></a> ·\n  <a href=\"https://danielguillaumont.github.io/daredevil/\">Project site</a> ·\n  <a href=\"docs/demo.md\">3-minute walkthrough</a> ·\n  <a href=\"docs/detections.md\">Detection catalog</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/danielguillaumont/daredevil/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/danielguillaumont/daredevil/actions/workflows/ci.yml/badge.svg\" /></a>\n  <a href=\"https://github.com/danielguillaumont/daredevil/releases/latest\"><img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/danielguillaumont/daredevil?color=e5202e\" /></a>\n  <a href=\"LICENSE\"><img alt=\"License: Apache-2.0\" src=\"https://img.shields.io/badge/license-Apache--2.0-blue\" /></a>\n  <a href=\"https://danielguillaumont.github.io/daredevil/\"><img alt=\"Pages\" src=\"https://github.com/danielguillaumont/daredevil/actions/workflows/pages.yml/badge.svg\" /></a>\n  <a href=\"docs/scorecard-simulated.md\"><img alt=\"Kingpin simulated scorecard\" src=\"docs/img/kingpin-badge-simulated.svg\" /></a>\n  <a href=\"docs/scorecard.md\"><img alt=\"Kingpin lab scorecard\" src=\"docs/img/kingpin-badge.svg\" /></a>\n</p>\n\nAttackers who want to stay hidden go after the EDR first. They **kill** it (stop the\nservice, load a vulnerable driver), **silence** it (block its cloud traffic with WFP filters\nor a hosts-file sinkhole), **deceive** it (turn off real-time protection, register a fake AV)\nor **erase** its trail (clear logs, weaken audit policy). After that, the EDR console looks\ncalm, because the sensor can no longer tell you anything.\n\nDaredevil detects those attacks by treating **silence as a signal**. Each Windows host is\nobserved through independent telemetry *senses*: EDR, Windows event logs, Sysmon, network,\nDNS and identity. Daredevil cross-checks them. If the EDR has gone quiet while the host is\nstill busy on every other sense, that host has been blinded, not switched off.\n\nIt ships as detection content for **Microsoft Defender for Endpoint / Defender XDR +\nMicrosoft Sentinel** (KQL, Bicep), with Sigma for portability, plus a small Python service.\nThere is no Daredevil agent on the endpoint: it reads the telemetry Defender, the Azure\nMonitor Agent and Sysmon already send, and watches those for being killed too.\n\n![Radar replay of the demo day (SIMULATED — fixture replay, not lab evidence): a laptop sleeps and stays quiet, then WFP filters cut WIN11-LAB-02's EDR off, DD-003 and DD-001 fire, the host pulses red, and the Verdict case file opens](docs/img/radar-demo.gif)\n\n*Above: `daredevil serve` replaying the bundled demo day. **SIMULATED — fixture replay, not\nlab evidence.** The 3-minute walkthrough is in [`docs/demo.md`](docs/demo.md).*\n\n## How it works\n\n```mermaid\nflowchart LR\n    subgraph Host[\"Windows host (no Daredevil agent)\"]\n        EDR[MDE sensor]\n        EL[Event logs]\n        SM[Sysmon]\n    end\n    subgraph Net[\"Around the host\"]\n        NW[Firewall / network]\n        DNS[DNS server]\n        ID[Entra ID / AD]\n    end\n    EDR -->|Defender XDR connector| LA[(Sentinel /<br/>Log Analytics)]\n    EL -->|AMA + DCR| LA\n    SM -->|AMA + DCR| LA\n    NW --> LA\n    DNS --> LA\n    ID --> LA\n    LA -->|KQL analytics rules| Alerts[Sentinel incidents]\n    LA -->|read-only queries| DD\n    FX[(Offline fixtures)] --> DD\n    subgraph DD[\"Daredevil service\"]\n        HB[Heartbeat<br/>sources quieter than baseline]\n        TW[Tripwire<br/>controls touched]\n        EC[Echolocation<br/>alive but EDR-silent]\n        SC[Scent<br/>killer drivers]\n    end\n    DD --> Findings[Findings / cases]\n    KP[Kingpin<br/>lab emulations] -.proves.-> Alerts\n```\n\n| Module | Question it answers | Status |\n|---|---|---|\n| **Heartbeat** | Has one of a host's sources gone quieter than its own baseline while the others carry on? | ✅ DD-002 (per sense), DD-012 (per channel) |\n| **Tripwire** | Did someone touch the controls used to blind sensors? | ✅ DD-003, DD-004, DD-005, DD-006, DD-008, DD-009, DD-010, DD-011, DD-013 |\n| **Echolocation** | Is the host still active on network/DNS/identity while its EDR is silent? (flagship) | ✅ DD-001 |\n| **Scent** | Is a known EDR killer or vulnerable driver on the box? | ✅ DD-007 (LOLDrivers + Microsoft blocklist snapshot) |\n| **Kingpin** | Safe, reversible lab emulation that proves each detection | guard + 11 techniques (1 replay) |\n| **Radar** | Live map of every host and the state of each sense | ✅ web UI (`serve`), text view (`hosts`) |\n| **Verdict** | Case file: timeline, senses that disagreed, ATT&CK, containment advice | ✅ rule-based offline; Claude with read-only tools ⏳ LIVE-PENDING (tested with a fake client only) |\n\n## Quickstart (offline, no Azure needed)\n\nYou need [uv](https://docs.astral.sh/uv/), git and, for the Radar view, Node.js 20 or later.\nThe commands are PowerShell (Windows PowerShell 5.1 or 7). `npm.cmd` is spelled out because a\nfresh Windows install blocks `npm.ps1` under the default execution policy; on macOS or Linux,\ntype `npm`.\n\n```powershell\ngit clone https://github.com/danielguillaumont/daredevil.git\ncd daredevil\nuv sync\nuv run daredevil demo                                       # the 3-minute story, offline (SIMULATED fixture replay)\nuv run daredevil detections list\nuv run daredevil hunt --offline tests/fixtures/blinded_wfp   # EDR silenced, host still busy\nuv run daredevil hunt --offline tests/fixtures/laptop_sleep  # lid closed: no alert\nuv run daredevil hunt --offline tests/fixtures/svc_stop      # Sysmon killed: findings grouped into one case\nuv run daredevil export sigma                                # pySigma-validated rules -> sigma-export/\nuv run daredevil hosts --demo                                # text Radar: one laptop asleep, one host blinded\nuv run daredevil verdict --demo                              # case file: senses, timeline, containment via network/identity\nuv run daredevil doctor\n\nnpm.cmd --prefix web ci                                      # once: build the Radar view\nnpm.cmd --prefix web run build\nuv run daredevil serve                                       # http://127.0.0.1:8000 (demo data)\n```\n\nFrom `uv run daredevil hunt --offline tests/fixtures/blinded_wfp` (columns trimmed):\n\n```text\nSIMULATED — fixture replay, not lab evidence\n│ critical │ DD-001 Blinded host │ WIN11-LAB-02 │ 11-09 14:15 │ 0.99 │ EDR silent (EDR heartbeat gap) for 585 min\n│          │                     │              │             │      │ while dns, eventlog, identity, network stayed active; follows DD-003\n│ high     │ DD-003 WFP filter   │ WIN11-LAB-02 │ 11-09 14:02 │ 0.99 │ WFP block filter added for msmpeng.exe, mssense.exe,\n│          │                     │              │             │      │ sensecncproxy.exe, senseir.exe (EDRSilencer filter name)\n│ medium   │ DD-002 Heartbeat gap│ WIN11-LAB-02 │ 11-09 14:15 │ 0.90 │ edr silent for 585 min (0 events vs ~24744 expected)\n│          │                     │              │             │      │ while eventlog, sysmon kept reporting\n```\n\nThe three findings are grouped into one critical case, `C-405e1d9cfe38`.\n\nFixtures are a synthetic week of telemetry for three lab hosts, with one incident per\nscenario. They are generated by [`tests/fixtures/gen.py`](tests/fixtures/gen.py) and\nlabelled **simulated** everywhere they are shown.\n\n### Against a real workspace (⏳ LIVE-PENDING)\n\nThese paths are written and tested against mocked Azure clients. None of them has run\nagainst a real workspace yet (see the [build report](docs/BUILD_REPORT.md), \"What is still pending\").\n\n```powershell\n$env:DAREDEVIL_WORKSPACE_ID = 'your-log-analytics-workspace-guid'   # run az login first\nuv run daredevil doctor                # tables present, workspace mode, DCR coverage\nuv run daredevil hunt --since 24h      # read-only KQL\nuv run daredevil deploy sentinel --what-if -g your-resource-group -w your-workspace\n```\n\nSee [`deploy/README.md`](deploy/README.md) for the Bicep (DCR, analytics rules generated from\nthe catalog, Radar v0 workbook) and [`lab/README.md`](lab/README.md) to build the lab.\n\n## Detections\n\n✅ in the Sentinel and Defender columns means the query is written and checked offline (the\nSentinel rules build into Bicep). None has run in Sentinel or Defender XDR yet, and the KQL\ncarries `// VERIFY-IN-LAB` markers for every table, column or event ID still to confirm\n(counts per detection in the [catalog](docs/detections.md)). Sigma rules are validated with\npySigma.\n\n| ID | Detects | Family | ATT&CK | Sentinel | Defender | Sigma |\n|---|---|---|---|---|---|---|\n| [DD-001](detections/DD-001-blinded-host/README.md) | EDR silent while network, DNS, identity or the event log keep seeing the host | kill/silence | T1685 | ✅ | — | n/a (cross-sense) |\n| [DD-002](detections/DD-002-heartbeat-gap/README.md) | One host-local source goes quiet while another keeps reporting | all four | T1685 | ✅ | — | n/a (baseline) |\n| [DD-003](detections/DD-003-wfp-security-filter/README.md) | WFP block filter naming an EDR/AV binary (EDRSilencer-style) | silence | T1685, T1686.003 | ✅ | — | ✅ |\n| [DD-004](detections/DD-004-fake-av-registered/README.md) | Unknown AV registered in Security Center, no install, Defender steps down | deceive | T1685 | ✅ | — | ✅ (subset) |\n| [DD-005](detections/DD-005-rtp-disabled/README.md) | Defender real-time or related on-access protection turned off | deceive | T1685 | ✅ | ✅ | ✅ |\n| [DD-006](detections/DD-006-tamper-blocked/README.md) | Tamper Protection blocked a change (fleet-wide policy conflicts dropped) | deceive | T1685 | ✅ | ✅ | ✅ |\n| [DD-007](detections/DD-007-vulnerable-driver/README.md) | A known vulnerable or malicious driver loaded (file SHA256 on LOLDrivers, tagged when Microsoft's blocklist agrees) | kill | T1068, T1685 | ✅ | ✅ | SigmaHQ's LOLDrivers rule |\n| [DD-008](detections/DD-008-security-service-stopped/README.md) | Security service disabled, stopped (not a restart or shutdown) or crashed | kill | T1685, T1489 | ✅ | ✅ | ✅ |\n| [DD-009](detections/DD-009-log-cleared/README.md) | Security or other event log cleared | erase | T1685.005 | ✅ | ✅ | ✅ |\n| [DD-010](detections/DD-010-audit-policy-weakened/README.md) | Success/failure auditing removed (noisy subcategories excepted) | erase | T1685.001 | ✅ | — | ✅ |\n| [DD-011](detections/DD-011-sysmon-tampering/README.md) | Unknown Sysmon configuration or Sysmon stopped | erase | T1685 | ✅ | — | ✅ (subset) |\n| [DD-012](detections/DD-012-channel-silenced/README.md) | One event channel far below its own baseline while other channels on the host keep logging | erase | T1685, T1685.001 | ✅ | — | — (absence, not an event) |\n| [DD-013](detections/DD-013-edr-dns-tampering/README.md) | EDR cloud domains sinkholed, or vanishing from DNS after a hosts edit | silence | T1685 | ✅ | ✅ | ✅ (subset) |\n\nEach detection folder has `detection.yaml`, KQL, a Python `reference.py` that runs the same\nlogic over fixtures, scenario tests for the true positive and every listed false positive, a\n`kingpin.yaml`, and a README with triage steps and a \"To verify\" list. ATT&CK IDs follow\nATT&CK v20.1 ([ADR 0010](docs/decisions/0010-attack-v20.md)); `detections validate` rejects\nrevoked IDs. Findings on one host within two hours are grouped into a **case** with one\ntimeline.\n\n## Radar and Verdict\n\nThe Radar view replays the hunt window frame by frame. Each host is a node with a ring of six\nsense segments: green at baseline, amber below it, red when silenced *and* explained by a\ndetection, grey when quiet. A blinded host pulses red; a sleeping laptop just greys out.\n\n| Before the attack | Blinded vs asleep |\n|---|---|\n| ![Radar at 12:00, SIMULATED fixture replay: three hosts, every sense green](docs/img/radar-normal.png) | ![Radar at 15:00, SIMULATED fixture replay: WIN11-LAB-02 blinded with a red EDR segment, WIN11-LAB-01 asleep](docs/img/radar-blinded.png) |\n\nClicking a case opens the **Verdict** case file: the timeline, which senses disagreed,\nATT&CK, and containment that assumes the EDR can't act (network quarantine, identity session\nrevocation), plus evidence preservation and the next KQL queries.\n\n![Verdict case file, SIMULATED fixture replay: headline, sense states, recommended containment and timeline](docs/img/radar-case.png)\n\nThe case files in the demo and the screenshots come from the rule-based builder. With\n`ANTHROPIC_API_KEY` set, Verdict asks Claude instead (`verdict.model`, default\n`claude-sonnet-5-5`), with read-only tools, a structured-output schema and untrusted-data\nframing for telemetry. The timeline always comes from the case, and nothing it recommends is\nexecuted. If the call fails, the rule-based builder takes over\n([ADR 0012](docs/decisions/0012-verdict-loop.md); prompt-injection risks in the\n[threat model](docs/threat-model.md#verdict-ai-case-file)). **⏳ LIVE-PENDING:** the model\npath is tested with a scripted fake client only and has not called the real API yet.\n\n## Kingpin: prove it, don't claim it\n\nEvery detection has a lab emulation written for it. Each one saves state first, uses\nbuilt-in Windows tooling and ships a `revert.ps1`. There are two exceptions: KP-DECEIVE-WSC\nreplays recorded telemetry instead of registering a fake antivirus\n([ADR 0003](docs/decisions/0003-wsc-replay.md)), and KP-KILL-DRIVER needs a benign,\nself-built, test-signed driver, shipped as source only. No emulation or revert has run on a\nreal host yet.\n\n**Lab evidence so far: 0 of 13 detections have been run in the lab.** The lab hasn't been\nbuilt yet. Everything above is proven against fixtures only, which is why every offline\nresult says *simulated*.\n\n| Scorecard | What it is | Result |\n|---|---|---|\n| [Lab](docs/scorecard.md) | Built only from evidence real runs wrote to [`docs/evidence/`](docs/evidence/README.md) | 0 of 13 run in lab |\n| [Simulated](docs/scorecard-simulated.md) | **SIMULATED — fixture replay, not lab evidence**: each detection's offline proof scenario | 13 of 13 detected |\n\n`daredevil kingpin all --host WIN11-LAB-02` is built to run the full loop for every\ntechnique: guard, Hyper-V checkpoint, `emulate.ps1` over PowerShell remoting, poll Sentinel\nfor the expected alert, `revert.ps1`, restore the checkpoint, write evidence, regenerate the\nscorecard. The revert and the restore run even when the emulation or the polling fails. So\nfar the runner is tested with a fake executor, a fake poller and fake clocks\n(⏳ LAB-PENDING).\n\nSafety is enforced in code, not by convention ([ADR 0009](docs/decisions/0009-kingpin-guard.md)):\n\n- Kingpin runs a technique only on a host that is in `kingpin.allowed_hosts` **and** carries\n  the lab marker (`HKLM\\SOFTWARE\\Daredevil\\Lab = 1` or the `daredevil-lab` device tag). It\n  never targets the machine it runs on, and there is no `--force`.\n- It refuses techniques without a `revert.ps1`, and logs every decision to\n  `kingpin/audit.jsonl`. On the host, every emulate and revert script checks the lab\n  computer name and the registry marker again before it changes anything.\n- No real vulnerable drivers, EDR killers or WFP-API tools. BYOVD is emulated with a benign,\n  self-built test driver.\n- Lab scripts are checked by PSScriptAnalyzer and Pester tests that mock every\n  system-changing cmdlet.\n\n## Project layout\n\n```\nsrc/daredevil/   CLI, config, models, sources, senses, detections, correlate, radar, verdict, kingpin\ndetections/      DD-XXX-*/ detection content (YAML, KQL, Sigma, reference.py, README)\ndeploy/          Bicep: DCR, generated analytics rules, Radar v0 workbook\nweb/             Radar view (React, Vite, TypeScript strict, D3) + Playwright checks\nlab/             Hyper-V lab build, onboarding, Kingpin emulations, Pester tests\ntests/           unit + scenario tests, fixtures and their generator, live parity (opt-in)\ndocs/            architecture, detection catalog, threat model, demo script, ADRs, scorecards\n```\n\n## Documentation\n\n| Doc | What |\n|---|---|\n| [Architecture](docs/architecture.md) | Senses, data flow, the four forms of a detection, the Kingpin loop |\n| [Detection catalog](docs/detections.md) | All 13 detections, generated from the detection folders |\n| [Threat model](docs/threat-model.md) | How an attacker would evade Daredevil, and the risks Daredevil adds |\n| [Demo script](docs/demo.md) | The 3-minute interview walkthrough |\n| [Decisions](docs/decisions/README.md) | Architecture decision records |\n| [Build report](docs/BUILD_REPORT.md) | What was built, test numbers, and what is still lab-pending |\n| [Brand](docs/brand/BRAND.md) | The sonar identity, colour tokens and type |\n| [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) | How to help, how to report a vulnerability, and the safety posture |\n\n## Development\n\n```powershell\nuv sync; uv run pre-commit install\nuv run ruff check .; uv run ruff format --check .; uv run mypy src; uv run pytest\n\n# Radar view: lint, types, build, then Playwright (installs Chromium once)\nPush-Location web\nnpm.cmd run lint; npm.cmd run typecheck; npm.cmd run build\nnpx.cmd playwright install chromium; npx.cmd playwright test\nPop-Location\n\n# Project site (landing page + static demo, ADR 0013): export the data, build, smoke-test\nuv run daredevil export site\nPush-Location web\nnpm.cmd run build:site; npm.cmd run test:site\nPop-Location\n\n# PowerShell 7: static analysis, then the Pester tests (every system-changing cmdlet is\n# mocked; nothing under lab/ runs for real). Once: Install-Module PSScriptAnalyzer, Pester -Scope CurrentUser\npwsh -NoProfile -File ./lab/tools/Invoke-LabLint.ps1\npwsh -NoProfile -Command \"Invoke-Pester -Path ./lab/tests\"\n```\n\n## License\n\nApache-2.0. Copyright 2026 Daniel Guillaumont.\n",
       "readmeHash": "ba5a34eca6ceedf7"
-    },
-    {
-      "name": "portfolio",
-      "description": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
-      "url": "https://github.com/danielguillaumont/portfolio",
-      "homepage": null,
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2026-12-01T04:08:35Z",
-      "pushedAt": "2026-12-08T02:44:55Z",
-      "socialImage": null,
-      "branch": "main",
-      "topics": [],
-      "languages": [
-        {
-          "name": "Astro",
-          "color": "#ff5a03",
-          "share": 0.4552
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "share": 0.3704
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "share": 0.1067
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "share": 0.0677
-        }
-      ],
-      "release": null,
-      "commits": {
-        "total": 12,
-        "lastYear": 12,
-        "recent": [
-          {
-            "date": "2026-12-08T02:44:54Z",
-            "message": "chore(data): daily refresh 2026-12-08",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/9c5cf490f71b714d465c336cfab4dad7ec70cc7c"
-          },
-          {
-            "date": "2026-12-07T18:53:54Z",
-            "message": "chore(data): daily refresh 2026-12-07",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/cae76dd13ecf0ef37d08b99a6cd88a9663b0042b"
-          },
-          {
-            "date": "2026-12-07T18:35:16Z",
-            "message": "README: Claude enrichment is optional; no secrets needed for the dail…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/8acfdf05936abe9c590fe0c1798de56e68aeb67a"
-          },
-          {
-            "date": "2026-12-07T18:32:17Z",
-            "message": "Case studies and README-backed results for Daredevil, The Professor, …",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/9440c0addc6221031322d6842f9a351d8ac22ef2"
-          },
-          {
-            "date": "2026-12-07T18:22:43Z",
-            "message": "Refresh data (25 projects) and fall back to the README summary for ta…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/5e6178c0eccd22dcc659f86553596995ad46c8b9"
-          },
-          {
-            "date": "2026-12-01T05:26:56Z",
-            "message": "Rebrand as Cold Water: DG seal, fog/deep-water palette, depth chart hero",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/8769272a3093ac1e629df8631427fdec65134afd"
-          },
-          {
-            "date": "2026-12-01T04:54:17Z",
-            "message": "Rebuild as a lab-report portfolio: result figures, role pages, case s…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/a7dadd50ddd6ffcbd25f1d91ab1e6e8a5b1edff7"
-          },
-          {
-            "date": "2026-12-01T04:30:26Z",
-            "message": "README: build step now merges data",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/bf15e2de9cc99dae0d8a88dc8de120ea05f2c521"
-          },
-          {
-            "date": "2026-12-01T04:29:23Z",
-            "message": "Build: always merge profile/overrides into portfolio.json before buil…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/df8016335dee227952d695a6c3c63a1f07761242"
-          },
-          {
-            "date": "2026-12-01T04:27:15Z",
-            "message": "Profile: email, LinkedIn, Sheridan program and dates",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/771da272b4abf946e43f56f73c6be015502a3f38"
-          },
-          {
-            "date": "2026-12-01T04:09:20Z",
-            "message": "chore(data): daily refresh 2026-12-01",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/73caa7ef5b7867feee1f5381c3611721db222e49"
-          },
-          {
-            "date": "2026-12-01T04:08:27Z",
-            "message": "Full Spectrum portfolio: Astro site, GitHub/Claude data pipeline, Ren…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/bdfbdd51e816f871984d4bd7cac2c649a304ff23"
-          }
-        ]
-      },
-      "readme": "# Daniel Guillaumont: portfolio\n\nA self-updating portfolio with a **\"Cold Water\"** brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver's coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*\n\n- **Result figures.** Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).\n- **Role pages.** `/security`, `/software`, `/networking`, `/cloud`, `/ai`, `/data` re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.\n- **Case studies** (problem, approach, outcome, evidence) for every featured project, plus the full README.\n- **Low-maintenance content.** A GitHub Action re-syncs every public repo each morning, and new repos show up automatically with a tagline taken from their description or README. Case studies and result figures are written by hand in `content/overrides.json`. Claude enrichment can draft them automatically, but it is optional and off unless you add an API key (see [Optional: Claude enrichment](#optional-claude-enrichment)).\n- **⌘K / Ctrl+K search** over projects, role pages and contact actions.\n- **Depth chart** hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo's own commits.\n- Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, `public/seal.svg` for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.\n\n## How it works\n\n```\nGitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)\n                                    │\nClaude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (optional; skipped without ANTHROPIC_API_KEY)\n                                    │\ncontent/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)\n                                    │\n               scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render\n```\n\nPriority for every field is **`content/overrides.json` > Claude enrichment (if enabled) > README and keyword heuristics**. You always have the last word.\n\n## Run it locally\n\n```powershell\nnpm install\nnpm run refresh   # sync + enrich + data (enrich is skipped without an API key)\nnpm run dev       # http://localhost:4321\n```\n\n| Script | What it does |\n| --- | --- |\n| `npm run sync` | Pulls public, non-fork repos via `gh auth token` or `GITHUB_TOKEN` |\n| `npm run enrich` | Optional. With `ANTHROPIC_API_KEY` set, Claude drafts copy for new or changed repos (`-- --force` regenerates everything). Without it, does nothing |\n| `npm run data` | Merges everything into `data/portfolio.json` |\n| `npm run build` | Merges the data, renders the OG images, then builds the static site |\n\n## Customize\n\n- **`content/profile.json`**: name, role line and pitch, contact, availability, education, certifications, the language list, the About text, and each role page's `headline`/`pitch` under `roles`. If `email` or `linkedin` is empty, the site hides those buttons.\n- **`content/overrides.json`**: `hidden` repos, `featured` order for the home page (the first six become case-study rows), and per-project overrides (`title`, `tagline`, `summary`, `problem`, `approach`, `outcome`, `highlights`, `results`, `domains`, `skills`, `image`, `homepage`).\n- **`results`** entries look like `{ \"value\": \"#4\", \"label\": \"worst rank of 3 planted attacks\", \"baseline\": { \"value\": \"#260\", \"label\": \"AIDE 0.18.6\" }, \"bar\": { \"ours\": 4, \"base\": 260, \"better\": \"lower\" }, \"source\": \"Head-to-head on Ubuntu 24.04.5\" }`. `baseline` and `bar` are optional. The first result is the headline figure.\n- **Résumés**: drop `public/resume.pdf` in place and the buttons appear. For role-specific versions, add e.g. `\"security\": \"/resume-security.pdf\"` under `resumes`. Each role page links its own résumé and falls back to the default.\n\n## Deploy (Render + GitHub Actions)\n\n1. Push this folder to a new GitHub repo.\n2. In Render, choose **New → Blueprint**, pick the repo, and it reads `render.yaml`: a static site with security headers and auto-deploy on push.\n3. The **Refresh portfolio** workflow runs daily at 13:00 UTC. No secrets are required. It takes about a minute, well inside GitHub's free Actions minutes. If runs fail within seconds with a billing annotation, check the account's payment settings on GitHub; the code is not at fault.\n\nThe daily commit also keeps the repo active, so GitHub won't auto-disable the scheduled workflow.\n\n### Optional: Claude enrichment\n\nThe site does not need an Anthropic API key. Without one, the enrich step is skipped. New repos then get a tagline from their description or README, and case studies are written in `content/overrides.json`.\n\nTo have Claude draft copy automatically instead, set the GitHub repo secret `ANTHROPIC_API_KEY` (billed per use by Anthropic). Then run **Actions → Refresh portfolio → Run workflow** once with *force_enrich* on. Overrides still win over anything Claude writes.\n",
-      "readmeHash": "830ca1e58d7f80fc"
     },
     {
       "name": "exploit-atlas",
