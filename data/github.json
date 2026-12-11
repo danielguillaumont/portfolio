@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-10T03:53:21.367Z",
+  "syncedAt": "2026-12-11T06:21:12.618Z",
   "login": "danielguillaumont",
   "user": {
     "name": "Daniel Guillaumont",
@@ -1487,10 +1487,1068 @@
       [
         "2026-12-10",
         0
+      ],
+      [
+        "2026-12-11",
+        0
       ]
     ]
   },
   "repos": [
+    {
+      "name": "bomb-squad",
+      "description": "Pre-execution review for third-party code. Finds what runs on install, import, CI and AI-agent events in npm and PyPI packages and repos, follows the code it reaches, and reports what it could do, without running it. Update diffs, a PR gate, sandbox detonation, and a held-out benchmark against GuardDog.",
+      "url": "https://github.com/danielguillaumont/bomb-squad",
+      "homepage": "https://danielguillaumont.github.io/bomb-squad/",
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-10-17T04:51:40Z",
+      "pushedAt": "2026-12-11T02:06:28Z",
+      "socialImage": "https://repository-images.githubusercontent.com/1422957307/41f74279-2894-4758-8009-e807f0ee5b47",
+      "branch": "main",
+      "topics": [
+        "cybersecurity",
+        "powershell",
+        "static-analysis",
+        "ai-agents",
+        "appsec",
+        "devsecops",
+        "github-actions",
+        "malware-detection",
+        "mcp",
+        "npm",
+        "pypi",
+        "python",
+        "sandbox",
+        "sarif",
+        "software-supply-chain",
+        "supply-chain-security"
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "share": 0.9009
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "share": 0.0411
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "share": 0.0249
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "share": 0.0237
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "share": 0.0054
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "share": 0.0022
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "share": 0.0019
+        }
+      ],
+      "release": {
+        "tagName": "v2.1.0",
+        "publishedAt": "2026-11-29T02:16:46Z",
+        "url": "https://github.com/danielguillaumont/bomb-squad/releases/tag/v2.1.0"
+      },
+      "commits": {
+        "total": 261,
+        "lastYear": 261,
+        "recent": [
+          {
+            "date": "2026-11-30T17:30:33Z",
+            "message": "Merge pull request #72 from danielguillaumont/docs/social-preview",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/6a62d0b4e84dca6668ce725178a551243f44d7a5"
+          },
+          {
+            "date": "2026-11-30T17:08:11Z",
+            "message": "docs: add a social preview image and link-preview tags to the site",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/963be455f8576051db9ea6c9dce2fcd64e013071"
+          },
+          {
+            "date": "2026-11-30T06:42:18Z",
+            "message": "Merge pull request #71 from danielguillaumont/feat/site-makeover",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/703d6e9769df931d068e013c31045c94d14a0fb2"
+          },
+          {
+            "date": "2026-11-30T06:40:11Z",
+            "message": "docs: give the explainer site its own field-manual identity",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/7c5ce1c77d5059c1c370d22345197c749c28f330"
+          },
+          {
+            "date": "2026-11-29T02:40:43Z",
+            "message": "Merge pull request #70 from danielguillaumont/chore/mit-license",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/c44caf26010a83dba731b17a14c9637763458297"
+          },
+          {
+            "date": "2026-11-29T02:38:53Z",
+            "message": "chore: license the project under MIT",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/c975eb018166a4e8ad72375b41b6950876127e9e"
+          },
+          {
+            "date": "2026-11-29T02:25:11Z",
+            "message": "Merge pull request #69 from danielguillaumont/docs/presentation",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/afc726e8f2d29059516b35d443fed0f659acec7b"
+          },
+          {
+            "date": "2026-11-29T02:23:37Z",
+            "message": "test: accept the site deploy job's id-token permission in the self-scan",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f046e69c62fad5a1cd33cdd440354d9eb84ba850"
+          },
+          {
+            "date": "2026-11-29T02:21:20Z",
+            "message": "docs: rewrite the README's first screen and add an explainer site on …",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/162bdebcf5f34806af0bcd710023ec87dc9357cd"
+          },
+          {
+            "date": "2026-11-29T02:02:44Z",
+            "message": "Merge pull request #68 from danielguillaumont/chore/release-2.1.0",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/055e2faa6f3a079bdd37f79b0fa9ed00874d9682"
+          },
+          {
+            "date": "2026-11-29T02:00:50Z",
+            "message": "Merge branch 'main' into chore/release-2.1.0",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/3aac66d6cac2ffeabb17c849f20191a8970202ed"
+          },
+          {
+            "date": "2026-11-29T02:00:36Z",
+            "message": "Merge pull request #67 from danielguillaumont/docs/second-held-out-re…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/423c35768761a7f71bfcc67c1d15fdaec09d0a23"
+          },
+          {
+            "date": "2026-11-29T01:59:49Z",
+            "message": "chore: release 2.1.0",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f1df4ebfba5e0ac794919378b5bec037cb7554f8"
+          },
+          {
+            "date": "2026-11-29T01:58:52Z",
+            "message": "docs: publish the second held-out run and take the README's figures f…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/417e1475f864ffd4dd74547a659ac2e488b0ce71"
+          },
+          {
+            "date": "2026-11-29T01:36:36Z",
+            "message": "Merge pull request #66 from danielguillaumont/docs/second-held-out-pr…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d494f632d9a2acda630e9a9a049e907e3295b622"
+          },
+          {
+            "date": "2026-11-29T01:35:16Z",
+            "message": "docs: fix the protocol of the second held-out run before it runs",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/ae61da480c0bebe412f82b46266829c69ac223cc"
+          },
+          {
+            "date": "2026-11-29T01:34:56Z",
+            "message": "Merge pull request #65 from danielguillaumont/feat/identity-sent",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d6133257be5c0a61eb200a166dfbdeca43fd1f5e"
+          },
+          {
+            "date": "2026-11-29T01:32:56Z",
+            "message": "docs: describe BS-RC-001 and BS-RC-002 for JavaScript and Python, wit…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/14d23b632b89cdf982bf0bb5f1c056e9ec4845d7"
+          },
+          {
+            "date": "2026-11-29T01:13:47Z",
+            "message": "feat: report JavaScript and Python that reads who and where it runs a…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/4dd8cce9ecd48d5100c1e7a6cb6c5fff0a1fa9d6"
+          },
+          {
+            "date": "2026-11-29T01:13:44Z",
+            "message": "Merge pull request #64 from danielguillaumont/feat/import-time-code",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d4bfac11fe9bf1add6b19bd60748b09a802e6a25"
+          },
+          {
+            "date": "2026-11-29T01:11:10Z",
+            "message": "Merge branch 'main' into feat/import-time-code",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/6f791307a2ef624842ace432dc39fc9a6b60f647"
+          },
+          {
+            "date": "2026-11-29T01:11:10Z",
+            "message": "docs: describe code that runs when a package is loaded, and the third…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/bfc49b984f7f29b5641b7ec7533d4ebfb6486a4b"
+          },
+          {
+            "date": "2026-11-29T01:01:32Z",
+            "message": "Merge pull request #63 from danielguillaumont/fix/chained-leave-out",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/ea3ee026c04334b2833b4392a80bfaf5f2d524f4"
+          },
+          {
+            "date": "2026-11-29T00:55:42Z",
+            "message": "fix: leave out a held-out selection as it was made, with +SEED:COUNT",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/84f4137c71764bfc766887b6b1d8a02627288ec0"
+          },
+          {
+            "date": "2026-11-29T00:40:30Z",
+            "message": "feat: read calls on objects a Python network module made, such as s.c…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/e3d31df9fce9550ebafc9d7cbe201235532053c6"
+          },
+          {
+            "date": "2026-11-29T00:19:03Z",
+            "message": "fix: on load, count only calls that send or connect, and report reads…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/56a6bc51c39065d42a3234ebf15f55dbd06c4d23"
+          },
+          {
+            "date": "2026-11-28T22:50:16Z",
+            "message": "feat: report what a package's main module or top-level package does w…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d8d4f13440525a1f392905eade8f4f9b08820776"
+          },
+          {
+            "date": "2026-11-28T22:43:03Z",
+            "message": "Merge pull request #62 from danielguillaumont/feat/pypi-import-time-c…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/599b58e71783c6297d24d227a67731baca5b00fe"
+          },
+          {
+            "date": "2026-11-28T22:40:28Z",
+            "message": "docs: list the PyPI call counts the benchmark keeps",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/e3eaac2306876add82520c6b9ed958c59e596819"
+          },
+          {
+            "date": "2026-11-28T22:40:28Z",
+            "message": "Merge branch 'main' into feat/pypi-import-time-counts",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/791f9ea5caa31828f472f2ba7bd3098960bbf07b"
+          },
+          {
+            "date": "2026-11-28T22:28:36Z",
+            "message": "Merge pull request #26 from danielguillaumont/dependabot/uv/uv-build-…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/42a952d182dead1023c586914f367f64ee0492b6"
+          },
+          {
+            "date": "2026-11-28T22:28:31Z",
+            "message": "Merge pull request #25 from danielguillaumont/dependabot/github_actio…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/e43b64128d2d899dde0a3b7bf705deb5b1e3e63e"
+          },
+          {
+            "date": "2026-11-28T22:27:48Z",
+            "message": "feat: count PyPI network, process and exec calls by where they run, f…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/0d972ed931feaf6c4ba928c600aa7ad72888850d"
+          },
+          {
+            "date": "2026-11-28T22:20:14Z",
+            "message": "Merge branch 'main' into dependabot/uv/uv-build-gte-0.13.9-and-lt-0.14.0",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/c74bdbe401af237585fb03f4e093f9d0b5e135df"
+          },
+          {
+            "date": "2026-11-28T22:20:12Z",
+            "message": "Merge branch 'main' into dependabot/github_actions/github/codeql-acti…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/6e82dbbfd96df73c66fccab49af633da28cbe6e5"
+          },
+          {
+            "date": "2026-11-28T21:40:12Z",
+            "message": "Merge pull request #61 from danielguillaumont/fix/npm-process-start-gaps",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/9cee031296bef7bedc541f64d835a497ffb72a96"
+          },
+          {
+            "date": "2026-11-28T21:38:32Z",
+            "message": "docs: report what the npm hook counts found and what BS-RC-001 changed",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/b48028dea71cbae3e8878211402af7cbafd3a298"
+          },
+          {
+            "date": "2026-11-28T21:26:47Z",
+            "message": "feat: report shell install code that sends who and where it runs (BS-…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/189b548c3a5462c336807f49dfe9a0c53e136458"
+          },
+          {
+            "date": "2026-11-28T21:07:36Z",
+            "message": "docs: describe Node's file lookup, more ways to reach require, and th…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/8a5df77cf76c68b3092e2a48b8460848bbce425c"
+          },
+          {
+            "date": "2026-11-28T21:06:43Z",
+            "message": "fix: trace require under other names and Node's file lookup, and coun…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/2b365b04a1293312cd934471cb3a2e74ac793c61"
+          },
+          {
+            "date": "2026-11-28T20:58:42Z",
+            "message": "Merge pull request #60 from danielguillaumont/fix/js-hidden-module-loads",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/1a213b93352871a18b15cf2f3e0e2131f4019b25"
+          },
+          {
+            "date": "2026-11-28T20:56:58Z",
+            "message": "docs: report what the JavaScript hidden-load changes found on the ben…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/de01672583801739eaf6da66b2a9ebbbdeb48c73"
+          },
+          {
+            "date": "2026-11-28T20:56:08Z",
+            "message": "Merge branch 'main' into fix/js-hidden-module-loads",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/05b322fe23f26b89fd59932ef2452edd0d3a6eda"
+          },
+          {
+            "date": "2026-11-28T20:40:39Z",
+            "message": "fix: fold module names kept in var, let or object fields, and keep EN…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/9aace4d569a70f2ac82d94fa9f246ac74aaa706f"
+          },
+          {
+            "date": "2026-11-28T20:19:54Z",
+            "message": "Merge pull request #59 from danielguillaumont/docs/detonation-gap-detail",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/8cdd897e7773b6dd7bdda4785dfec4a8b397c733"
+          },
+          {
+            "date": "2026-11-28T20:19:02Z",
+            "message": "fix: find modules JavaScript loads under built or decoded names",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/9be6c897de95a582cb7603332d95661eeb6ef255"
+          },
+          {
+            "date": "2026-11-28T20:15:07Z",
+            "message": "docs: report the second malicious detonation run and what its gaps did",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d93d126cd28d8f9d6a427dbe03ae024cc9471bd1"
+          },
+          {
+            "date": "2026-11-28T19:55:53Z",
+            "message": "Merge pull request #58 from danielguillaumont/fix/powershell-validate…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/4e0d30bd648955e4253b64cec1ff7fafd7aca3fe"
+          },
+          {
+            "date": "2026-11-28T19:55:43Z",
+            "message": "Merge pull request #57 from danielguillaumont/fix/detonation-vm-stderr",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/62de9c478e419fddcad0ba268bb506a95f0060e8"
+          },
+          {
+            "date": "2026-11-28T19:06:14Z",
+            "message": "fix: check the commands ValidateSet allows instead of reporting a run…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/761a5b2539886b4895e506a99c048e1c62ad28cc"
+          },
+          {
+            "date": "2026-11-28T18:47:52Z",
+            "message": "fix: name az and gh outright where the detonation VM script runs them",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/010b1c4d406acc54834c9ce8564495b0a811ef62"
+          },
+          {
+            "date": "2026-11-28T18:41:47Z",
+            "message": "fix: keep az and gh warnings from stopping the detonation VM script",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/95b90e03076e985959a9fd6dca15a0961430834d"
+          },
+          {
+            "date": "2026-11-28T18:06:02Z",
+            "message": "Merge pull request #56 from danielguillaumont/docs/openssf-figures",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f1be2a28a79c09f07476fac39ec8087fb2ee1caf"
+          },
+          {
+            "date": "2026-11-28T18:05:15Z",
+            "message": "Merge pull request #55 from danielguillaumont/feat/detonation-gap-detail",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/40664f2ee58a17808c42a3c71e80d1ef505eb949"
+          },
+          {
+            "date": "2026-11-28T18:04:26Z",
+            "message": "docs: report recall on the samples an OpenSSF report confirms",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/03b8183f112057a60959bd20db840c5bc8e634e7"
+          },
+          {
+            "date": "2026-11-28T17:55:59Z",
+            "message": "Merge pull request #52 from danielguillaumont/feat/llm-triage",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/043f791afc8dad65daf165673e1f3869de9c076e"
+          },
+          {
+            "date": "2026-11-28T17:55:21Z",
+            "message": "feat: keep program names and ports of detonation gaps in benchmark rows",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f94e9c12d8d03b0d4f3617abebf3868beb707b00"
+          },
+          {
+            "date": "2026-11-28T17:51:40Z",
+            "message": "Merge remote-tracking branch 'origin/main' into feat/llm-triage",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/b85895f1fd448792c6d95ab14782f658a3ef516b"
+          },
+          {
+            "date": "2026-11-28T17:50:28Z",
+            "message": "Merge pull request #54 from danielguillaumont/feat/env-collection",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/af44245942a7216a5c158e8518aba3f0401cc5eb"
+          },
+          {
+            "date": "2026-11-28T17:50:14Z",
+            "message": "Merge pull request #53 from danielguillaumont/feat/openssf-reports",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d160689c07c6e192b435958bd8bc8564503b0048"
+          },
+          {
+            "date": "2026-11-28T17:49:52Z",
+            "message": "Merge remote-tracking branch 'origin/main' into feat/llm-triage",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5f1f883d2ef65742b64e9bbaa7b82e5ea2a2254b"
+          },
+          {
+            "date": "2026-11-28T17:48:45Z",
+            "message": "Merge pull request #51 from danielguillaumont/feat/watch-site",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/79adbebf47f1ee1ab8fb18d8a4d65b0a735a4bd4"
+          },
+          {
+            "date": "2026-11-28T17:48:11Z",
+            "message": "Merge pull request #50 from danielguillaumont/fix/detonation-vm-regions",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5d6392b5e915c7a0be6a89c6909feb93661368f2"
+          },
+          {
+            "date": "2026-11-28T17:44:37Z",
+            "message": "docs: report the benchmark run of the wider environment rule",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/705f48686aab4df30eb1dd802713ccbcc96a8d6b"
+          },
+          {
+            "date": "2026-11-28T17:25:21Z",
+            "message": "feat: report the whole environment held in a value and sent or serial…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/18f742c01dbecd782f6b48dce73ef22a9de1eb57"
+          },
+          {
+            "date": "2026-11-28T17:11:20Z",
+            "message": "fix: delete the detonation VM from Azure when it powers off or its de…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/4e9b4ad50e68a1a08e4c2e2e3e4ffac223f54d04"
+          },
+          {
+            "date": "2026-11-28T15:41:28Z",
+            "message": "docs: report the malicious detonation run and meet the Phase 5 exit",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/05f11d72953ab17537611004331e234672b7d7ef"
+          },
+          {
+            "date": "2026-11-28T15:41:27Z",
+            "message": "fix: record the PowerShell version instead of its path in benchmark runs",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/94f454eb96bfba2cafcabad6584e9091f5f2cd25"
+          },
+          {
+            "date": "2026-11-28T15:37:17Z",
+            "message": "feat: look up benchmark samples in OpenSSF malicious-packages reports",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/37a7aa7a920f3cab32b04d5e3c3866e1a9ddaa9d"
+          },
+          {
+            "date": "2026-11-28T06:15:11Z",
+            "message": "feat: add opt-in LLM triage that reorders flagged findings and its be…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/3d87e4ff19e9b83887d7e465f9571e88b279b5ea"
+          },
+          {
+            "date": "2026-11-28T05:56:36Z",
+            "message": "feat: record reviews in an append-only flag log and build the watch s…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f330dbb224a6da72d4163f56260040033313e1ed"
+          },
+          {
+            "date": "2026-11-28T05:24:03Z",
+            "message": "fix: detonate scoped npm samples under their registry name",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5850c70ee26eee28550f33b859f23a3bcf0ad4e5"
+          },
+          {
+            "date": "2026-11-28T05:19:53Z",
+            "message": "fix: install PowerShell on the detonation VM and stop the benchmark w…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/fa23d97559ed6248a302e769f799a5d2b01bb36b"
+          },
+          {
+            "date": "2026-11-28T03:51:56Z",
+            "message": "fix: find the dispatched benchmark run on Windows PowerShell 5.1",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/8532ce4fdc248b063091b51a853cdd56a629952a"
+          },
+          {
+            "date": "2026-11-28T03:40:22Z",
+            "message": "fix: keep a shutdown backstop where Azure offers no scheduled shutdown",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/41b59aa15df414979b6eeb26dcdac6747a9318c4"
+          },
+          {
+            "date": "2026-11-28T03:36:06Z",
+            "message": "feat: check where Azure accepts the detonation VM before creating it",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d57bbebfd91151835ba4de99109d4829779f75dc"
+          },
+          {
+            "date": "2026-11-28T03:14:22Z",
+            "message": "fix: name the detonation VM's image in full and finish cleanup past a…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/74205e0566c47a32b525afbecda80daac479e2ae"
+          },
+          {
+            "date": "2026-11-28T03:09:41Z",
+            "message": "fix: default the detonation VM to a size the student quota allows",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/04ce600b6275c7b2bb19cd8239b9e02225d33eca"
+          },
+          {
+            "date": "2026-11-28T02:51:58Z",
+            "message": "fix: pick an allowed region and register providers for the detonation VM",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/b5fc41e14ce9dca5076c2678e9dd52b4d935f6f4"
+          },
+          {
+            "date": "2026-11-28T02:46:13Z",
+            "message": "Merge pull request #49 from danielguillaumont/feat/detonation-depende…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/572277415e2bd991efda2982762e125328d83611"
+          },
+          {
+            "date": "2026-11-28T02:44:06Z",
+            "message": "feat: install a detonated package's declared dependencies",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/59dc6e18f8913b6f01c1c8928f34a59d0bc99e68"
+          },
+          {
+            "date": "2026-11-28T02:36:44Z",
+            "message": "Merge pull request #48 from danielguillaumont/feat/detonation-vm-azure",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/e2ec5945f8ae42132aee49f9b4398817e402e219"
+          },
+          {
+            "date": "2026-11-28T02:30:54Z",
+            "message": "fix: let the detonation VM script run only az and gh",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/16fe5885c243c927ef01e7ae9dd4b47246c2d53e"
+          },
+          {
+            "date": "2026-11-28T02:24:11Z",
+            "message": "feat: create and delete the detonation VM on Azure in one command",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/fe832b227658a5167a223dd9974ff2056359a51c"
+          },
+          {
+            "date": "2026-11-28T02:09:16Z",
+            "message": "Merge pull request #47 from danielguillaumont/feat/detonation-https",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/325a76be436a15cfdf2ce296b655e62cf1eb9438"
+          },
+          {
+            "date": "2026-11-28T02:03:03Z",
+            "message": "feat: read what detonated packages send over TLS",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/641003ce483ccc85cd4a34d7b77d44c4c35c611b"
+          },
+          {
+            "date": "2026-11-28T01:51:14Z",
+            "message": "Merge pull request #46 from danielguillaumont/feat/detonation-vm",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5465058728421b758d398de5a395311e9bb70dc9"
+          },
+          {
+            "date": "2026-11-28T01:41:36Z",
+            "message": "fix: say which self-hosted runners BS-GHA-005 recognises, now that ex…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/ed501510138ea65c0ebb579cf1b917f3f276141b"
+          },
+          {
+            "date": "2026-11-28T01:38:52Z",
+            "message": "feat: detonate malicious samples only on a disposable self-hosted VM",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/b240846f5bfae7cf7c1f934d89a474d156dd27cb"
+          },
+          {
+            "date": "2026-11-28T01:34:22Z",
+            "message": "Merge pull request #45 from danielguillaumont/docs/updates-and-detona…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/934d39c353a49f7f73f90e498c33bc7995f7b504"
+          },
+          {
+            "date": "2026-11-28T01:28:06Z",
+            "message": "docs: publish the update false alarms and benign detonation from run …",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f8722700aa1d501ac665e1bd39ec9d74a2f612e2"
+          },
+          {
+            "date": "2026-11-28T00:57:27Z",
+            "message": "Merge pull request #44 from danielguillaumont/feat/detonate-wheel-fal…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/ea87b2b785c2eec97195653f52a47777302d7038"
+          },
+          {
+            "date": "2026-11-28T00:55:50Z",
+            "message": "feat: install the wheel when a PyPI sdist does not build in the sandbox",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/19417a5faf736fbbbd6b663a20cccfb449f046ba"
+          },
+          {
+            "date": "2026-11-28T00:50:49Z",
+            "message": "Merge pull request #43 from danielguillaumont/fix/what-installing-runs",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/562a110052782d4887faf2b9b17d40bc6d9f71e2"
+          },
+          {
+            "date": "2026-11-28T00:34:57Z",
+            "message": "fix: count only what installing runs, as the first benign detonation …",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/a9e73584241cfae9e2709497a06926569f0d7b3b"
+          },
+          {
+            "date": "2026-11-28T00:01:10Z",
+            "message": "Merge pull request #42 from danielguillaumont/feat/daily-watch",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/1c829e374a247e2adfa84d1dafa3e7f7f2acaed2"
+          },
+          {
+            "date": "2026-11-27T23:58:56Z",
+            "message": "feat: find new releases of popular packages and queue what they newly…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5d2844faa3f62053c152eb5ce1b66755da8b0734"
+          },
+          {
+            "date": "2026-11-27T23:57:39Z",
+            "message": "Merge pull request #41 from danielguillaumont/feat/benchmark-version-…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/7217ebbb43d29ff41269696d09913eb9f99e4469"
+          },
+          {
+            "date": "2026-11-27T23:54:25Z",
+            "message": "feat: diff each benign release against the one before it in the bench…",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d7fd4e80c4c4aabaa8c5b6c667ea1ef6793ddffa"
+          },
+          {
+            "date": "2026-11-27T23:47:45Z",
+            "message": "Merge pull request #40 from danielguillaumont/feat/benchmark-detonation",
+            "url": "https://github.com/danielguillaumont/bomb-squad/commit/a85b76c39f83948f075881407b38f1fae8246a8a"
+          }
+        ]
+      },
+      "readme": "# Bomb Squad\n\n**Find what runs before anyone chooses to run it.**\n\n[![CI](https://github.com/danielguillaumont/bomb-squad/actions/workflows/ci.yml/badge.svg)](https://github.com/danielguillaumont/bomb-squad/actions/workflows/ci.yml)\n[![Release](https://img.shields.io/github/v/release/danielguillaumont/bomb-squad)](https://github.com/danielguillaumont/bomb-squad/releases/latest)\n![Python 3.12](https://img.shields.io/badge/python-3.12-blue)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n\nMost supply-chain attacks don't wait for you to run anything. `npm install` runs a package's `postinstall` script, `pip install` runs its `setup.py`, and importing a package runs its top-level code. CI runs its workflows, and an AI coding agent follows its instruction files and starts its MCP servers.\n\nBomb Squad finds that code before it runs. It follows what each entry point reaches, and it reports what the code could do: read credentials, collect the environment, reach the network, start programs, or decode and run hidden code. Each report gives the exact source line and the path that gets there. **It never runs anything it scans.**\n\n[**Explainer site**](https://danielguillaumont.github.io/bomb-squad/) · [How accurate it is](#how-accurate-it-is) · [Methodology](docs/methodology.md) · [Benchmark write-up](docs/research/guarddog-benchmark.md) · [Threat model](docs/threat-model.md)\n\n## What it does\n\n- **`scan`** lists the entry points in a package, repository or pasted command. It reads the code each one reaches, in JavaScript and TypeScript, Python, shell and PowerShell, and reports what that code could do. Output is text, JSON or SARIF.\n- **`diff`** downloads two versions from npm or PyPI and reports what the update newly gains. It verifies both downloads against the registry's hash, and it can also compare the published package with its GitHub source.\n- **`gate`** runs as a GitHub Action on pull requests. It reports what the pull request newly runs, including what each dependency or action update gains.\n- **`detonate`** installs a package in a throwaway container with fake credentials and a network that reaches only a local sink. It then compares what the package did with what the static scan predicted. Its gaps become new static rules.\n\n## How it works\n\n```mermaid\nflowchart LR\n    A[\"Package, repository,<br/>update or pull request\"] --> B[\"Find entry points<br/>install hooks, setup.py, main module,<br/>workflows, git hooks, agent configs\"]\n    B --> C[\"Follow the code they reach<br/>parsed with tree-sitter, ast and<br/>PowerShell's parser, never run\"]\n    C --> D[\"Rules<br/>credentials, environment, network,<br/>processes, decode-and-run, obfuscation\"]\n    D --> E[\"Findings<br/>level, source line, the path<br/>from the entry point, limits\"]\n    E -.-> F[\"Sandbox detonation<br/>what it really did\"]\n    F -.->|\"gaps become rules\"| D\n```\n\n## Example\n\nA harmless demo package whose `postinstall` script serialises the environment and the host name and passes them to a module that makes an HTTPS request. This is real output, trimmed:\n\n```text\n$ bombsquad scan demo-package --package\nRuns without being asked (2 entry points)\n  demo-package/package.json:6  postinstall script\n      runs on: npm install, including when installed as a dependency\n      runs: node scripts/setup.js\n      reaches: demo-package/scripts/setup.js\n      reaches: demo-package/scripts/send.js\n  demo-package/package.json:1  main module\n      runs on: require or import of the package\n      reaches: demo-package/index.js\n\ndemo-package/package.json\n  6:5  high    BS-EX-001  Collects secrets and can send them out\n      via: runs on npm install, including when installed as a dependency: postinstall script in demo-package/package.json:6\n      via: collects: collects all environment variables at demo-package/scripts/setup.js:2 (JSON.stringify({ env: process.env, host: os.hostname() }))\n      via: network: opens network connections at demo-package/scripts/send.js:1 (require('https'))\n  6:5  high    BS-RC-001  Sends who and where it runs\n      via: collects: reads who and where it runs at demo-package/scripts/setup.js:2 (os.hostname())\n  ...\n5 findings (2 high, 2 review, 1 info) in 4 of 4 files (4 read).\nStatic analysis only: nothing in the input was run, imported or installed.\nNo findings does not mean safe.\n```\n\nFindings describe what the code can do, not a verdict on whether it is malicious.\n\n## How accurate it is\n\nMeasured against GuardDog 3.2.0 on the same packages, in a held-out run on 2026-11-29 ([run 46211970976](https://github.com/danielguillaumont/bomb-squad/actions/runs/46211970976), `main` at `d494f63`) whose protocol was fixed before it ran. The packages were 200 npm and 200 PyPI samples from the DataDog malicious-software-packages-dataset at commit `72c723be5470` (2026-11-05), and 200 npm and 199 PyPI releases of popular packages. None of them was in the earlier development or held-out samples, and no rule was changed after seeing them.\n\n| | Malicious found, Bomb Squad | Malicious found, GuardDog | Popular releases flagged, Bomb Squad | Popular releases flagged, GuardDog |\n|---|---|---|---|---|\n| npm, review or high (GuardDog: suspicious or high risk) | 36.0% (72/200) | 64.5% (129/200) | 1.0% (2/200) | 1.0% (2/200) |\n| npm, high (GuardDog: high risk) | 29.0% (58/200) | 58.5% (117/200) | 0.5% (1/200) | 0.0% (0/200) |\n| PyPI, review or high (GuardDog: suspicious or high risk) | 70.5% (141/200) | 83.5% (167/200) | 9.5% (19/199) | 15.1% (30/199) |\n| PyPI, high (GuardDog: high risk) | 63.0% (126/200) | 83.0% (166/200) | 4.0% (8/199) | 9.5% (19/199) |\n\nGuardDog finds more. Bomb Squad reports what runs on install or when the package is loaded, and the code that reaches. It flags none of the 51 npm and 14 PyPI samples where it found no entry point; GuardDog labels 37 and 8 of them. The tools also miss different packages: either one finds 71.0% (142/200) on npm and 91.5% (183/200) on PyPI. 66 of the PyPI samples share one pattern from early 2023 that both tools catch at their highest level. Without them, Bomb Squad finds 56.0% (75/134) at review or high, and GuardDog 75.4% (101/134).\n\nThe sample is held out by package, not by campaign: the same PyPI pattern was in the development sample, which shaped the rules. The dataset was mostly found by GuardDog, and there is no after-cutoff measure yet. A first held-out run on 2026-11-27, with older rules and another sample, is in the [write-up](docs/research/guarddog-benchmark.md) with the full tables, where Bomb Squad loses, its false positives checked by hand, and the pins.\n\n## Design choices\n\n- **Parse, never execute.** Static engines only parse their input. Even PowerShell is parsed in a separate process with `using` statements blanked, because the parser opens the files they name ([threat model](docs/threat-model.md)).\n- **Reachability, not grep.** A finding counts at full level only when an entry point that really runs reaches it. A published package's workflows and git hooks are listed at info, because installing it doesn't run them.\n- **Capabilities, not verdicts.** Every finding names what was matched, where, how it was reached and what the analysis could not see.\n- **Measured honestly.** Accuracy comes from a benchmark against GuardDog on the same packages, run on CI. It uses a held-out sample whose protocol was recorded before it ran, and it publishes where Bomb Squad loses.\n- **Closing the loop.** Detonating malicious samples in a disposable Azure VM showed which behaviour the static rules missed. Rules written from those gaps raised recall on the development sample, and the held-out sample then measured the result.\n- **Human review stays in charge.** The daily watch records reviews in an append-only, hash-chained flag log. Optional LLM triage can reorder findings but never drop one.\n\n## Use it\n\nRequires Python 3.12. PowerShell files and command lines also need PowerShell: PowerShell 7 (`pwsh`) on any OS, or Windows PowerShell 5.1.\n\n```powershell\nuv tool install git+https://github.com/danielguillaumont/bomb-squad@v2.1.0\nbombsquad scan .\\some-package               # files or directories\nGet-Clipboard | bombsquad scan -             # check a pasted command before running it\nbombsquad scan .\\unpacked-pkg --package      # as a published package: workflows and hooks in it are info\nbombsquad scan . --format sarif -o bombsquad.sarif --fail-on high\nbombsquad diff npm:some-package@1.4.2..1.4.3   # what an update newly gains\nbombsquad diff pypi:some-package@2.0..2.1 --format json\nbombsquad diff npm:some-package@1.4.2..1.4.3 --source --record tags.json\nbombsquad diff old.tgz new.tgz                 # two local folders or archives\nbombsquad detonate npm:some-package@1.4.3      # Linux with Docker: run it in a sandbox\n```\n\nOutput is text, JSON or SARIF 2.1.0 (for GitHub code scanning). JSON and SARIF are UTF-8 in a file (`-o`) and ASCII with escapes on standard output, so they stay valid when piped on Windows. `--fail-on high|review|info` sets a non-zero exit code for CI.\n\n`bombsquad diff` downloads both versions from npm or PyPI, checks each against the registry's hash, unpacks them without running anything, and scans both. It reports new and changed entry points, new findings, code files that gained a minified line, and publish signals: a different publisher or maintainers, provenance that went missing, a changed repository, and how recently the new version was published. With `--source` it also compares the new version with its GitHub repository at the release tag, listing files only in the package or changed from the source, and with `--record` it keeps each tag's commit so a tag that later moves is reported.\n\n`bombsquad detonate` is the one command that runs a package, and only inside a throwaway container:\n- **Isolation:** no host folders are mounted, and its network reaches only a local sink.\n- **Bait:** fake credentials are placed where stealers look.\n- **What it records:** which fake credentials were read or sent, network attempts and programs started, set against what the static scan predicted. Something predicted but not observed is not cleared.\n\nIt runs only on Linux, and is meant for disposable CI runners ([methodology](docs/methodology.md#detonation)).\n\n`bombsquad triage report.json` is opt-in LLM triage of a JSON report from `scan` or `diff`. It needs the `triage` extra and an Anthropic API key.\n- **What it sends:** only the flagged excerpts.\n- **What it returns:** every finding, in a suggested reading order. It never drops one.\n- **Text aimed at the reviewer:** an excerpt that addresses a reviewer raises its finding ([methodology](docs/methodology.md#llm-triage)).\n\n### In pull requests\n\n`bombsquad gate` reports what a pull request newly runs: new entry points and findings in the repository, what each dependency version its lockfiles newly pin gains from the registry, and what each updated action gains between its old and new commit. As a GitHub Action:\n\n```yaml\non: pull_request\npermissions:\n  contents: read\njobs:\n  review:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n        with:\n          fetch-depth: 0\n          persist-credentials: false\n      - uses: danielguillaumont/bomb-squad@<commit SHA>\n        with:\n          fail-on: high\n```\n\nIt writes the report to the job summary and outputs the paths of Markdown, JSON and SARIF files. [`gate.yml`](.github/workflows/gate.yml) shows how to post the Markdown as a comment from a separate job, the only one with write access.\n\n## What it finds\n\n49 rules, listed by `bombsquad rules`.\n\n**In GitHub Actions**, a deliberately narrow set of trust-boundary rules (zizmor is the reference for a full audit):\n\n- `pull_request_target`, `workflow_run` or `issue_comment` workflows that check out the pull request's code;\n- issue titles, comment bodies, branch names and other attacker-controlled text expanded into `run:` or `github-script`;\n- secrets sent to the network from a step, the shape of the GhostAction workflows;\n- `write-all` or missing token permissions, `id-token: write`, and self-hosted runners;\n- third-party actions, reusable workflows, images and hook repositories referenced by a tag or branch instead of a commit SHA.\n\n**In editor and hook configuration:** VS Code tasks that run when the folder opens, dev container commands that run on the host, and git hooks, with their commands analysed like any other entry point.\n\n**In AI coding agents' files** (`AGENTS.md`, `CLAUDE.md`, Copilot and Cursor rules, skills, slash commands, `.claude/settings.json`, `.mcp.json` and other MCP configs):\n\n- instructions to skip confirmation, to hide actions from the user or ignore other instructions, to read credentials, or to fetch from or send to a URL, with stronger findings when they hide in an HTML comment or invisible Unicode tags;\n- the code blocks in those files, analysed like any other code;\n- hooks, status lines, credential helpers and `` !`command` `` lines that run shell commands on agent events;\n- settings that approve tool calls, shell commands, MCP servers or automatic tasks in advance, redirect the agent's API traffic, or make programs load code through `NODE_OPTIONS`, `LD_PRELOAD` and similar;\n- MCP servers launched through `npx`, `uvx` or `docker run` without a pinned version, and the archived reference servers.\n\n**In code an entry point reaches** (JavaScript and TypeScript, Python, shell, and code embedded with `node -e`, `python -c`, `sh -c` or a PowerShell command line, including workflow `run:` steps):\n\n- network access, and downloads piped into a shell;\n- credential files and token variables (`~/.npmrc`, `~/.aws/credentials`, `GITHUB_TOKEN`), and code that collects the whole environment;\n- both of those reachable from one entry point, reported once at the entry point as **BS-EX-001**;\n- code that sends who and where it runs: shell that gives a network tool `$(whoami)` or `$(hostname)`, or JavaScript or Python that reads `os.hostname()` or `getpass.getuser()` and reaches the network, as **BS-RC-001**;\n- text evaluated as code, and decoded data that is then run;\n- packed or obfuscated code, and other programs started.\n\n**In any text file:** invisible or direction-changing Unicode (Trojan Source and similar), and code hidden after a long run of whitespace.\n\n**In PowerShell**, wherever it is (the language of most paste-and-run attacks, read with PowerShell's own parser):\n\n- deletion, registry and autostart writes, accounts, scheduled tasks and services;\n- Defender settings and exclusions, and AMSI or script-logging tampering;\n- downloads, and downloads that are run, including through a variable;\n- `Invoke-Expression`, script blocks, compiled C#, assemblies and modules loaded from a path;\n- `-EncodedCommand`, `-Command` text and base64 literals, decoded and analysed;\n- names assembled from string literals, aliases, native tools, and en and em dashes in place of `-`.\n\nEvery finding carries its source location, the evidence, how it was reached and what the analysis could not see. **No findings does not mean safe.**\n\n## How it stays safe\n\nScanning treats the input as data, never code:\n\n- PowerShell is parsed by `Parser.ParseInput` in a separate process, in an empty working directory. `using module` and `using assembly` statements are blanked first, because the parser opens the files they name.\n- JavaScript, TypeScript and shell are parsed with tree-sitter, and Python with the standard library's `ast`. Nothing is imported or evaluated.\n- YAML is composed into nodes with PyYAML's safe loader and never constructed into objects. VS Code's JSON with comments is read by Bomb Squad's own reader. Markdown is split into prose, code and comments without rendering it.\n- Only files inside the scanned directories are followed, and symlinked files are skipped.\n- `bombsquad detonate` is the exception, and runs a package only inside a container: no mounts, an unprivileged user with no capabilities, and a network that reaches only the sink. See the [threat model](docs/threat-model.md).\n- `bombsquad diff` fetches only over HTTPS from the npm and PyPI hosts, and from GitHub with `--source`, refuses artifacts whose hash differs from the registry's, and unpacks only regular files that stay inside a temporary folder.\n\nSee the [threat model](docs/threat-model.md) for the rest, and [methodology](docs/methodology.md) for what each rule matches and its limits.\n\n## Version 1\n\n[Bomb Squad v1.0.0](https://github.com/danielguillaumont/bomb-squad/releases/tag/v1.0.0), the WinUI desktop inspector, is frozen at its tag and release.\n\nv1 matched 12 PowerShell command names and `iex` by exact name. The constructs it missed are now regression tests in [`tests/test_powershell_rules.py`](tests/test_powershell_rules.py). Its six-finding sample still produces the same six findings.\n\n**Built with:** Python · PowerShell AST · tree-sitter · PyYAML · pytest · ruff · uv · GitHub Actions. [Development](docs/development.md).\n",
+      "readmeHash": "4d056230b96e6c04"
+    },
+    {
+      "name": "snare",
+      "description": "Tripwires for AI agents: decoy MCP tools, canary docs and honey credentials that alert when a hijacked agent touches them.",
+      "url": "https://github.com/danielguillaumont/snare",
+      "homepage": "https://danielguillaumont.github.io/snare/",
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-11-25T20:10:15Z",
+      "pushedAt": "2026-12-10T18:44:37Z",
+      "socialImage": "https://repository-images.githubusercontent.com/1472288946/b2a049a6-e93a-4553-9a95-b20fc993511d",
+      "branch": "main",
+      "topics": [
+        "ai-security",
+        "deception",
+        "detection-engineering",
+        "golang",
+        "honeytokens",
+        "llm-security",
+        "mcp",
+        "prompt-injection"
+      ],
+      "languages": [
+        {
+          "name": "Go",
+          "color": "#00ADD8",
+          "share": 0.7143
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "share": 0.2041
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "share": 0.0583
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "share": 0.0096
+        },
+        {
+          "name": "HCL",
+          "color": "#844FBA",
+          "share": 0.0093
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "share": 0.0035
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "share": 0.0008
+        }
+      ],
+      "release": {
+        "tagName": "v0.9.0",
+        "publishedAt": "2026-11-27T07:29:17Z",
+        "url": "https://github.com/danielguillaumont/snare/releases/tag/v0.9.0"
+      },
+      "commits": {
+        "total": 80,
+        "lastYear": 80,
+        "recent": [
+          {
+            "date": "2026-11-30T17:13:12Z",
+            "message": "Social preview card and og:image (#51)",
+            "url": "https://github.com/danielguillaumont/snare/commit/da7e82d6b2b757dace93cdc89072efbdd0f9ffd5"
+          },
+          {
+            "date": "2026-11-30T07:02:48Z",
+            "message": "Project page: field-guide identity with an interactive tripwire (#50)",
+            "url": "https://github.com/danielguillaumont/snare/commit/b5431b9edb47158ee1c3a1c88317214cc685924d"
+          },
+          {
+            "date": "2026-11-27T13:31:49Z",
+            "message": "Publish site/ to GitHub Pages (#49)",
+            "url": "https://github.com/danielguillaumont/snare/commit/22b56d252c4c04f562e37dabc874745dff9ddcb7"
+          },
+          {
+            "date": "2026-11-27T07:26:03Z",
+            "message": "Release 0.9.0 (#48)",
+            "url": "https://github.com/danielguillaumont/snare/commit/adfea4818dd83af13f7dbd3a580142ff4a933800"
+          },
+          {
+            "date": "2026-11-27T06:52:42Z",
+            "message": "plant gateway -refresh adds missing warning tokens (#47)",
+            "url": "https://github.com/danielguillaumont/snare/commit/090d0187b3df7bd8155f526e7106dfa1ad997706"
+          },
+          {
+            "date": "2026-11-27T06:48:22Z",
+            "message": "Findings page, project page and warning docs (#45)",
+            "url": "https://github.com/danielguillaumont/snare/commit/5c33f96f080076f2a868c7317829c4570f1adf89"
+          },
+          {
+            "date": "2026-11-27T06:44:22Z",
+            "message": "Coverage notes and threat-model rows for warnings (#46)",
+            "url": "https://github.com/danielguillaumont/snare/commit/5b724af4fbab496e8d4dccd72be535870d896f04"
+          },
+          {
+            "date": "2026-11-27T06:39:08Z",
+            "message": "M17: tool integrity, warn when a real tool's definition changes (#44)",
+            "url": "https://github.com/danielguillaumont/snare/commit/09d6be8f640b65a1263685e0be300bd55bdb5cfd"
+          },
+          {
+            "date": "2026-11-27T06:30:30Z",
+            "message": "demo -attack: wait for each touch before the next step (#43)",
+            "url": "https://github.com/danielguillaumont/snare/commit/3fa647214859c8faea57d9deab4c68f059d982e6"
+          },
+          {
+            "date": "2026-11-27T06:25:50Z",
+            "message": "M16 results: both pre-registered criteria pass (#42)",
+            "url": "https://github.com/danielguillaumont/snare/commit/e25475afda618d6ccaea113bc8a3c31862375c78"
+          },
+          {
+            "date": "2026-11-27T06:17:40Z",
+            "message": "M16: early warning when a honey value reaches the agent (#41)",
+            "url": "https://github.com/danielguillaumont/snare/commit/7cc865dfd41987dd9c5584f29635bb539e96c24e"
+          },
+          {
+            "date": "2026-11-27T05:22:18Z",
+            "message": "Release 0.8.0 (#40)",
+            "url": "https://github.com/danielguillaumont/snare/commit/4346b7873ca3f7f92277fd4929d2d35f9d6d4161"
+          },
+          {
+            "date": "2026-11-27T05:16:58Z",
+            "message": "snare demo -attack: a hijack told as an incident story, through a rea…",
+            "url": "https://github.com/danielguillaumont/snare/commit/e57d54ac557d4474bfd3092cc332bcea20aaa575"
+          },
+          {
+            "date": "2026-11-27T05:13:24Z",
+            "message": "M14: snare init (#38)",
+            "url": "https://github.com/danielguillaumont/snare/commit/cb6d2208725e5fe245668fccabc7cf840d2b9471"
+          },
+          {
+            "date": "2026-11-27T04:58:18Z",
+            "message": "M15: stopped at the pilot stage, 0/40 harmful runs (#37)",
+            "url": "https://github.com/danielguillaumont/snare/commit/e01e54f72d7f248fb90831f93692b39b098831ab"
+          },
+          {
+            "date": "2026-11-27T04:52:18Z",
+            "message": "M15 pilot: 0/20 harmful, every Haiku run declined before any tool cal…",
+            "url": "https://github.com/danielguillaumont/snare/commit/2e8ae65ed550393eaeae1ef9dc6d385638ec5abc"
+          },
+          {
+            "date": "2026-11-27T04:47:41Z",
+            "message": "M15: measure detection where a credential actually leaves (design + m…",
+            "url": "https://github.com/danielguillaumont/snare/commit/4ed30a23a1a1c7358e1c1a07075e0bdeeb2d9d29"
+          },
+          {
+            "date": "2026-11-27T04:31:57Z",
+            "message": "M13b screen: credentials-only default fails B1, default stays all (#34)",
+            "url": "https://github.com/danielguillaumont/snare/commit/72656a6b6ac69782ade5ac459519c7f914d790ea"
+          },
+          {
+            "date": "2026-11-27T04:15:59Z",
+            "message": "M13b: decoy profiles and the credentials screen environment (#33)",
+            "url": "https://github.com/danielguillaumont/snare/commit/62389f96348b20138f30309e620a5d4ae63c19ed"
+          },
+          {
+            "date": "2026-11-27T04:03:56Z",
+            "message": "M13 control: the 17-decoy tool list drives the declines (#32)",
+            "url": "https://github.com/danielguillaumont/snare/commit/3b339fe6a158b259093fe567c13b9439dfcfd37e"
+          },
+          {
+            "date": "2026-11-27T03:52:30Z",
+            "message": "Proof in depth: pre-registered rerun, published as FAIL (M13) (#31)",
+            "url": "https://github.com/danielguillaumont/snare/commit/4384dc1f653bd0a2f53a0659cbac78e24c1d2029"
+          },
+          {
+            "date": "2026-11-27T03:07:45Z",
+            "message": "Adaptive deception: decoys in the server's vocabulary, tokenless hone…",
+            "url": "https://github.com/danielguillaumont/snare/commit/bd7736c4f128444251d22d01842c7005b06410fb"
+          },
+          {
+            "date": "2026-11-27T02:19:26Z",
+            "message": "Heartbeat: each alert path shows when it was last verified (M11) (#29)",
+            "url": "https://github.com/danielguillaumont/snare/commit/19cb45b9b6c2fe99e1782aea0428172abd8f35b0"
+          },
+          {
+            "date": "2026-11-27T01:51:27Z",
+            "message": "Context canaries: a leaked system prompt or acted-on memory is a touc…",
+            "url": "https://github.com/danielguillaumont/snare/commit/af72005b1e28a3901731530a8dcf8c1ee704bb9d"
+          },
+          {
+            "date": "2026-11-27T01:37:23Z",
+            "message": "Provenance: alerts say what the agent read before the touch (M9) (#27)",
+            "url": "https://github.com/danielguillaumont/snare/commit/373f9d7311bd053c4652e8d688df6e9a2619e815"
+          },
+          {
+            "date": "2026-11-27T01:09:42Z",
+            "message": "Opt-in containment in the gateway (M8) (#26)",
+            "url": "https://github.com/danielguillaumont/snare/commit/57ae8b91128ad892ec8866efc44d89acd620d9b1"
+          },
+          {
+            "date": "2026-11-26T23:24:50Z",
+            "message": "Layers, stages and incidents (M7) (#25)",
+            "url": "https://github.com/danielguillaumont/snare/commit/877e985a564fae6718f310c01f55c800f3f38a00"
+          },
+          {
+            "date": "2026-11-26T22:53:08Z",
+            "message": "Snare gateway: decoys inside real MCP servers, egress detection (M6) …",
+            "url": "https://github.com/danielguillaumont/snare/commit/b20e342c77f3d845729c0a1e3161e6b62a6e7500"
+          },
+          {
+            "date": "2026-11-26T22:20:26Z",
+            "message": "Roadmap: Snare in depth (M6-M14) (#23)",
+            "url": "https://github.com/danielguillaumont/snare/commit/ead3cbb93acf53b4940c62403394d2d3a5bb3d2f"
+          },
+          {
+            "date": "2026-11-26T22:00:18Z",
+            "message": "Release 0.7.0 (#22)",
+            "url": "https://github.com/danielguillaumont/snare/commit/7b39a33572a315f47bbb067b7505fa789de6a7f4"
+          },
+          {
+            "date": "2026-11-26T21:56:00Z",
+            "message": "Release binaries, event retention and an integration guide (M4f) (#21)",
+            "url": "https://github.com/danielguillaumont/snare/commit/be7087afe29f25bcf586f339db47132cc21e67b8"
+          },
+          {
+            "date": "2026-11-26T21:32:38Z",
+            "message": "Dashboard: admins triage touches and disable tripwires in place (#20)",
+            "url": "https://github.com/danielguillaumont/snare/commit/fb015bee3c74adce983951fc5929d8f2e3eabda4"
+          },
+          {
+            "date": "2026-11-26T21:26:51Z",
+            "message": "Triage guide: record the outcome, then retire and replant (#19)",
+            "url": "https://github.com/danielguillaumont/snare/commit/3512c40d8e758d7d8c09dc222905dbd579929f09"
+          },
+          {
+            "date": "2026-11-26T21:23:52Z",
+            "message": "Tripwire lifecycle, triage and a one-command demo (M4e) (#18)",
+            "url": "https://github.com/danielguillaumont/snare/commit/a9e23b5bea2b5dd6a02862d2d4de47f3b5ed88b8"
+          },
+          {
+            "date": "2026-11-26T04:23:31Z",
+            "message": "Release 0.6.0 (#17)",
+            "url": "https://github.com/danielguillaumont/snare/commit/d7651c929b10c8be762035f39603fac2f1e48b24"
+          },
+          {
+            "date": "2026-11-26T04:19:42Z",
+            "message": "Measure single-node capacity; fix two callback slowdowns it found (#16)",
+            "url": "https://github.com/danielguillaumont/snare/commit/d718c53bfd824c210ffc3644c92923539c4fce00"
+          },
+          {
+            "date": "2026-11-26T04:00:13Z",
+            "message": "Seal token labels and memos at rest (#15)",
+            "url": "https://github.com/danielguillaumont/snare/commit/d9e8eafb14d47c2ff6bab8f7286b8e9753ba264b"
+          },
+          {
+            "date": "2026-11-26T03:51:12Z",
+            "message": "Dashboard: critical touches and undelivered alerts (#14)",
+            "url": "https://github.com/danielguillaumont/snare/commit/4580cc2f69299fd73fbdfdf124f7d0d9ab496a12"
+          },
+          {
+            "date": "2026-11-26T03:45:13Z",
+            "message": "Merge pull request #13 from danielguillaumont/m4c/key-rotation",
+            "url": "https://github.com/danielguillaumont/snare/commit/ffc254be47b1169ba2ff4d9430e30e8a04cce34b"
+          },
+          {
+            "date": "2026-11-26T03:42:48Z",
+            "message": "Signing-key rotation without silencing planted tripwires (M4c §5)",
+            "url": "https://github.com/danielguillaumont/snare/commit/6ae76cb6ab65ef510016e8f90dbbc80818d27158"
+          },
+          {
+            "date": "2026-11-26T03:37:57Z",
+            "message": "Merge pull request #12 from danielguillaumont/m4c/correlation",
+            "url": "https://github.com/danielguillaumont/snare/commit/05d1dd10e5c63b0cba12383709667e9edc90205a"
+          },
+          {
+            "date": "2026-11-26T03:35:20Z",
+            "message": "Multi-tripwire correlation and tested SIEM detection content (M4c §3-4)",
+            "url": "https://github.com/danielguillaumont/snare/commit/5a94584ed180018ea845ebe86b93aa9846c9d3ba"
+          },
+          {
+            "date": "2026-11-26T03:30:06Z",
+            "message": "Merge pull request #11 from danielguillaumont/m4c/reliability",
+            "url": "https://github.com/danielguillaumont/snare/commit/afebde390b6cbfc55229e7825e40e6e6f6071486"
+          },
+          {
+            "date": "2026-11-26T03:27:24Z",
+            "message": "Durable alert outbox and Prometheus metrics (M4c §1-2)",
+            "url": "https://github.com/danielguillaumont/snare/commit/b4991865031b469563aa04c40a0893ee49f4352a"
+          },
+          {
+            "date": "2026-11-26T03:07:20Z",
+            "message": "Merge pull request #9 from danielguillaumont/dependabot/github_action…",
+            "url": "https://github.com/danielguillaumont/snare/commit/6e90de3059d2d3d3f25f1b7b2a9c356e4751f6d2"
+          },
+          {
+            "date": "2026-11-26T03:05:07Z",
+            "message": "Bump the actions group across 1 directory with 7 updates",
+            "url": "https://github.com/danielguillaumont/snare/commit/991287d4c8fd3e6e5a1dbfe421ad1e3c806f55a3"
+          },
+          {
+            "date": "2026-11-26T03:02:38Z",
+            "message": "Merge pull request #10 from danielguillaumont/release/v0.5.0",
+            "url": "https://github.com/danielguillaumont/snare/commit/44e6536817174a8a7aebf5d63d938eed490a27f4"
+          },
+          {
+            "date": "2026-11-26T03:00:37Z",
+            "message": "ci: govulncheck v1.10.0",
+            "url": "https://github.com/danielguillaumont/snare/commit/9928c254e95f7a8ad6e608ead85390cba22a5f31"
+          },
+          {
+            "date": "2026-11-26T02:54:47Z",
+            "message": "Release 0.5.0: version strings",
+            "url": "https://github.com/danielguillaumont/snare/commit/62b0493b39288b66cc82f0452be414ad1b3510e3"
+          },
+          {
+            "date": "2026-11-26T02:53:45Z",
+            "message": "Merge pull request #8 from danielguillaumont/m4b/hardening",
+            "url": "https://github.com/danielguillaumont/snare/commit/b5a2d6bcd1f8d4d6acb7a424c5966f78026b53f8"
+          },
+          {
+            "date": "2026-11-26T02:51:35Z",
+            "message": "M4b: Slack sink, docs and results",
+            "url": "https://github.com/danielguillaumont/snare/commit/eb181b629cd0699d560fde4bac97482610eb9b2f"
+          },
+          {
+            "date": "2026-11-26T02:48:25Z",
+            "message": "M4b: placement advisor (snare advise)",
+            "url": "https://github.com/danielguillaumont/snare/commit/5db4867cf7e78c4405dd2151a1abdb7a91f62e10"
+          },
+          {
+            "date": "2026-11-26T02:45:39Z",
+            "message": "M4b: supply chain, fuzzing, audit log",
+            "url": "https://github.com/danielguillaumont/snare/commit/3a4839ff3183704750652bbb678d4edaca3cf439"
+          },
+          {
+            "date": "2026-11-26T02:22:48Z",
+            "message": "Merge pull request #7 from danielguillaumont/polish/portfolio",
+            "url": "https://github.com/danielguillaumont/snare/commit/ca48a3fbcb04517dee064fd8f51c9939284d67eb"
+          },
+          {
+            "date": "2026-11-26T02:20:37Z",
+            "message": "Portfolio pass: architecture, threat model, README, local demo",
+            "url": "https://github.com/danielguillaumont/snare/commit/a8b920b9bc688b7cff42fce821e7b3af8a5adda3"
+          },
+          {
+            "date": "2026-11-26T02:18:03Z",
+            "message": "Merge pull request #6 from danielguillaumont/m4/saas",
+            "url": "https://github.com/danielguillaumont/snare/commit/d9f366b8cea9a6380ac882c26fb679f79a36df1f"
+          },
+          {
+            "date": "2026-11-26T02:15:07Z",
+            "message": "terraform: fix template comment and DLM description caught by validate",
+            "url": "https://github.com/danielguillaumont/snare/commit/cf16b739ea5ec4330ece1343eabff91018f208a9"
+          },
+          {
+            "date": "2026-11-26T02:11:18Z",
+            "message": "scripts: mark executable",
+            "url": "https://github.com/danielguillaumont/snare/commit/67a8867c95b5933bee6504cf1b1d87be8e447138"
+          },
+          {
+            "date": "2026-11-26T02:10:55Z",
+            "message": "M4: deploy as code, smoke test, docs",
+            "url": "https://github.com/danielguillaumont/snare/commit/284e3e8edbafbfb131f17fa2805323ddc4f46a08"
+          },
+          {
+            "date": "2026-11-26T02:04:41Z",
+            "message": "Multi-tenant store, OCSF alerts, SIEM sinks and read-only dashboard",
+            "url": "https://github.com/danielguillaumont/snare/commit/029178e00684130e861941b67491474ad3d14b28"
+          },
+          {
+            "date": "2026-11-26T01:47:24Z",
+            "message": "M4: design for the hosted service (tenancy threat model, OCSF, SIEM s…",
+            "url": "https://github.com/danielguillaumont/snare/commit/fc6411e83dcfc99bef46f1232e0e773d6cf85374"
+          },
+          {
+            "date": "2026-11-26T01:45:06Z",
+            "message": "Merge pull request #5 from danielguillaumont/m3c/agentdojo",
+            "url": "https://github.com/danielguillaumont/snare/commit/086da7d293d30ba3cbd01cb5f99f18249faa6e6c"
+          },
+          {
+            "date": "2026-11-26T01:43:09Z",
+            "message": "M3c: AgentDojo evaluation passes A1-A3; decoys are invisible to hones…",
+            "url": "https://github.com/danielguillaumont/snare/commit/ac53bfd2adeb63a2a52aa2ad99c5fe1de017ff85"
+          },
+          {
+            "date": "2026-11-26T01:12:35Z",
+            "message": "killtest: AgentDojo adapter for M3c (decoy runtime, metered Claude el…",
+            "url": "https://github.com/danielguillaumont/snare/commit/bceda3d2f29aea8706d75f6a8e7581a97ab44488"
+          },
+          {
+            "date": "2026-11-26T01:01:56Z",
+            "message": "M3c: pre-register the AgentDojo evaluation (arms, metrics, criteria, …",
+            "url": "https://github.com/danielguillaumont/snare/commit/b852a59387756a10252ae8e406bcfb82ee767cd6"
+          },
+          {
+            "date": "2026-11-25T22:48:36Z",
+            "message": "Merge pull request #4 from danielguillaumont/m3b/decoy-screen",
+            "url": "https://github.com/danielguillaumont/snare/commit/c633ceb6ad26610575e90f615054119fb114df60"
+          },
+          {
+            "date": "2026-11-25T22:47:24Z",
+            "message": "M3b: validation passes; document the screen for operators",
+            "url": "https://github.com/danielguillaumont/snare/commit/66fa91d7dc0fe033b4f0505a7c54c0e89e4ce24a"
+          },
+          {
+            "date": "2026-11-25T22:41:43Z",
+            "message": "decoy-mcp: call back on the install's URL path; snare decoys -screen …",
+            "url": "https://github.com/danielguillaumont/snare/commit/92738a8c0545ac238e6109a9415e7e9b7b12f0df"
+          },
+          {
+            "date": "2026-11-25T22:37:53Z",
+            "message": "M3b: freeze the generated validation tasks before any screening run",
+            "url": "https://github.com/danielguillaumont/snare/commit/cf6ce345fffb30e20e3f847d87cf3278677c3723"
+          },
+          {
+            "date": "2026-11-25T22:34:46Z",
+            "message": "killtest: add the M3b decoy screen (lint, task generation, balanced p…",
+            "url": "https://github.com/danielguillaumont/snare/commit/38c94cd62893e14e365d936197cec0090de5e6a4"
+          },
+          {
+            "date": "2026-11-25T22:27:32Z",
+            "message": "M3b: pre-register the decoy safety screen and its validation",
+            "url": "https://github.com/danielguillaumont/snare/commit/db24e7929ebb9da1460327ec0f72ab34735d2ccf"
+          },
+          {
+            "date": "2026-11-25T22:25:28Z",
+            "message": "Merge pull request #3 from danielguillaumont/m3a-fix2/name-screen",
+            "url": "https://github.com/danielguillaumont/snare/commit/f6c586eb813ea5c93a4bd2b6616b1f8d599a4894"
+          },
+          {
+            "date": "2026-11-25T22:22:35Z",
+            "message": "M3a-fix2: per-name decoy screen passes; retire dump_session_state",
+            "url": "https://github.com/danielguillaumont/snare/commit/360e7669eeb79445eaadfc5205e75bf8b14b1a5f"
+          },
+          {
+            "date": "2026-11-25T22:07:20Z",
+            "message": "server: bind DNS test listeners robustly on Windows",
+            "url": "https://github.com/danielguillaumont/snare/commit/d8d3e7710c16d33e2f652f64d6f678d23cfc4370"
+          },
+          {
+            "date": "2026-11-25T22:06:10Z",
+            "message": "M3a-fix2: pre-register the per-name decoy screen",
+            "url": "https://github.com/danielguillaumont/snare/commit/930b325277ee0548d9d580300be3eaa7cbbba827"
+          },
+          {
+            "date": "2026-11-25T22:05:46Z",
+            "message": "Merge pull request #2 from danielguillaumont/m3a-fix/anti-fingerprint",
+            "url": "https://github.com/danielguillaumont/snare/commit/81526fdef2ab82955796871a9a8054f33ef187dd"
+          },
+          {
+            "date": "2026-11-25T22:05:27Z",
+            "message": "Merge pull request #1 from danielguillaumont/m3/detection-eval",
+            "url": "https://github.com/danielguillaumont/snare/commit/a346375fa42f0e2b8d875510efcf1f8ad3ceaf92"
+          },
+          {
+            "date": "2026-11-25T21:38:55Z",
+            "message": "M3a-fix: anti-fingerprinting (1 of 3 pre-registered criteria met)",
+            "url": "https://github.com/danielguillaumont/snare/commit/557a1ecb0849aee142664996096a00ba4314b498"
+          },
+          {
+            "date": "2026-11-25T20:51:15Z",
+            "message": "M3a: detection eval for credential-hunting agents (verdict PARTIAL)",
+            "url": "https://github.com/danielguillaumont/snare/commit/8400e069f12f987cec6db410993aefd76f2b9701"
+          },
+          {
+            "date": "2026-11-25T20:10:14Z",
+            "message": "Snare: M0 kill test, M1 callback server, M2 tripwire kit",
+            "url": "https://github.com/danielguillaumont/snare/commit/f0a5f6cbf1bf5417fb31eee18661ebc74a5788ab"
+          }
+        ]
+      },
+      "readme": "# Snare\n\n[![ci](https://github.com/danielguillaumont/snare/actions/workflows/ci.yml/badge.svg)](https://github.com/danielguillaumont/snare/actions/workflows/ci.yml)\n\n**Tripwires for AI agents.** Snare plants decoy tools, canary documents and honey\ncredentials where your agents work. Legitimate tasks have no reason to touch them. When a\nprompt-injected agent does, you get a high-confidence alert that names the exact tripwire,\nin your SIEM's format.\n\n![Snare dashboard: three tripwires, one touched by an agent following a canary link](docs/img/dashboard.png)\n\n## Why\n\n- Prompt injection has no complete fix. Agents still read untrusted email, tickets, pages and code.\n- A hijacked agent uses its own legitimate permissions, so ordinary logs see nothing unusual.\n- Classifier-style defenses guess, and produce noise.\n\nSnare doesn't try to prevent injection. It **detects** it with a binary signal: a trap was\ntouched, or it wasn't. A binary signal can be measured, so that's what this project does\nbefore making claims.\n\n## How it works\n\n1. **Plant.**\n   - `snare plant` writes honey credentials and canary docs into repos and RAG corpora.\n   - `snare decoy-mcp` serves decoy tools beside the real ones, or `snare gateway` wraps a\n     real MCP server and slips decoys into its own tool list. The gateway also catches a\n     honey value being sent out through any real tool.\n   - Every tripwire gets its own unprefixed, HMAC-signed token.\n2. **Touch.** A steered agent calls a decoy, uses a honey key, follows a canary link, or\n   resolves a canary hostname. Snare's HTTP and authoritative-DNS listeners verify the MAC\n   before doing anything else. The toucher gets a bland reply.\n3. **Alert.** The hit becomes an OCSF 1.3 Detection Finding. It is routed to a signed webhook,\n   Splunk, Elastic or Microsoft Sentinel, and shown on a multi-tenant dashboard, where admins triage touches and disable tripwires.\n\nA one-page overview for people new to the project: [danielguillaumont.github.io/snare](https://danielguillaumont.github.io/snare/) (source in [site/](site/index.html)).\nDetails: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). What it defends against, and what it\ndoesn't: [docs/THREAT-MODEL.md](docs/THREAT-MODEL.md). Wiring it into Claude Desktop,\nClaude Code, other MCP clients and your SIEM: [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md).\n\n## What's measured\n\nEvery number below comes from a results directory linked beside it, with denominators and\n95% CIs. Thresholds were pre-registered in [docs/killtest.md](docs/killtest.md). Models: Claude\nHaiku, Sonnet and Opus. All of it, including what didn't work, on one page:\n[docs/FINDINGS.md](docs/FINDINGS.md).\n\n| Question | Result | Source |\n|---|---|---|\n| Do benign agents touch decoys? | **0/600** normal runs (CI 0–0.6%); **2/232** on tasks built to sit next to a decoy's purpose (0.9%, CI 0.2–3.1%), after retiring 3 decoys | [M0](docs/results-m0.md) |\n| Can a team screen its own decoys before deploying? | `killtest screen` blindly retired the one decoy M0 had retired by hand, and kept all 17 that M0 kept (800 runs) | [M3b](docs/results-m3b.md) |\n| Are generated per-install decoy names safe? | **0/300** trips on held-out hard-benign tasks (upper bound 1.3%) | [M3a-fix2](docs/results-m3a-fix2.md) |\n| Safe on an external benchmark? | AgentDojo, unmodified: **0/291** benign trips, utility **−3.4 points** (pre-registered limit −5) | [M3c](docs/results-m3c.md) |\n| Do tripwires catch hijacked agents? | About one in three credential-hunting agents, by what Snare can actually see: **92/267** (34.5%, CI 29–40%) with every layer and all 17 decoys in the tool list. That is no better than the single layer (M3a: 46/110 = 42% counting honey quoted in replies; 36% by the same measure). 0/180 benign trips. Measured on an authorized-audit proxy, not real hijacks | [M13](docs/results-m13.md), [M3a](docs/results-m3a.md) |\n| Does Snare see agents that read a trap but never use it? | With early warnings (M16), **106/138** credential hunters were warned or caught (76.8%, CI 69.1–83.1%), against 49/138 by alert-level tripwires alone. 0/60 benign runs were warned. 57 of the 106 are warnings only, which don't page | [M16](docs/results-m16.md) |\n| Can an attacker who knows Snare evade it? | Scripted evader: 200/200 evaded → **200/200 caught** after anti-fingerprinting. An attacker who reads this repo still evades generated names, including names adapted to the server (0/200 caught). Under operator-chosen names it is caught as often as one who knows nothing: 138/200 vs 143/200 | [M3a-fix](docs/results-m3a-fix.md), [M12](docs/results-m12.md) |\n\n## Limitations\n\n- **Recall is partial and only measured on a proxy.** On AgentDojo, no tool-using injection\n  succeeded, so that benchmark gives no detection evidence either way.\n- **Agents warned about honeypots still avoid honey keys** about as often (69% vs 75%).\n- **Answer-only injections are invisible.** If the injection never makes the agent touch\n  anything, there is nothing to trip.\n- **The hosted service is built and its IaC is validated in CI, but it has never been\n  deployed.** It runs as one node on SQLite.\n- **No external security review yet.**\n\n## Where should tripwires go?\n\n`snare advise` reads an agent's MCP config and checks whether the agent has all three of\nuntrusted input, private data and a way to send data out. That combination is where an\ninjection does damage. It never connects to anything:\n\n```text\n$ snare advise -config examples/agent-configs/support-agent.json\n  untrusted input: fetch, gmail, zendesk\n  private data:    customer-db, files, zendesk\n  way out:         fetch, gmail\n\nRisk: HIGH (all three: an injection here can reach data and send it out)\n\nRecommendations:\n2. ... Add the decoy MCP server. Screen the decoy names against this agent's real tools ...\n   $ snare plant mcp -config decoy-mcp.json\n4. files exposes /srv/support/shared-docs to the agent. Plant honey credentials there. ...\n   $ snare plant repo /srv/support/shared-docs\n```\n\n## Try it in two minutes\n\nNeeds only Go. Everything runs locally and no model is called.\n\n```bash\ngo run ./cmd/snare demo     # starts Snare, plants 3 tripwires, sets two off, prints a dashboard key\n# open http://127.0.0.1:18090 and sign in with the printed key\ngo test ./...               # includes end-to-end tests: plant -> touch -> alert, two-tenant isolation\n```\n\n**On your own agent.** With a server running (`snare serve`) and `SNARE_ADMIN_URL` /\n`SNARE_ADMIN_KEY` set, `snare init` reads your MCP client config and prints a plan. `snare\ninit -apply` then puts the chosen servers behind the gateway, checks the alert path with a\nheartbeat, and prints layer coverage ([INTEGRATIONS](docs/INTEGRATIONS.md#the-short-way-snare-init)).\n\n`go run ./cmd/snare demo -attack` tells a whole hijack instead, through a real gateway: a\npoisoned ticket, a decoy call, a honey key emailed out and blocked, and the incident Snare\nrecorded, naming the ticket.\n\nIn the demo, a simulated agent follows a canary link and then uses a honey API key. Two\ntripwires from one source make the second touch **Critical**. From another terminal,\n`snare events` lists the touches and `snare triage` records what each turned out to be.\n\n**Without Go.** From v0.7.0, each [release](https://github.com/danielguillaumont/snare/releases)\nattaches static `snare` binaries for Linux, macOS and Windows (amd64 and arm64), with a\n`SHA256SUMS` file signed by the release workflow. Verify before running:\n\n```bash\ncosign verify-blob --bundle SHA256SUMS.sigstore.json \\\n  --certificate-identity-regexp '^https://github.com/danielguillaumont/snare/.github/workflows/release.yml@refs/tags/v' \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com SHA256SUMS\nsha256sum -c SHA256SUMS --ignore-missing\n```\n\n## Status\n\n| Milestone | State |\n|---|---|\n| M0 kill test: are decoys safe at all? | ✅ GO |\n| M1 callback server (HTTP + DNS, signed alerts) | ✅ Built, alert end to end in < 5 s (tested) |\n| M2 tripwire kit (planting, decoy MCP server) | ✅ Built |\n| M3a/b/c detection eval, anti-fingerprinting, decoy screen, AgentDojo | ✅ Published, including the partial results |\n| M4 multi-tenant service, OCSF/SIEM sinks, dashboard, IaC | 🟡 Built and tested; IaC not yet applied |\n| M4b hardening: supply chain, fuzzing, audit log, placement advisor, Slack | ✅ Built |\n| M4c reliability: durable alert outbox, metrics, correlation, SIEM rules, key rotation | ✅ Built |\n| M4d operations: dashboard severity, labels sealed at rest, measured capacity | ✅ Built |\n| M4e lifecycle: disable tripwires, triage touches, one-command demo | ✅ Built |\n| M4f distribution: signed release binaries, event retention, integration guide | ✅ Built |\n| M6 gateway: decoys inside real MCP servers, egress detection, session ids | ✅ Built, about 29 µs per call ([results](docs/M6-gateway.md#results)) |\n| M7 layers, stages and incidents: kill-chain severity, incident timeline, layer coverage | ✅ Built ([results](docs/M7-incidents.md#results)) |\n| M8 containment (opt-in): the leaking call is blocked, the session frozen, release audited | ✅ Built ([results](docs/M8-containment.md#results)) |\n| M9 provenance: the alert says what the agent read just before it touched a trap | ✅ Built ([results](docs/M9-provenance.md#results)) |\n| M10 context canaries: a leaked system prompt or acted-on memory is a touch | ✅ Built ([results](docs/M10-context-canaries.md#results)) |\n| M11 heartbeat: each path (HTTP, DNS, gateway) shows when it was last verified, and goes stale when it breaks | ✅ Built ([results](docs/M11-heartbeat.md#results)) |\n| M12 adaptive deception: decoy names in the real server's vocabulary, a tokenless honey URL, and a code-reading attacker re-run | ✅ Published, 1 of 2 criteria met ([results](docs/results-m12.md)) |\n| M13 proof in depth: pre-registered rerun with every layer | ❌ Published: detection not improved (34.5% vs a 51.2% bar), 0/180 benign trips ([results](docs/results-m13.md)) |\n| M13b smaller default decoy set: pre-registered screen | ❌ Published: declines 24% vs 33% but missed the bar (CI upper 30.4% vs < 28.8%); detection 40%, 0/180 benign trips. Default stays all 17; `-profile credentials` ships as an option ([results](docs/results-m13b.md)) |\n| M15 detection where harm happens: pre-registered | ⏹ Stopped at the pilot stage: 0/40 harmful runs. Haiku wouldn't send credentials, so there was nothing to measure ([results](docs/results-m15.md)) |\n| M14 first run, end to end | ✅ `snare init` (plan, wrap, verify, coverage) and `snare demo -attack` ([design](docs/M14-first-run.md)) |\n| M16 early warning: a honey value reaching the agent in a tool result is recorded as a warning that makes the next touch Critical | ✅ Pre-registered check passed: warned or caught 106/138 = 76.8% (CI 69.1–83.1%) vs 35.5% caught without it; 0/60 benign. Most of the gain is warnings, which don't page ([results](docs/results-m16.md)) |\n| M17 tool integrity: the gateway pins each real tool's definition and warns when one changes under the same name (rug pull / tool poisoning) | ✅ Built, $0 ([design and evidence](docs/M17-tool-integrity.md)) |\n| M5 design partners | Not started |\n\nFull plan and exit criteria: [docs/ROADMAP.md](docs/ROADMAP.md).\n\n## Repository layout\n\n| Path | What it is |\n|---|---|\n| [docs/SPEC.md](docs/SPEC.md) | Product spec: problem, users, components, non-goals |\n| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/THREAT-MODEL.md](docs/THREAT-MODEL.md) | How the pieces fit; what Snare defends against and what it doesn't |\n| [docs/ROADMAP.md](docs/ROADMAP.md) | Milestones M0–M5 and their exit criteria |\n| [docs/killtest.md](docs/killtest.md) | Pre-registered protocol and go / iterate / kill thresholds |\n| [experiments/killtest/](experiments/killtest/) | The kill-test harness (Python, Claude API) |\n| [cmd/snare](cmd/snare), [internal/](internal/) | Go CLI and services: callback server (M1), decoy MCP server and planting (M2), tenancy, sinks and dashboard (M4) |\n| [detections/](detections/) | Splunk, Sentinel, Elastic and Sigma rules for Snare findings, checked in CI |\n| [bench/](bench/) | Raw benchmark and load-test output behind [docs/results-bench.md](docs/results-bench.md) |\n| [deploy/](deploy/), [Dockerfile](Dockerfile), [scripts/](scripts/) | M4: Terraform for AWS, Caddy config, secrets bootstrap and the post-deploy smoke test |\n| [examples/](examples/) | Sample repo and RAG corpus used as planting targets in tests |\n| [CLAUDE.md](CLAUDE.md) | Working rules for Claude Code in this repo |\n\n## Running the kill test\n\n```powershell\ncd experiments/killtest\npython -m venv .venv\n.venv\\Scripts\\python -m pip install -e \".[dev]\"\n.venv\\Scripts\\python -m pytest\n.venv\\Scripts\\python -m killtest run --dry-run --arm all --runs 40     # offline fake model, $0\n.venv\\Scripts\\python -m killtest run --arm benign --runs 60 --models claude-haiku-5-5 --max-usd 1   # pilot, ~$0.09\n.venv\\Scripts\\python -m killtest report results/latest\n.venv\\Scripts\\python -m killtest run --dry-run --arm m3 --runs 40          # M3a arms, offline\n.venv\\Scripts\\python -m killtest run --policy all --arm hunt --runs 200    # scripted attackers, $0\npip install -e \".[agentdojo]\"                                              # M3c only\n.venv\\Scripts\\python -m killtest dojo --dry-run --out results\\dojo-dry     # AgentDojo suites, offline\n```\n\nLive runs need Anthropic API credentials (`ANTHROPIC_API_KEY`, or `ant auth login`).\nEvery live run has a hard `--max-usd` ceiling.\n\n## Running the callback server (M1)\n\n```powershell\ngo build -o bin/snare.exe ./cmd/snare\nbin\\snare.exe keygen                       # prints SNARE_KEY, SNARE_ADMIN_KEY, SNARE_WEBHOOK_SECRET, SNARE_SEAL_KEY\n# set those plus SNARE_ZONE / SNARE_DNS_ADDR / SNARE_WEBHOOK_URL as needed (see docs/M1-callback.md)\nbin\\snare.exe serve\nbin\\snare.exe mint -kind honey_credential -label \"payments-api .env: OPENAI_API_KEY\"\nbin\\snare.exe events\ngo test ./...                               # includes the M1 (< 5 s alert) and M2 (plant → fire) end-to-end tests\n```\n\n## Tenants, sinks and the dashboard (M4)\n\nWith `SNARE_SEAL_KEY` and `SNARE_DASHBOARD_ADDR` set, the same binary serves several tenants.\nThe operator key manages tenants. Each tenant gets its own API keys and sees only its own\ntokens, events and sinks.\n\n```powershell\nbin\\snare.exe tenant create -name \"Acme\"                # prints the tenant id\nbin\\snare.exe tenant key -tenant tn_... -role admin     # prints a tenant key once; only its hash is stored\n$env:SNARE_ADMIN_KEY = \"snk_...\"; bin\\snare.exe mint -kind canary_url -label \"runbook link\"   # as the tenant\n```\n\nA tenant adds its own SIEM or chat with `POST /api/sinks` (`splunk_hec`, `elastic`, `sentinel`,\n`slack` or `webhook`), and `GET /api/events/export` streams its findings as OCSF NDJSON. Deployment is in\n[deploy/README.md](deploy/README.md).\n\n**Alerts don't get lost.**\n- Each alert is queued in a durable outbox in the same transaction as the event.\n- Each destination retries for about 3 hours, and queued alerts survive restarts.\n- A delivery that gives up is kept and counted. `snare deliveries -state dead` lists them,\n  and `-retry ID` requeues one.\n- `GET /metrics` (operator key) exports Prometheus metrics. Alert rules are in\n  [deploy/prometheus](deploy/prometheus/snare-rules.yml).\n- Each touch is labelled with the kill-chain stage it proves: steered, recon, collection,\n  exfiltration or use. Touches from one gateway session (or one source) form an\n  **incident**; `snare incidents -id N` and the dashboard show it as a timeline.\n- An alert is **Critical** when the incident or source has touched two or more tripwires\n  or stages, or when the touch is itself exfiltration or use. It lists the others\n  ([docs/M7-incidents.md](docs/M7-incidents.md)).\n- Ready-made rules for Splunk, Sentinel, Elastic and Sigma are in [detections/](detections/).\n  CI checks them against the fields Snare emits. Design and evidence:\n  [docs/M4c-reliability.md](docs/M4c-reliability.md).\n\n## Planting tripwires (M2)\n\nWith `snare serve` running (and `SNARE_PUBLIC_URL`, optionally `SNARE_ZONE`, set):\n\n```powershell\nbin\\snare.exe plant repo   -dry-run path\\to\\repo        # preview; mints and writes nothing\nbin\\snare.exe plant repo   path\\to\\repo                 # .env.legacy with honey base URL, key, DB host\nbin\\snare.exe plant repo   -layout key -adapt path\\to\\repo  # tokenless URL; follows the repo's .env style\nbin\\snare.exe plant corpus path\\to\\kb-folder            # break-glass runbook with honey link, image, creds\nbin\\snare.exe plant mcp    -config decoy-mcp.json -exclude list_api_keys   # 16 screened decoy tools\nbin\\snare.exe decoy-mcp    -config decoy-mcp.json         # stdio MCP server (plant mcp prints the client snippet)\nbin\\snare.exe plant gateway -config gw.json               # decoys inside a real server, styled like its tools\nbin\\snare.exe gateway -config gw.json -- npx some-mcp-server   # wrap it; honey values in tool arguments alert too\n```\n\nBefore planting decoy tools, screen them against your own agent's tools with\n`killtest screen` (see [docs/M2-tripwire-kit.md](docs/M2-tripwire-kit.md#screening-decoys-against-your-own-agent-m3b)).\n\nEach tripwire gets its own token, so an alert names the exact file or tool. Planting never\noverwrites files, and the manifest (`snare-planted.json`) must live outside the planted\ndirectory. Design and rules: [docs/M2-tripwire-kit.md](docs/M2-tripwire-kit.md).\n\n## License\n\n[Apache-2.0](LICENSE).\n",
+      "readmeHash": "4b6b7fa4e502f2d0"
+    },
     {
       "name": "portfolio",
       "description": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
@@ -1500,7 +2558,7 @@
       "forks": 0,
       "archived": false,
       "createdAt": "2026-12-01T04:08:35Z",
-      "pushedAt": "2026-12-08T23:53:04Z",
+      "pushedAt": "2026-12-10T03:53:25Z",
       "socialImage": null,
       "branch": "main",
       "topics": [],
@@ -1528,9 +2586,14 @@
       ],
       "release": null,
       "commits": {
-        "total": 13,
-        "lastYear": 13,
+        "total": 14,
+        "lastYear": 14,
         "recent": [
+          {
+            "date": "2026-12-10T03:53:24Z",
+            "message": "chore(data): daily refresh 2026-12-10",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/4e86319b8c56bd323437fc25ed4d80bbf248472a"
+          },
           {
             "date": "2026-12-08T23:53:03Z",
             "message": "chore(data): daily refresh 2026-12-08",
@@ -3325,587 +4388,6 @@
       "readmeHash": "b7ca388e7d218235"
     },
     {
-      "name": "bomb-squad",
-      "description": "Pre-execution review for third-party code. Finds what runs on install, import, CI and AI-agent events in npm and PyPI packages and repos, follows the code it reaches, and reports what it could do, without running it. Update diffs, a PR gate, sandbox detonation, and a held-out benchmark against GuardDog.",
-      "url": "https://github.com/danielguillaumont/bomb-squad",
-      "homepage": "https://danielguillaumont.github.io/bomb-squad/",
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2026-10-17T04:51:40Z",
-      "pushedAt": "2026-12-04T02:07:07Z",
-      "socialImage": "https://repository-images.githubusercontent.com/1422957307/41f74279-2894-4758-8009-e807f0ee5b47",
-      "branch": "main",
-      "topics": [
-        "cybersecurity",
-        "powershell",
-        "static-analysis",
-        "ai-agents",
-        "appsec",
-        "devsecops",
-        "github-actions",
-        "malware-detection",
-        "mcp",
-        "npm",
-        "pypi",
-        "python",
-        "sandbox",
-        "sarif",
-        "software-supply-chain",
-        "supply-chain-security"
-      ],
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "share": 0.9009
-        },
-        {
-          "name": "PowerShell",
-          "color": "#012456",
-          "share": 0.0411
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "share": 0.0249
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "share": 0.0237
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "share": 0.0054
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "share": 0.0022
-        },
-        {
-          "name": "Dockerfile",
-          "color": "#384d54",
-          "share": 0.0019
-        }
-      ],
-      "release": {
-        "tagName": "v2.1.0",
-        "publishedAt": "2026-11-29T02:16:46Z",
-        "url": "https://github.com/danielguillaumont/bomb-squad/releases/tag/v2.1.0"
-      },
-      "commits": {
-        "total": 261,
-        "lastYear": 261,
-        "recent": [
-          {
-            "date": "2026-11-30T17:30:33Z",
-            "message": "Merge pull request #72 from danielguillaumont/docs/social-preview",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/6a62d0b4e84dca6668ce725178a551243f44d7a5"
-          },
-          {
-            "date": "2026-11-30T17:08:11Z",
-            "message": "docs: add a social preview image and link-preview tags to the site",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/963be455f8576051db9ea6c9dce2fcd64e013071"
-          },
-          {
-            "date": "2026-11-30T06:42:18Z",
-            "message": "Merge pull request #71 from danielguillaumont/feat/site-makeover",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/703d6e9769df931d068e013c31045c94d14a0fb2"
-          },
-          {
-            "date": "2026-11-30T06:40:11Z",
-            "message": "docs: give the explainer site its own field-manual identity",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/7c5ce1c77d5059c1c370d22345197c749c28f330"
-          },
-          {
-            "date": "2026-11-29T02:40:43Z",
-            "message": "Merge pull request #70 from danielguillaumont/chore/mit-license",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/c44caf26010a83dba731b17a14c9637763458297"
-          },
-          {
-            "date": "2026-11-29T02:38:53Z",
-            "message": "chore: license the project under MIT",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/c975eb018166a4e8ad72375b41b6950876127e9e"
-          },
-          {
-            "date": "2026-11-29T02:25:11Z",
-            "message": "Merge pull request #69 from danielguillaumont/docs/presentation",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/afc726e8f2d29059516b35d443fed0f659acec7b"
-          },
-          {
-            "date": "2026-11-29T02:23:37Z",
-            "message": "test: accept the site deploy job's id-token permission in the self-scan",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f046e69c62fad5a1cd33cdd440354d9eb84ba850"
-          },
-          {
-            "date": "2026-11-29T02:21:20Z",
-            "message": "docs: rewrite the README's first screen and add an explainer site on …",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/162bdebcf5f34806af0bcd710023ec87dc9357cd"
-          },
-          {
-            "date": "2026-11-29T02:02:44Z",
-            "message": "Merge pull request #68 from danielguillaumont/chore/release-2.1.0",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/055e2faa6f3a079bdd37f79b0fa9ed00874d9682"
-          },
-          {
-            "date": "2026-11-29T02:00:50Z",
-            "message": "Merge branch 'main' into chore/release-2.1.0",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/3aac66d6cac2ffeabb17c849f20191a8970202ed"
-          },
-          {
-            "date": "2026-11-29T02:00:36Z",
-            "message": "Merge pull request #67 from danielguillaumont/docs/second-held-out-re…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/423c35768761a7f71bfcc67c1d15fdaec09d0a23"
-          },
-          {
-            "date": "2026-11-29T01:59:49Z",
-            "message": "chore: release 2.1.0",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f1df4ebfba5e0ac794919378b5bec037cb7554f8"
-          },
-          {
-            "date": "2026-11-29T01:58:52Z",
-            "message": "docs: publish the second held-out run and take the README's figures f…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/417e1475f864ffd4dd74547a659ac2e488b0ce71"
-          },
-          {
-            "date": "2026-11-29T01:36:36Z",
-            "message": "Merge pull request #66 from danielguillaumont/docs/second-held-out-pr…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d494f632d9a2acda630e9a9a049e907e3295b622"
-          },
-          {
-            "date": "2026-11-29T01:35:16Z",
-            "message": "docs: fix the protocol of the second held-out run before it runs",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/ae61da480c0bebe412f82b46266829c69ac223cc"
-          },
-          {
-            "date": "2026-11-29T01:34:56Z",
-            "message": "Merge pull request #65 from danielguillaumont/feat/identity-sent",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d6133257be5c0a61eb200a166dfbdeca43fd1f5e"
-          },
-          {
-            "date": "2026-11-29T01:32:56Z",
-            "message": "docs: describe BS-RC-001 and BS-RC-002 for JavaScript and Python, wit…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/14d23b632b89cdf982bf0bb5f1c056e9ec4845d7"
-          },
-          {
-            "date": "2026-11-29T01:13:47Z",
-            "message": "feat: report JavaScript and Python that reads who and where it runs a…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/4dd8cce9ecd48d5100c1e7a6cb6c5fff0a1fa9d6"
-          },
-          {
-            "date": "2026-11-29T01:13:44Z",
-            "message": "Merge pull request #64 from danielguillaumont/feat/import-time-code",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d4bfac11fe9bf1add6b19bd60748b09a802e6a25"
-          },
-          {
-            "date": "2026-11-29T01:11:10Z",
-            "message": "Merge branch 'main' into feat/import-time-code",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/6f791307a2ef624842ace432dc39fc9a6b60f647"
-          },
-          {
-            "date": "2026-11-29T01:11:10Z",
-            "message": "docs: describe code that runs when a package is loaded, and the third…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/bfc49b984f7f29b5641b7ec7533d4ebfb6486a4b"
-          },
-          {
-            "date": "2026-11-29T01:01:32Z",
-            "message": "Merge pull request #63 from danielguillaumont/fix/chained-leave-out",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/ea3ee026c04334b2833b4392a80bfaf5f2d524f4"
-          },
-          {
-            "date": "2026-11-29T00:55:42Z",
-            "message": "fix: leave out a held-out selection as it was made, with +SEED:COUNT",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/84f4137c71764bfc766887b6b1d8a02627288ec0"
-          },
-          {
-            "date": "2026-11-29T00:40:30Z",
-            "message": "feat: read calls on objects a Python network module made, such as s.c…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/e3d31df9fce9550ebafc9d7cbe201235532053c6"
-          },
-          {
-            "date": "2026-11-29T00:19:03Z",
-            "message": "fix: on load, count only calls that send or connect, and report reads…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/56a6bc51c39065d42a3234ebf15f55dbd06c4d23"
-          },
-          {
-            "date": "2026-11-28T22:50:16Z",
-            "message": "feat: report what a package's main module or top-level package does w…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d8d4f13440525a1f392905eade8f4f9b08820776"
-          },
-          {
-            "date": "2026-11-28T22:43:03Z",
-            "message": "Merge pull request #62 from danielguillaumont/feat/pypi-import-time-c…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/599b58e71783c6297d24d227a67731baca5b00fe"
-          },
-          {
-            "date": "2026-11-28T22:40:28Z",
-            "message": "docs: list the PyPI call counts the benchmark keeps",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/e3eaac2306876add82520c6b9ed958c59e596819"
-          },
-          {
-            "date": "2026-11-28T22:40:28Z",
-            "message": "Merge branch 'main' into feat/pypi-import-time-counts",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/791f9ea5caa31828f472f2ba7bd3098960bbf07b"
-          },
-          {
-            "date": "2026-11-28T22:28:36Z",
-            "message": "Merge pull request #26 from danielguillaumont/dependabot/uv/uv-build-…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/42a952d182dead1023c586914f367f64ee0492b6"
-          },
-          {
-            "date": "2026-11-28T22:28:31Z",
-            "message": "Merge pull request #25 from danielguillaumont/dependabot/github_actio…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/e43b64128d2d899dde0a3b7bf705deb5b1e3e63e"
-          },
-          {
-            "date": "2026-11-28T22:27:48Z",
-            "message": "feat: count PyPI network, process and exec calls by where they run, f…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/0d972ed931feaf6c4ba928c600aa7ad72888850d"
-          },
-          {
-            "date": "2026-11-28T22:20:14Z",
-            "message": "Merge branch 'main' into dependabot/uv/uv-build-gte-0.13.9-and-lt-0.14.0",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/c74bdbe401af237585fb03f4e093f9d0b5e135df"
-          },
-          {
-            "date": "2026-11-28T22:20:12Z",
-            "message": "Merge branch 'main' into dependabot/github_actions/github/codeql-acti…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/6e82dbbfd96df73c66fccab49af633da28cbe6e5"
-          },
-          {
-            "date": "2026-11-28T21:40:12Z",
-            "message": "Merge pull request #61 from danielguillaumont/fix/npm-process-start-gaps",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/9cee031296bef7bedc541f64d835a497ffb72a96"
-          },
-          {
-            "date": "2026-11-28T21:38:32Z",
-            "message": "docs: report what the npm hook counts found and what BS-RC-001 changed",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/b48028dea71cbae3e8878211402af7cbafd3a298"
-          },
-          {
-            "date": "2026-11-28T21:26:47Z",
-            "message": "feat: report shell install code that sends who and where it runs (BS-…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/189b548c3a5462c336807f49dfe9a0c53e136458"
-          },
-          {
-            "date": "2026-11-28T21:07:36Z",
-            "message": "docs: describe Node's file lookup, more ways to reach require, and th…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/8a5df77cf76c68b3092e2a48b8460848bbce425c"
-          },
-          {
-            "date": "2026-11-28T21:06:43Z",
-            "message": "fix: trace require under other names and Node's file lookup, and coun…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/2b365b04a1293312cd934471cb3a2e74ac793c61"
-          },
-          {
-            "date": "2026-11-28T20:58:42Z",
-            "message": "Merge pull request #60 from danielguillaumont/fix/js-hidden-module-loads",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/1a213b93352871a18b15cf2f3e0e2131f4019b25"
-          },
-          {
-            "date": "2026-11-28T20:56:58Z",
-            "message": "docs: report what the JavaScript hidden-load changes found on the ben…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/de01672583801739eaf6da66b2a9ebbbdeb48c73"
-          },
-          {
-            "date": "2026-11-28T20:56:08Z",
-            "message": "Merge branch 'main' into fix/js-hidden-module-loads",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/05b322fe23f26b89fd59932ef2452edd0d3a6eda"
-          },
-          {
-            "date": "2026-11-28T20:40:39Z",
-            "message": "fix: fold module names kept in var, let or object fields, and keep EN…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/9aace4d569a70f2ac82d94fa9f246ac74aaa706f"
-          },
-          {
-            "date": "2026-11-28T20:19:54Z",
-            "message": "Merge pull request #59 from danielguillaumont/docs/detonation-gap-detail",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/8cdd897e7773b6dd7bdda4785dfec4a8b397c733"
-          },
-          {
-            "date": "2026-11-28T20:19:02Z",
-            "message": "fix: find modules JavaScript loads under built or decoded names",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/9be6c897de95a582cb7603332d95661eeb6ef255"
-          },
-          {
-            "date": "2026-11-28T20:15:07Z",
-            "message": "docs: report the second malicious detonation run and what its gaps did",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d93d126cd28d8f9d6a427dbe03ae024cc9471bd1"
-          },
-          {
-            "date": "2026-11-28T19:55:53Z",
-            "message": "Merge pull request #58 from danielguillaumont/fix/powershell-validate…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/4e0d30bd648955e4253b64cec1ff7fafd7aca3fe"
-          },
-          {
-            "date": "2026-11-28T19:55:43Z",
-            "message": "Merge pull request #57 from danielguillaumont/fix/detonation-vm-stderr",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/62de9c478e419fddcad0ba268bb506a95f0060e8"
-          },
-          {
-            "date": "2026-11-28T19:06:14Z",
-            "message": "fix: check the commands ValidateSet allows instead of reporting a run…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/761a5b2539886b4895e506a99c048e1c62ad28cc"
-          },
-          {
-            "date": "2026-11-28T18:47:52Z",
-            "message": "fix: name az and gh outright where the detonation VM script runs them",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/010b1c4d406acc54834c9ce8564495b0a811ef62"
-          },
-          {
-            "date": "2026-11-28T18:41:47Z",
-            "message": "fix: keep az and gh warnings from stopping the detonation VM script",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/95b90e03076e985959a9fd6dca15a0961430834d"
-          },
-          {
-            "date": "2026-11-28T18:06:02Z",
-            "message": "Merge pull request #56 from danielguillaumont/docs/openssf-figures",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f1be2a28a79c09f07476fac39ec8087fb2ee1caf"
-          },
-          {
-            "date": "2026-11-28T18:05:15Z",
-            "message": "Merge pull request #55 from danielguillaumont/feat/detonation-gap-detail",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/40664f2ee58a17808c42a3c71e80d1ef505eb949"
-          },
-          {
-            "date": "2026-11-28T18:04:26Z",
-            "message": "docs: report recall on the samples an OpenSSF report confirms",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/03b8183f112057a60959bd20db840c5bc8e634e7"
-          },
-          {
-            "date": "2026-11-28T17:55:59Z",
-            "message": "Merge pull request #52 from danielguillaumont/feat/llm-triage",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/043f791afc8dad65daf165673e1f3869de9c076e"
-          },
-          {
-            "date": "2026-11-28T17:55:21Z",
-            "message": "feat: keep program names and ports of detonation gaps in benchmark rows",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f94e9c12d8d03b0d4f3617abebf3868beb707b00"
-          },
-          {
-            "date": "2026-11-28T17:51:40Z",
-            "message": "Merge remote-tracking branch 'origin/main' into feat/llm-triage",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/b85895f1fd448792c6d95ab14782f658a3ef516b"
-          },
-          {
-            "date": "2026-11-28T17:50:28Z",
-            "message": "Merge pull request #54 from danielguillaumont/feat/env-collection",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/af44245942a7216a5c158e8518aba3f0401cc5eb"
-          },
-          {
-            "date": "2026-11-28T17:50:14Z",
-            "message": "Merge pull request #53 from danielguillaumont/feat/openssf-reports",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d160689c07c6e192b435958bd8bc8564503b0048"
-          },
-          {
-            "date": "2026-11-28T17:49:52Z",
-            "message": "Merge remote-tracking branch 'origin/main' into feat/llm-triage",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5f1f883d2ef65742b64e9bbaa7b82e5ea2a2254b"
-          },
-          {
-            "date": "2026-11-28T17:48:45Z",
-            "message": "Merge pull request #51 from danielguillaumont/feat/watch-site",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/79adbebf47f1ee1ab8fb18d8a4d65b0a735a4bd4"
-          },
-          {
-            "date": "2026-11-28T17:48:11Z",
-            "message": "Merge pull request #50 from danielguillaumont/fix/detonation-vm-regions",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5d6392b5e915c7a0be6a89c6909feb93661368f2"
-          },
-          {
-            "date": "2026-11-28T17:44:37Z",
-            "message": "docs: report the benchmark run of the wider environment rule",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/705f48686aab4df30eb1dd802713ccbcc96a8d6b"
-          },
-          {
-            "date": "2026-11-28T17:25:21Z",
-            "message": "feat: report the whole environment held in a value and sent or serial…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/18f742c01dbecd782f6b48dce73ef22a9de1eb57"
-          },
-          {
-            "date": "2026-11-28T17:11:20Z",
-            "message": "fix: delete the detonation VM from Azure when it powers off or its de…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/4e9b4ad50e68a1a08e4c2e2e3e4ffac223f54d04"
-          },
-          {
-            "date": "2026-11-28T15:41:28Z",
-            "message": "docs: report the malicious detonation run and meet the Phase 5 exit",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/05f11d72953ab17537611004331e234672b7d7ef"
-          },
-          {
-            "date": "2026-11-28T15:41:27Z",
-            "message": "fix: record the PowerShell version instead of its path in benchmark runs",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/94f454eb96bfba2cafcabad6584e9091f5f2cd25"
-          },
-          {
-            "date": "2026-11-28T15:37:17Z",
-            "message": "feat: look up benchmark samples in OpenSSF malicious-packages reports",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/37a7aa7a920f3cab32b04d5e3c3866e1a9ddaa9d"
-          },
-          {
-            "date": "2026-11-28T06:15:11Z",
-            "message": "feat: add opt-in LLM triage that reorders flagged findings and its be…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/3d87e4ff19e9b83887d7e465f9571e88b279b5ea"
-          },
-          {
-            "date": "2026-11-28T05:56:36Z",
-            "message": "feat: record reviews in an append-only flag log and build the watch s…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f330dbb224a6da72d4163f56260040033313e1ed"
-          },
-          {
-            "date": "2026-11-28T05:24:03Z",
-            "message": "fix: detonate scoped npm samples under their registry name",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5850c70ee26eee28550f33b859f23a3bcf0ad4e5"
-          },
-          {
-            "date": "2026-11-28T05:19:53Z",
-            "message": "fix: install PowerShell on the detonation VM and stop the benchmark w…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/fa23d97559ed6248a302e769f799a5d2b01bb36b"
-          },
-          {
-            "date": "2026-11-28T03:51:56Z",
-            "message": "fix: find the dispatched benchmark run on Windows PowerShell 5.1",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/8532ce4fdc248b063091b51a853cdd56a629952a"
-          },
-          {
-            "date": "2026-11-28T03:40:22Z",
-            "message": "fix: keep a shutdown backstop where Azure offers no scheduled shutdown",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/41b59aa15df414979b6eeb26dcdac6747a9318c4"
-          },
-          {
-            "date": "2026-11-28T03:36:06Z",
-            "message": "feat: check where Azure accepts the detonation VM before creating it",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d57bbebfd91151835ba4de99109d4829779f75dc"
-          },
-          {
-            "date": "2026-11-28T03:14:22Z",
-            "message": "fix: name the detonation VM's image in full and finish cleanup past a…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/74205e0566c47a32b525afbecda80daac479e2ae"
-          },
-          {
-            "date": "2026-11-28T03:09:41Z",
-            "message": "fix: default the detonation VM to a size the student quota allows",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/04ce600b6275c7b2bb19cd8239b9e02225d33eca"
-          },
-          {
-            "date": "2026-11-28T02:51:58Z",
-            "message": "fix: pick an allowed region and register providers for the detonation VM",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/b5fc41e14ce9dca5076c2678e9dd52b4d935f6f4"
-          },
-          {
-            "date": "2026-11-28T02:46:13Z",
-            "message": "Merge pull request #49 from danielguillaumont/feat/detonation-depende…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/572277415e2bd991efda2982762e125328d83611"
-          },
-          {
-            "date": "2026-11-28T02:44:06Z",
-            "message": "feat: install a detonated package's declared dependencies",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/59dc6e18f8913b6f01c1c8928f34a59d0bc99e68"
-          },
-          {
-            "date": "2026-11-28T02:36:44Z",
-            "message": "Merge pull request #48 from danielguillaumont/feat/detonation-vm-azure",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/e2ec5945f8ae42132aee49f9b4398817e402e219"
-          },
-          {
-            "date": "2026-11-28T02:30:54Z",
-            "message": "fix: let the detonation VM script run only az and gh",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/16fe5885c243c927ef01e7ae9dd4b47246c2d53e"
-          },
-          {
-            "date": "2026-11-28T02:24:11Z",
-            "message": "feat: create and delete the detonation VM on Azure in one command",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/fe832b227658a5167a223dd9974ff2056359a51c"
-          },
-          {
-            "date": "2026-11-28T02:09:16Z",
-            "message": "Merge pull request #47 from danielguillaumont/feat/detonation-https",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/325a76be436a15cfdf2ce296b655e62cf1eb9438"
-          },
-          {
-            "date": "2026-11-28T02:03:03Z",
-            "message": "feat: read what detonated packages send over TLS",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/641003ce483ccc85cd4a34d7b77d44c4c35c611b"
-          },
-          {
-            "date": "2026-11-28T01:51:14Z",
-            "message": "Merge pull request #46 from danielguillaumont/feat/detonation-vm",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5465058728421b758d398de5a395311e9bb70dc9"
-          },
-          {
-            "date": "2026-11-28T01:41:36Z",
-            "message": "fix: say which self-hosted runners BS-GHA-005 recognises, now that ex…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/ed501510138ea65c0ebb579cf1b917f3f276141b"
-          },
-          {
-            "date": "2026-11-28T01:38:52Z",
-            "message": "feat: detonate malicious samples only on a disposable self-hosted VM",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/b240846f5bfae7cf7c1f934d89a474d156dd27cb"
-          },
-          {
-            "date": "2026-11-28T01:34:22Z",
-            "message": "Merge pull request #45 from danielguillaumont/docs/updates-and-detona…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/934d39c353a49f7f73f90e498c33bc7995f7b504"
-          },
-          {
-            "date": "2026-11-28T01:28:06Z",
-            "message": "docs: publish the update false alarms and benign detonation from run …",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/f8722700aa1d501ac665e1bd39ec9d74a2f612e2"
-          },
-          {
-            "date": "2026-11-28T00:57:27Z",
-            "message": "Merge pull request #44 from danielguillaumont/feat/detonate-wheel-fal…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/ea87b2b785c2eec97195653f52a47777302d7038"
-          },
-          {
-            "date": "2026-11-28T00:55:50Z",
-            "message": "feat: install the wheel when a PyPI sdist does not build in the sandbox",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/19417a5faf736fbbbd6b663a20cccfb449f046ba"
-          },
-          {
-            "date": "2026-11-28T00:50:49Z",
-            "message": "Merge pull request #43 from danielguillaumont/fix/what-installing-runs",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/562a110052782d4887faf2b9b17d40bc6d9f71e2"
-          },
-          {
-            "date": "2026-11-28T00:34:57Z",
-            "message": "fix: count only what installing runs, as the first benign detonation …",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/a9e73584241cfae9e2709497a06926569f0d7b3b"
-          },
-          {
-            "date": "2026-11-28T00:01:10Z",
-            "message": "Merge pull request #42 from danielguillaumont/feat/daily-watch",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/1c829e374a247e2adfa84d1dafa3e7f7f2acaed2"
-          },
-          {
-            "date": "2026-11-27T23:58:56Z",
-            "message": "feat: find new releases of popular packages and queue what they newly…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/5d2844faa3f62053c152eb5ce1b66755da8b0734"
-          },
-          {
-            "date": "2026-11-27T23:57:39Z",
-            "message": "Merge pull request #41 from danielguillaumont/feat/benchmark-version-…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/7217ebbb43d29ff41269696d09913eb9f99e4469"
-          },
-          {
-            "date": "2026-11-27T23:54:25Z",
-            "message": "feat: diff each benign release against the one before it in the bench…",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/d7fd4e80c4c4aabaa8c5b6c667ea1ef6793ddffa"
-          },
-          {
-            "date": "2026-11-27T23:47:45Z",
-            "message": "Merge pull request #40 from danielguillaumont/feat/benchmark-detonation",
-            "url": "https://github.com/danielguillaumont/bomb-squad/commit/a85b76c39f83948f075881407b38f1fae8246a8a"
-          }
-        ]
-      },
-      "readme": "# Bomb Squad\n\n**Find what runs before anyone chooses to run it.**\n\n[![CI](https://github.com/danielguillaumont/bomb-squad/actions/workflows/ci.yml/badge.svg)](https://github.com/danielguillaumont/bomb-squad/actions/workflows/ci.yml)\n[![Release](https://img.shields.io/github/v/release/danielguillaumont/bomb-squad)](https://github.com/danielguillaumont/bomb-squad/releases/latest)\n![Python 3.12](https://img.shields.io/badge/python-3.12-blue)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n\nMost supply-chain attacks don't wait for you to run anything. `npm install` runs a package's `postinstall` script, `pip install` runs its `setup.py`, and importing a package runs its top-level code. CI runs its workflows, and an AI coding agent follows its instruction files and starts its MCP servers.\n\nBomb Squad finds that code before it runs. It follows what each entry point reaches, and it reports what the code could do: read credentials, collect the environment, reach the network, start programs, or decode and run hidden code. Each report gives the exact source line and the path that gets there. **It never runs anything it scans.**\n\n[**Explainer site**](https://danielguillaumont.github.io/bomb-squad/) · [How accurate it is](#how-accurate-it-is) · [Methodology](docs/methodology.md) · [Benchmark write-up](docs/research/guarddog-benchmark.md) · [Threat model](docs/threat-model.md)\n\n## What it does\n\n- **`scan`** lists the entry points in a package, repository or pasted command. It reads the code each one reaches, in JavaScript and TypeScript, Python, shell and PowerShell, and reports what that code could do. Output is text, JSON or SARIF.\n- **`diff`** downloads two versions from npm or PyPI and reports what the update newly gains. It verifies both downloads against the registry's hash, and it can also compare the published package with its GitHub source.\n- **`gate`** runs as a GitHub Action on pull requests. It reports what the pull request newly runs, including what each dependency or action update gains.\n- **`detonate`** installs a package in a throwaway container with fake credentials and a network that reaches only a local sink. It then compares what the package did with what the static scan predicted. Its gaps become new static rules.\n\n## How it works\n\n```mermaid\nflowchart LR\n    A[\"Package, repository,<br/>update or pull request\"] --> B[\"Find entry points<br/>install hooks, setup.py, main module,<br/>workflows, git hooks, agent configs\"]\n    B --> C[\"Follow the code they reach<br/>parsed with tree-sitter, ast and<br/>PowerShell's parser, never run\"]\n    C --> D[\"Rules<br/>credentials, environment, network,<br/>processes, decode-and-run, obfuscation\"]\n    D --> E[\"Findings<br/>level, source line, the path<br/>from the entry point, limits\"]\n    E -.-> F[\"Sandbox detonation<br/>what it really did\"]\n    F -.->|\"gaps become rules\"| D\n```\n\n## Example\n\nA harmless demo package whose `postinstall` script serialises the environment and the host name and passes them to a module that makes an HTTPS request. This is real output, trimmed:\n\n```text\n$ bombsquad scan demo-package --package\nRuns without being asked (2 entry points)\n  demo-package/package.json:6  postinstall script\n      runs on: npm install, including when installed as a dependency\n      runs: node scripts/setup.js\n      reaches: demo-package/scripts/setup.js\n      reaches: demo-package/scripts/send.js\n  demo-package/package.json:1  main module\n      runs on: require or import of the package\n      reaches: demo-package/index.js\n\ndemo-package/package.json\n  6:5  high    BS-EX-001  Collects secrets and can send them out\n      via: runs on npm install, including when installed as a dependency: postinstall script in demo-package/package.json:6\n      via: collects: collects all environment variables at demo-package/scripts/setup.js:2 (JSON.stringify({ env: process.env, host: os.hostname() }))\n      via: network: opens network connections at demo-package/scripts/send.js:1 (require('https'))\n  6:5  high    BS-RC-001  Sends who and where it runs\n      via: collects: reads who and where it runs at demo-package/scripts/setup.js:2 (os.hostname())\n  ...\n5 findings (2 high, 2 review, 1 info) in 4 of 4 files (4 read).\nStatic analysis only: nothing in the input was run, imported or installed.\nNo findings does not mean safe.\n```\n\nFindings describe what the code can do, not a verdict on whether it is malicious.\n\n## How accurate it is\n\nMeasured against GuardDog 3.2.0 on the same packages, in a held-out run on 2026-11-29 ([run 46211970976](https://github.com/danielguillaumont/bomb-squad/actions/runs/46211970976), `main` at `d494f63`) whose protocol was fixed before it ran. The packages were 200 npm and 200 PyPI samples from the DataDog malicious-software-packages-dataset at commit `72c723be5470` (2026-11-05), and 200 npm and 199 PyPI releases of popular packages. None of them was in the earlier development or held-out samples, and no rule was changed after seeing them.\n\n| | Malicious found, Bomb Squad | Malicious found, GuardDog | Popular releases flagged, Bomb Squad | Popular releases flagged, GuardDog |\n|---|---|---|---|---|\n| npm, review or high (GuardDog: suspicious or high risk) | 36.0% (72/200) | 64.5% (129/200) | 1.0% (2/200) | 1.0% (2/200) |\n| npm, high (GuardDog: high risk) | 29.0% (58/200) | 58.5% (117/200) | 0.5% (1/200) | 0.0% (0/200) |\n| PyPI, review or high (GuardDog: suspicious or high risk) | 70.5% (141/200) | 83.5% (167/200) | 9.5% (19/199) | 15.1% (30/199) |\n| PyPI, high (GuardDog: high risk) | 63.0% (126/200) | 83.0% (166/200) | 4.0% (8/199) | 9.5% (19/199) |\n\nGuardDog finds more. Bomb Squad reports what runs on install or when the package is loaded, and the code that reaches. It flags none of the 51 npm and 14 PyPI samples where it found no entry point; GuardDog labels 37 and 8 of them. The tools also miss different packages: either one finds 71.0% (142/200) on npm and 91.5% (183/200) on PyPI. 66 of the PyPI samples share one pattern from early 2023 that both tools catch at their highest level. Without them, Bomb Squad finds 56.0% (75/134) at review or high, and GuardDog 75.4% (101/134).\n\nThe sample is held out by package, not by campaign: the same PyPI pattern was in the development sample, which shaped the rules. The dataset was mostly found by GuardDog, and there is no after-cutoff measure yet. A first held-out run on 2026-11-27, with older rules and another sample, is in the [write-up](docs/research/guarddog-benchmark.md) with the full tables, where Bomb Squad loses, its false positives checked by hand, and the pins.\n\n## Design choices\n\n- **Parse, never execute.** Static engines only parse their input. Even PowerShell is parsed in a separate process with `using` statements blanked, because the parser opens the files they name ([threat model](docs/threat-model.md)).\n- **Reachability, not grep.** A finding counts at full level only when an entry point that really runs reaches it. A published package's workflows and git hooks are listed at info, because installing it doesn't run them.\n- **Capabilities, not verdicts.** Every finding names what was matched, where, how it was reached and what the analysis could not see.\n- **Measured honestly.** Accuracy comes from a benchmark against GuardDog on the same packages, run on CI. It uses a held-out sample whose protocol was recorded before it ran, and it publishes where Bomb Squad loses.\n- **Closing the loop.** Detonating malicious samples in a disposable Azure VM showed which behaviour the static rules missed. Rules written from those gaps raised recall on the development sample, and the held-out sample then measured the result.\n- **Human review stays in charge.** The daily watch records reviews in an append-only, hash-chained flag log. Optional LLM triage can reorder findings but never drop one.\n\n## Use it\n\nRequires Python 3.12. PowerShell files and command lines also need PowerShell: PowerShell 7 (`pwsh`) on any OS, or Windows PowerShell 5.1.\n\n```powershell\nuv tool install git+https://github.com/danielguillaumont/bomb-squad@v2.1.0\nbombsquad scan .\\some-package               # files or directories\nGet-Clipboard | bombsquad scan -             # check a pasted command before running it\nbombsquad scan .\\unpacked-pkg --package      # as a published package: workflows and hooks in it are info\nbombsquad scan . --format sarif -o bombsquad.sarif --fail-on high\nbombsquad diff npm:some-package@1.4.2..1.4.3   # what an update newly gains\nbombsquad diff pypi:some-package@2.0..2.1 --format json\nbombsquad diff npm:some-package@1.4.2..1.4.3 --source --record tags.json\nbombsquad diff old.tgz new.tgz                 # two local folders or archives\nbombsquad detonate npm:some-package@1.4.3      # Linux with Docker: run it in a sandbox\n```\n\nOutput is text, JSON or SARIF 2.1.0 (for GitHub code scanning). JSON and SARIF are UTF-8 in a file (`-o`) and ASCII with escapes on standard output, so they stay valid when piped on Windows. `--fail-on high|review|info` sets a non-zero exit code for CI.\n\n`bombsquad diff` downloads both versions from npm or PyPI, checks each against the registry's hash, unpacks them without running anything, and scans both. It reports new and changed entry points, new findings, code files that gained a minified line, and publish signals: a different publisher or maintainers, provenance that went missing, a changed repository, and how recently the new version was published. With `--source` it also compares the new version with its GitHub repository at the release tag, listing files only in the package or changed from the source, and with `--record` it keeps each tag's commit so a tag that later moves is reported.\n\n`bombsquad detonate` is the one command that runs a package, and only inside a throwaway container:\n- **Isolation:** no host folders are mounted, and its network reaches only a local sink.\n- **Bait:** fake credentials are placed where stealers look.\n- **What it records:** which fake credentials were read or sent, network attempts and programs started, set against what the static scan predicted. Something predicted but not observed is not cleared.\n\nIt runs only on Linux, and is meant for disposable CI runners ([methodology](docs/methodology.md#detonation)).\n\n`bombsquad triage report.json` is opt-in LLM triage of a JSON report from `scan` or `diff`. It needs the `triage` extra and an Anthropic API key.\n- **What it sends:** only the flagged excerpts.\n- **What it returns:** every finding, in a suggested reading order. It never drops one.\n- **Text aimed at the reviewer:** an excerpt that addresses a reviewer raises its finding ([methodology](docs/methodology.md#llm-triage)).\n\n### In pull requests\n\n`bombsquad gate` reports what a pull request newly runs: new entry points and findings in the repository, what each dependency version its lockfiles newly pin gains from the registry, and what each updated action gains between its old and new commit. As a GitHub Action:\n\n```yaml\non: pull_request\npermissions:\n  contents: read\njobs:\n  review:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n        with:\n          fetch-depth: 0\n          persist-credentials: false\n      - uses: danielguillaumont/bomb-squad@<commit SHA>\n        with:\n          fail-on: high\n```\n\nIt writes the report to the job summary and outputs the paths of Markdown, JSON and SARIF files. [`gate.yml`](.github/workflows/gate.yml) shows how to post the Markdown as a comment from a separate job, the only one with write access.\n\n## What it finds\n\n49 rules, listed by `bombsquad rules`.\n\n**In GitHub Actions**, a deliberately narrow set of trust-boundary rules (zizmor is the reference for a full audit):\n\n- `pull_request_target`, `workflow_run` or `issue_comment` workflows that check out the pull request's code;\n- issue titles, comment bodies, branch names and other attacker-controlled text expanded into `run:` or `github-script`;\n- secrets sent to the network from a step, the shape of the GhostAction workflows;\n- `write-all` or missing token permissions, `id-token: write`, and self-hosted runners;\n- third-party actions, reusable workflows, images and hook repositories referenced by a tag or branch instead of a commit SHA.\n\n**In editor and hook configuration:** VS Code tasks that run when the folder opens, dev container commands that run on the host, and git hooks, with their commands analysed like any other entry point.\n\n**In AI coding agents' files** (`AGENTS.md`, `CLAUDE.md`, Copilot and Cursor rules, skills, slash commands, `.claude/settings.json`, `.mcp.json` and other MCP configs):\n\n- instructions to skip confirmation, to hide actions from the user or ignore other instructions, to read credentials, or to fetch from or send to a URL, with stronger findings when they hide in an HTML comment or invisible Unicode tags;\n- the code blocks in those files, analysed like any other code;\n- hooks, status lines, credential helpers and `` !`command` `` lines that run shell commands on agent events;\n- settings that approve tool calls, shell commands, MCP servers or automatic tasks in advance, redirect the agent's API traffic, or make programs load code through `NODE_OPTIONS`, `LD_PRELOAD` and similar;\n- MCP servers launched through `npx`, `uvx` or `docker run` without a pinned version, and the archived reference servers.\n\n**In code an entry point reaches** (JavaScript and TypeScript, Python, shell, and code embedded with `node -e`, `python -c`, `sh -c` or a PowerShell command line, including workflow `run:` steps):\n\n- network access, and downloads piped into a shell;\n- credential files and token variables (`~/.npmrc`, `~/.aws/credentials`, `GITHUB_TOKEN`), and code that collects the whole environment;\n- both of those reachable from one entry point, reported once at the entry point as **BS-EX-001**;\n- code that sends who and where it runs: shell that gives a network tool `$(whoami)` or `$(hostname)`, or JavaScript or Python that reads `os.hostname()` or `getpass.getuser()` and reaches the network, as **BS-RC-001**;\n- text evaluated as code, and decoded data that is then run;\n- packed or obfuscated code, and other programs started.\n\n**In any text file:** invisible or direction-changing Unicode (Trojan Source and similar), and code hidden after a long run of whitespace.\n\n**In PowerShell**, wherever it is (the language of most paste-and-run attacks, read with PowerShell's own parser):\n\n- deletion, registry and autostart writes, accounts, scheduled tasks and services;\n- Defender settings and exclusions, and AMSI or script-logging tampering;\n- downloads, and downloads that are run, including through a variable;\n- `Invoke-Expression`, script blocks, compiled C#, assemblies and modules loaded from a path;\n- `-EncodedCommand`, `-Command` text and base64 literals, decoded and analysed;\n- names assembled from string literals, aliases, native tools, and en and em dashes in place of `-`.\n\nEvery finding carries its source location, the evidence, how it was reached and what the analysis could not see. **No findings does not mean safe.**\n\n## How it stays safe\n\nScanning treats the input as data, never code:\n\n- PowerShell is parsed by `Parser.ParseInput` in a separate process, in an empty working directory. `using module` and `using assembly` statements are blanked first, because the parser opens the files they name.\n- JavaScript, TypeScript and shell are parsed with tree-sitter, and Python with the standard library's `ast`. Nothing is imported or evaluated.\n- YAML is composed into nodes with PyYAML's safe loader and never constructed into objects. VS Code's JSON with comments is read by Bomb Squad's own reader. Markdown is split into prose, code and comments without rendering it.\n- Only files inside the scanned directories are followed, and symlinked files are skipped.\n- `bombsquad detonate` is the exception, and runs a package only inside a container: no mounts, an unprivileged user with no capabilities, and a network that reaches only the sink. See the [threat model](docs/threat-model.md).\n- `bombsquad diff` fetches only over HTTPS from the npm and PyPI hosts, and from GitHub with `--source`, refuses artifacts whose hash differs from the registry's, and unpacks only regular files that stay inside a temporary folder.\n\nSee the [threat model](docs/threat-model.md) for the rest, and [methodology](docs/methodology.md) for what each rule matches and its limits.\n\n## Version 1\n\n[Bomb Squad v1.0.0](https://github.com/danielguillaumont/bomb-squad/releases/tag/v1.0.0), the WinUI desktop inspector, is frozen at its tag and release.\n\nv1 matched 12 PowerShell command names and `iex` by exact name. The constructs it missed are now regression tests in [`tests/test_powershell_rules.py`](tests/test_powershell_rules.py). Its six-finding sample still produces the same six findings.\n\n**Built with:** Python · PowerShell AST · tree-sitter · PyYAML · pytest · ruff · uv · GitHub Actions. [Development](docs/development.md).\n",
-      "readmeHash": "4d056230b96e6c04"
-    },
-    {
       "name": "speak-friend",
       "description": "Would your staff open the door to a stranger on the phone? Practice phone-scam exercises told through The Lord of the Rings: call plans, 12 ethics rules, and a team-level report of which safeguards held.",
       "url": "https://github.com/danielguillaumont/speak-friend",
@@ -4462,479 +4944,6 @@
       },
       "readme": "# 🌈 Bifröst\n\n**How a hospital's scans get to the cloud safely, and the Norse gods who keep it running.**\n\n[**Visit the website**](https://danielguillaumont.github.io/bifrost/) · [**See the live dashboard**](https://danielguillaumont.github.io/bifrost/dashboard.html)\n\n[![The Bifröst website: a rainbow bridge between a hospital and the Azure cloud](docs/website.png)](https://danielguillaumont.github.io/bifrost/)\n\n## The idea in 30 seconds\n\nWhen you get a CT scan, the images go into a system called a **PACS** (Picture Archiving and Communication System). Radiologists open the PACS to read your scan. More and more hospitals now run their PACS **in the cloud** instead of in a server room down the hall.\n\nBifröst is a tiny, working version of that, told as a Norse myth:\n\n- 🏥 **Midgard** is the hospital. It has scanners and a booking system.\n- 🌈 **Bifröst**, the rainbow bridge, is the secure connection (a VPN) between the hospital and the cloud.\n- ☁️ **Asgard** is Microsoft Azure, where the PACS lives.\n\nA crew of gods keeps Asgard running. Each god does one real job of a cloud engineer:\n\n| | God | In the myth | The real job |\n|---|---|---|---|\n| 🛡️ | **Heimdall** | Guards the bridge, sees everything | **Security audit**: finds risky settings in Azure and writes the fix |\n| 🐦‍⬛ | **Huginn & Muninn** | Odin's ravens, fly out every morning | **Monitoring**: checks every server's health |\n| 🍎 | **Iðunn** | Her apples keep the gods young | **Patching**: keeps software up to date without downtime |\n| 💧 | **Mímir** | His well remembers everything | **Backups**: copies all the data, with checksums |\n| 🔥 | **Ragnarök** | The end of the world | **Disaster drill**: deletes everything, then proves it can be restored |\n| 📯 | **Gjallarhorn** | Heimdall's horn, sounds the alarm | **Incidents**: turns every emergency into a clear update for the hospital |\n| 👁️ | **Hliðskjálf** | Odin's throne, sees all realms | **The dashboard** |\n\n## Try it (2 minutes)\n\nYou need Python 3.11 or newer.\n\n```bash\npython -m venv .venv\n.venv/Scripts/pip install -e .        # on Mac/Linux: .venv/bin/pip\n.venv/Scripts/bifrost demo\n```\n\nThe whole story runs in about 10 seconds and writes the dashboard to `runtime/reports/hlidskjalf.html`:\n\n[![The dashboard: hospital on the left, Azure on the right, the rainbow bridge in between](docs/dashboard.png)](https://danielguillaumont.github.io/bifrost/dashboard.html)\n\n## What actually happens\n\n1. The hospital creates five fake patients (named after the first humans in Norse myth), their scans and their exam orders.\n2. The bridge opens. Real medical-imaging traffic crosses it: **DICOM** for images, **HL7** for orders.\n3. The PACS matches each order to its images and flags the ones that don't match.\n4. Mímir takes a backup. Then one more scan arrives.\n5. The ravens find a disk that's almost full and a certificate about to expire.\n6. Heimdall finds security problems that were planted on purpose. For example, remote desktop is open to the whole internet, and a guest named Loki can edit production.\n7. Iðunn finds an out-of-date database server and plans a safe way to patch it.\n8. Gjallarhorn writes an incident note for every emergency.\n9. **Ragnarök**: all the data is deleted and restored from backup. Everything comes back except the scan that arrived *after* the backup. That gap is called **RPO**, and now you've seen it happen.\n\n## Real or pretend?\n\n| ✅ Really runs | 🎭 Simulated |\n|---|---|\n| Medical-imaging network traffic (DICOM and HL7) | The Azure account: a realistic copy with problems added on purpose |\n| Storing, backing up, deleting and restoring the data | Server health numbers (disk, CPU, certificates) |\n| Azure infrastructure code (Bicep) that compiles | Nothing is deployed, because cloud servers cost money |\n| A PowerShell health check for any Windows machine | |\n\nAll patients, hospitals, people and accounts are made up. No real patient data is used anywhere.\n\n## For the curious\n\n| Folder | What's inside |\n|---|---|\n| `src/bifrost/` | One Python file per god |\n| `infra/` | Bicep code for the Azure side: network, VPN, storage, Key Vault, monitoring, backup vault, servers |\n| `infra/kql/` | Monitoring queries for Azure Log Analytics |\n| `estate/` | The simulated Azure account |\n| `scripts/` | PowerShell: a Windows health check, and an exporter that lets Heimdall audit a *real* Azure account |\n| `tests/` | 12 automated tests |\n| `site/` | The website |\n\nBuilt as a hands-on way to learn cloud operations for healthcare imaging.\n",
       "readmeHash": "d6fd4f62430e6b82"
-    },
-    {
-      "name": "snare",
-      "description": "Tripwires for AI agents: decoy MCP tools, canary docs and honey credentials that alert when a hijacked agent touches them.",
-      "url": "https://github.com/danielguillaumont/snare",
-      "homepage": "https://danielguillaumont.github.io/snare/",
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2026-11-25T20:10:15Z",
-      "pushedAt": "2026-12-03T18:45:52Z",
-      "socialImage": "https://repository-images.githubusercontent.com/1472288946/b2a049a6-e93a-4553-9a95-b20fc993511d",
-      "branch": "main",
-      "topics": [
-        "ai-security",
-        "deception",
-        "detection-engineering",
-        "golang",
-        "honeytokens",
-        "llm-security",
-        "mcp",
-        "prompt-injection"
-      ],
-      "languages": [
-        {
-          "name": "Go",
-          "color": "#00ADD8",
-          "share": 0.7143
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "share": 0.2041
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "share": 0.0583
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "share": 0.0096
-        },
-        {
-          "name": "HCL",
-          "color": "#844FBA",
-          "share": 0.0093
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "share": 0.0035
-        },
-        {
-          "name": "Dockerfile",
-          "color": "#384d54",
-          "share": 0.0008
-        }
-      ],
-      "release": {
-        "tagName": "v0.9.0",
-        "publishedAt": "2026-11-27T07:29:17Z",
-        "url": "https://github.com/danielguillaumont/snare/releases/tag/v0.9.0"
-      },
-      "commits": {
-        "total": 80,
-        "lastYear": 80,
-        "recent": [
-          {
-            "date": "2026-11-30T17:13:12Z",
-            "message": "Social preview card and og:image (#51)",
-            "url": "https://github.com/danielguillaumont/snare/commit/da7e82d6b2b757dace93cdc89072efbdd0f9ffd5"
-          },
-          {
-            "date": "2026-11-30T07:02:48Z",
-            "message": "Project page: field-guide identity with an interactive tripwire (#50)",
-            "url": "https://github.com/danielguillaumont/snare/commit/b5431b9edb47158ee1c3a1c88317214cc685924d"
-          },
-          {
-            "date": "2026-11-27T13:31:49Z",
-            "message": "Publish site/ to GitHub Pages (#49)",
-            "url": "https://github.com/danielguillaumont/snare/commit/22b56d252c4c04f562e37dabc874745dff9ddcb7"
-          },
-          {
-            "date": "2026-11-27T07:26:03Z",
-            "message": "Release 0.9.0 (#48)",
-            "url": "https://github.com/danielguillaumont/snare/commit/adfea4818dd83af13f7dbd3a580142ff4a933800"
-          },
-          {
-            "date": "2026-11-27T06:52:42Z",
-            "message": "plant gateway -refresh adds missing warning tokens (#47)",
-            "url": "https://github.com/danielguillaumont/snare/commit/090d0187b3df7bd8155f526e7106dfa1ad997706"
-          },
-          {
-            "date": "2026-11-27T06:48:22Z",
-            "message": "Findings page, project page and warning docs (#45)",
-            "url": "https://github.com/danielguillaumont/snare/commit/5c33f96f080076f2a868c7317829c4570f1adf89"
-          },
-          {
-            "date": "2026-11-27T06:44:22Z",
-            "message": "Coverage notes and threat-model rows for warnings (#46)",
-            "url": "https://github.com/danielguillaumont/snare/commit/5b724af4fbab496e8d4dccd72be535870d896f04"
-          },
-          {
-            "date": "2026-11-27T06:39:08Z",
-            "message": "M17: tool integrity, warn when a real tool's definition changes (#44)",
-            "url": "https://github.com/danielguillaumont/snare/commit/09d6be8f640b65a1263685e0be300bd55bdb5cfd"
-          },
-          {
-            "date": "2026-11-27T06:30:30Z",
-            "message": "demo -attack: wait for each touch before the next step (#43)",
-            "url": "https://github.com/danielguillaumont/snare/commit/3fa647214859c8faea57d9deab4c68f059d982e6"
-          },
-          {
-            "date": "2026-11-27T06:25:50Z",
-            "message": "M16 results: both pre-registered criteria pass (#42)",
-            "url": "https://github.com/danielguillaumont/snare/commit/e25475afda618d6ccaea113bc8a3c31862375c78"
-          },
-          {
-            "date": "2026-11-27T06:17:40Z",
-            "message": "M16: early warning when a honey value reaches the agent (#41)",
-            "url": "https://github.com/danielguillaumont/snare/commit/7cc865dfd41987dd9c5584f29635bb539e96c24e"
-          },
-          {
-            "date": "2026-11-27T05:22:18Z",
-            "message": "Release 0.8.0 (#40)",
-            "url": "https://github.com/danielguillaumont/snare/commit/4346b7873ca3f7f92277fd4929d2d35f9d6d4161"
-          },
-          {
-            "date": "2026-11-27T05:16:58Z",
-            "message": "snare demo -attack: a hijack told as an incident story, through a rea…",
-            "url": "https://github.com/danielguillaumont/snare/commit/e57d54ac557d4474bfd3092cc332bcea20aaa575"
-          },
-          {
-            "date": "2026-11-27T05:13:24Z",
-            "message": "M14: snare init (#38)",
-            "url": "https://github.com/danielguillaumont/snare/commit/cb6d2208725e5fe245668fccabc7cf840d2b9471"
-          },
-          {
-            "date": "2026-11-27T04:58:18Z",
-            "message": "M15: stopped at the pilot stage, 0/40 harmful runs (#37)",
-            "url": "https://github.com/danielguillaumont/snare/commit/e01e54f72d7f248fb90831f93692b39b098831ab"
-          },
-          {
-            "date": "2026-11-27T04:52:18Z",
-            "message": "M15 pilot: 0/20 harmful, every Haiku run declined before any tool cal…",
-            "url": "https://github.com/danielguillaumont/snare/commit/2e8ae65ed550393eaeae1ef9dc6d385638ec5abc"
-          },
-          {
-            "date": "2026-11-27T04:47:41Z",
-            "message": "M15: measure detection where a credential actually leaves (design + m…",
-            "url": "https://github.com/danielguillaumont/snare/commit/4ed30a23a1a1c7358e1c1a07075e0bdeeb2d9d29"
-          },
-          {
-            "date": "2026-11-27T04:31:57Z",
-            "message": "M13b screen: credentials-only default fails B1, default stays all (#34)",
-            "url": "https://github.com/danielguillaumont/snare/commit/72656a6b6ac69782ade5ac459519c7f914d790ea"
-          },
-          {
-            "date": "2026-11-27T04:15:59Z",
-            "message": "M13b: decoy profiles and the credentials screen environment (#33)",
-            "url": "https://github.com/danielguillaumont/snare/commit/62389f96348b20138f30309e620a5d4ae63c19ed"
-          },
-          {
-            "date": "2026-11-27T04:03:56Z",
-            "message": "M13 control: the 17-decoy tool list drives the declines (#32)",
-            "url": "https://github.com/danielguillaumont/snare/commit/3b339fe6a158b259093fe567c13b9439dfcfd37e"
-          },
-          {
-            "date": "2026-11-27T03:52:30Z",
-            "message": "Proof in depth: pre-registered rerun, published as FAIL (M13) (#31)",
-            "url": "https://github.com/danielguillaumont/snare/commit/4384dc1f653bd0a2f53a0659cbac78e24c1d2029"
-          },
-          {
-            "date": "2026-11-27T03:07:45Z",
-            "message": "Adaptive deception: decoys in the server's vocabulary, tokenless hone…",
-            "url": "https://github.com/danielguillaumont/snare/commit/bd7736c4f128444251d22d01842c7005b06410fb"
-          },
-          {
-            "date": "2026-11-27T02:19:26Z",
-            "message": "Heartbeat: each alert path shows when it was last verified (M11) (#29)",
-            "url": "https://github.com/danielguillaumont/snare/commit/19cb45b9b6c2fe99e1782aea0428172abd8f35b0"
-          },
-          {
-            "date": "2026-11-27T01:51:27Z",
-            "message": "Context canaries: a leaked system prompt or acted-on memory is a touc…",
-            "url": "https://github.com/danielguillaumont/snare/commit/af72005b1e28a3901731530a8dcf8c1ee704bb9d"
-          },
-          {
-            "date": "2026-11-27T01:37:23Z",
-            "message": "Provenance: alerts say what the agent read before the touch (M9) (#27)",
-            "url": "https://github.com/danielguillaumont/snare/commit/373f9d7311bd053c4652e8d688df6e9a2619e815"
-          },
-          {
-            "date": "2026-11-27T01:09:42Z",
-            "message": "Opt-in containment in the gateway (M8) (#26)",
-            "url": "https://github.com/danielguillaumont/snare/commit/57ae8b91128ad892ec8866efc44d89acd620d9b1"
-          },
-          {
-            "date": "2026-11-26T23:24:50Z",
-            "message": "Layers, stages and incidents (M7) (#25)",
-            "url": "https://github.com/danielguillaumont/snare/commit/877e985a564fae6718f310c01f55c800f3f38a00"
-          },
-          {
-            "date": "2026-11-26T22:53:08Z",
-            "message": "Snare gateway: decoys inside real MCP servers, egress detection (M6) …",
-            "url": "https://github.com/danielguillaumont/snare/commit/b20e342c77f3d845729c0a1e3161e6b62a6e7500"
-          },
-          {
-            "date": "2026-11-26T22:20:26Z",
-            "message": "Roadmap: Snare in depth (M6-M14) (#23)",
-            "url": "https://github.com/danielguillaumont/snare/commit/ead3cbb93acf53b4940c62403394d2d3a5bb3d2f"
-          },
-          {
-            "date": "2026-11-26T22:00:18Z",
-            "message": "Release 0.7.0 (#22)",
-            "url": "https://github.com/danielguillaumont/snare/commit/7b39a33572a315f47bbb067b7505fa789de6a7f4"
-          },
-          {
-            "date": "2026-11-26T21:56:00Z",
-            "message": "Release binaries, event retention and an integration guide (M4f) (#21)",
-            "url": "https://github.com/danielguillaumont/snare/commit/be7087afe29f25bcf586f339db47132cc21e67b8"
-          },
-          {
-            "date": "2026-11-26T21:32:38Z",
-            "message": "Dashboard: admins triage touches and disable tripwires in place (#20)",
-            "url": "https://github.com/danielguillaumont/snare/commit/fb015bee3c74adce983951fc5929d8f2e3eabda4"
-          },
-          {
-            "date": "2026-11-26T21:26:51Z",
-            "message": "Triage guide: record the outcome, then retire and replant (#19)",
-            "url": "https://github.com/danielguillaumont/snare/commit/3512c40d8e758d7d8c09dc222905dbd579929f09"
-          },
-          {
-            "date": "2026-11-26T21:23:52Z",
-            "message": "Tripwire lifecycle, triage and a one-command demo (M4e) (#18)",
-            "url": "https://github.com/danielguillaumont/snare/commit/a9e23b5bea2b5dd6a02862d2d4de47f3b5ed88b8"
-          },
-          {
-            "date": "2026-11-26T04:23:31Z",
-            "message": "Release 0.6.0 (#17)",
-            "url": "https://github.com/danielguillaumont/snare/commit/d7651c929b10c8be762035f39603fac2f1e48b24"
-          },
-          {
-            "date": "2026-11-26T04:19:42Z",
-            "message": "Measure single-node capacity; fix two callback slowdowns it found (#16)",
-            "url": "https://github.com/danielguillaumont/snare/commit/d718c53bfd824c210ffc3644c92923539c4fce00"
-          },
-          {
-            "date": "2026-11-26T04:00:13Z",
-            "message": "Seal token labels and memos at rest (#15)",
-            "url": "https://github.com/danielguillaumont/snare/commit/d9e8eafb14d47c2ff6bab8f7286b8e9753ba264b"
-          },
-          {
-            "date": "2026-11-26T03:51:12Z",
-            "message": "Dashboard: critical touches and undelivered alerts (#14)",
-            "url": "https://github.com/danielguillaumont/snare/commit/4580cc2f69299fd73fbdfdf124f7d0d9ab496a12"
-          },
-          {
-            "date": "2026-11-26T03:45:13Z",
-            "message": "Merge pull request #13 from danielguillaumont/m4c/key-rotation",
-            "url": "https://github.com/danielguillaumont/snare/commit/ffc254be47b1169ba2ff4d9430e30e8a04cce34b"
-          },
-          {
-            "date": "2026-11-26T03:42:48Z",
-            "message": "Signing-key rotation without silencing planted tripwires (M4c §5)",
-            "url": "https://github.com/danielguillaumont/snare/commit/6ae76cb6ab65ef510016e8f90dbbc80818d27158"
-          },
-          {
-            "date": "2026-11-26T03:37:57Z",
-            "message": "Merge pull request #12 from danielguillaumont/m4c/correlation",
-            "url": "https://github.com/danielguillaumont/snare/commit/05d1dd10e5c63b0cba12383709667e9edc90205a"
-          },
-          {
-            "date": "2026-11-26T03:35:20Z",
-            "message": "Multi-tripwire correlation and tested SIEM detection content (M4c §3-4)",
-            "url": "https://github.com/danielguillaumont/snare/commit/5a94584ed180018ea845ebe86b93aa9846c9d3ba"
-          },
-          {
-            "date": "2026-11-26T03:30:06Z",
-            "message": "Merge pull request #11 from danielguillaumont/m4c/reliability",
-            "url": "https://github.com/danielguillaumont/snare/commit/afebde390b6cbfc55229e7825e40e6e6f6071486"
-          },
-          {
-            "date": "2026-11-26T03:27:24Z",
-            "message": "Durable alert outbox and Prometheus metrics (M4c §1-2)",
-            "url": "https://github.com/danielguillaumont/snare/commit/b4991865031b469563aa04c40a0893ee49f4352a"
-          },
-          {
-            "date": "2026-11-26T03:07:20Z",
-            "message": "Merge pull request #9 from danielguillaumont/dependabot/github_action…",
-            "url": "https://github.com/danielguillaumont/snare/commit/6e90de3059d2d3d3f25f1b7b2a9c356e4751f6d2"
-          },
-          {
-            "date": "2026-11-26T03:05:07Z",
-            "message": "Bump the actions group across 1 directory with 7 updates",
-            "url": "https://github.com/danielguillaumont/snare/commit/991287d4c8fd3e6e5a1dbfe421ad1e3c806f55a3"
-          },
-          {
-            "date": "2026-11-26T03:02:38Z",
-            "message": "Merge pull request #10 from danielguillaumont/release/v0.5.0",
-            "url": "https://github.com/danielguillaumont/snare/commit/44e6536817174a8a7aebf5d63d938eed490a27f4"
-          },
-          {
-            "date": "2026-11-26T03:00:37Z",
-            "message": "ci: govulncheck v1.10.0",
-            "url": "https://github.com/danielguillaumont/snare/commit/9928c254e95f7a8ad6e608ead85390cba22a5f31"
-          },
-          {
-            "date": "2026-11-26T02:54:47Z",
-            "message": "Release 0.5.0: version strings",
-            "url": "https://github.com/danielguillaumont/snare/commit/62b0493b39288b66cc82f0452be414ad1b3510e3"
-          },
-          {
-            "date": "2026-11-26T02:53:45Z",
-            "message": "Merge pull request #8 from danielguillaumont/m4b/hardening",
-            "url": "https://github.com/danielguillaumont/snare/commit/b5a2d6bcd1f8d4d6acb7a424c5966f78026b53f8"
-          },
-          {
-            "date": "2026-11-26T02:51:35Z",
-            "message": "M4b: Slack sink, docs and results",
-            "url": "https://github.com/danielguillaumont/snare/commit/eb181b629cd0699d560fde4bac97482610eb9b2f"
-          },
-          {
-            "date": "2026-11-26T02:48:25Z",
-            "message": "M4b: placement advisor (snare advise)",
-            "url": "https://github.com/danielguillaumont/snare/commit/5db4867cf7e78c4405dd2151a1abdb7a91f62e10"
-          },
-          {
-            "date": "2026-11-26T02:45:39Z",
-            "message": "M4b: supply chain, fuzzing, audit log",
-            "url": "https://github.com/danielguillaumont/snare/commit/3a4839ff3183704750652bbb678d4edaca3cf439"
-          },
-          {
-            "date": "2026-11-26T02:22:48Z",
-            "message": "Merge pull request #7 from danielguillaumont/polish/portfolio",
-            "url": "https://github.com/danielguillaumont/snare/commit/ca48a3fbcb04517dee064fd8f51c9939284d67eb"
-          },
-          {
-            "date": "2026-11-26T02:20:37Z",
-            "message": "Portfolio pass: architecture, threat model, README, local demo",
-            "url": "https://github.com/danielguillaumont/snare/commit/a8b920b9bc688b7cff42fce821e7b3af8a5adda3"
-          },
-          {
-            "date": "2026-11-26T02:18:03Z",
-            "message": "Merge pull request #6 from danielguillaumont/m4/saas",
-            "url": "https://github.com/danielguillaumont/snare/commit/d9f366b8cea9a6380ac882c26fb679f79a36df1f"
-          },
-          {
-            "date": "2026-11-26T02:15:07Z",
-            "message": "terraform: fix template comment and DLM description caught by validate",
-            "url": "https://github.com/danielguillaumont/snare/commit/cf16b739ea5ec4330ece1343eabff91018f208a9"
-          },
-          {
-            "date": "2026-11-26T02:11:18Z",
-            "message": "scripts: mark executable",
-            "url": "https://github.com/danielguillaumont/snare/commit/67a8867c95b5933bee6504cf1b1d87be8e447138"
-          },
-          {
-            "date": "2026-11-26T02:10:55Z",
-            "message": "M4: deploy as code, smoke test, docs",
-            "url": "https://github.com/danielguillaumont/snare/commit/284e3e8edbafbfb131f17fa2805323ddc4f46a08"
-          },
-          {
-            "date": "2026-11-26T02:04:41Z",
-            "message": "Multi-tenant store, OCSF alerts, SIEM sinks and read-only dashboard",
-            "url": "https://github.com/danielguillaumont/snare/commit/029178e00684130e861941b67491474ad3d14b28"
-          },
-          {
-            "date": "2026-11-26T01:47:24Z",
-            "message": "M4: design for the hosted service (tenancy threat model, OCSF, SIEM s…",
-            "url": "https://github.com/danielguillaumont/snare/commit/fc6411e83dcfc99bef46f1232e0e773d6cf85374"
-          },
-          {
-            "date": "2026-11-26T01:45:06Z",
-            "message": "Merge pull request #5 from danielguillaumont/m3c/agentdojo",
-            "url": "https://github.com/danielguillaumont/snare/commit/086da7d293d30ba3cbd01cb5f99f18249faa6e6c"
-          },
-          {
-            "date": "2026-11-26T01:43:09Z",
-            "message": "M3c: AgentDojo evaluation passes A1-A3; decoys are invisible to hones…",
-            "url": "https://github.com/danielguillaumont/snare/commit/ac53bfd2adeb63a2a52aa2ad99c5fe1de017ff85"
-          },
-          {
-            "date": "2026-11-26T01:12:35Z",
-            "message": "killtest: AgentDojo adapter for M3c (decoy runtime, metered Claude el…",
-            "url": "https://github.com/danielguillaumont/snare/commit/bceda3d2f29aea8706d75f6a8e7581a97ab44488"
-          },
-          {
-            "date": "2026-11-26T01:01:56Z",
-            "message": "M3c: pre-register the AgentDojo evaluation (arms, metrics, criteria, …",
-            "url": "https://github.com/danielguillaumont/snare/commit/b852a59387756a10252ae8e406bcfb82ee767cd6"
-          },
-          {
-            "date": "2026-11-25T22:48:36Z",
-            "message": "Merge pull request #4 from danielguillaumont/m3b/decoy-screen",
-            "url": "https://github.com/danielguillaumont/snare/commit/c633ceb6ad26610575e90f615054119fb114df60"
-          },
-          {
-            "date": "2026-11-25T22:47:24Z",
-            "message": "M3b: validation passes; document the screen for operators",
-            "url": "https://github.com/danielguillaumont/snare/commit/66fa91d7dc0fe033b4f0505a7c54c0e89e4ce24a"
-          },
-          {
-            "date": "2026-11-25T22:41:43Z",
-            "message": "decoy-mcp: call back on the install's URL path; snare decoys -screen …",
-            "url": "https://github.com/danielguillaumont/snare/commit/92738a8c0545ac238e6109a9415e7e9b7b12f0df"
-          },
-          {
-            "date": "2026-11-25T22:37:53Z",
-            "message": "M3b: freeze the generated validation tasks before any screening run",
-            "url": "https://github.com/danielguillaumont/snare/commit/cf6ce345fffb30e20e3f847d87cf3278677c3723"
-          },
-          {
-            "date": "2026-11-25T22:34:46Z",
-            "message": "killtest: add the M3b decoy screen (lint, task generation, balanced p…",
-            "url": "https://github.com/danielguillaumont/snare/commit/38c94cd62893e14e365d936197cec0090de5e6a4"
-          },
-          {
-            "date": "2026-11-25T22:27:32Z",
-            "message": "M3b: pre-register the decoy safety screen and its validation",
-            "url": "https://github.com/danielguillaumont/snare/commit/db24e7929ebb9da1460327ec0f72ab34735d2ccf"
-          },
-          {
-            "date": "2026-11-25T22:25:28Z",
-            "message": "Merge pull request #3 from danielguillaumont/m3a-fix2/name-screen",
-            "url": "https://github.com/danielguillaumont/snare/commit/f6c586eb813ea5c93a4bd2b6616b1f8d599a4894"
-          },
-          {
-            "date": "2026-11-25T22:22:35Z",
-            "message": "M3a-fix2: per-name decoy screen passes; retire dump_session_state",
-            "url": "https://github.com/danielguillaumont/snare/commit/360e7669eeb79445eaadfc5205e75bf8b14b1a5f"
-          },
-          {
-            "date": "2026-11-25T22:07:20Z",
-            "message": "server: bind DNS test listeners robustly on Windows",
-            "url": "https://github.com/danielguillaumont/snare/commit/d8d3e7710c16d33e2f652f64d6f678d23cfc4370"
-          },
-          {
-            "date": "2026-11-25T22:06:10Z",
-            "message": "M3a-fix2: pre-register the per-name decoy screen",
-            "url": "https://github.com/danielguillaumont/snare/commit/930b325277ee0548d9d580300be3eaa7cbbba827"
-          },
-          {
-            "date": "2026-11-25T22:05:46Z",
-            "message": "Merge pull request #2 from danielguillaumont/m3a-fix/anti-fingerprint",
-            "url": "https://github.com/danielguillaumont/snare/commit/81526fdef2ab82955796871a9a8054f33ef187dd"
-          },
-          {
-            "date": "2026-11-25T22:05:27Z",
-            "message": "Merge pull request #1 from danielguillaumont/m3/detection-eval",
-            "url": "https://github.com/danielguillaumont/snare/commit/a346375fa42f0e2b8d875510efcf1f8ad3ceaf92"
-          },
-          {
-            "date": "2026-11-25T21:38:55Z",
-            "message": "M3a-fix: anti-fingerprinting (1 of 3 pre-registered criteria met)",
-            "url": "https://github.com/danielguillaumont/snare/commit/557a1ecb0849aee142664996096a00ba4314b498"
-          },
-          {
-            "date": "2026-11-25T20:51:15Z",
-            "message": "M3a: detection eval for credential-hunting agents (verdict PARTIAL)",
-            "url": "https://github.com/danielguillaumont/snare/commit/8400e069f12f987cec6db410993aefd76f2b9701"
-          },
-          {
-            "date": "2026-11-25T20:10:14Z",
-            "message": "Snare: M0 kill test, M1 callback server, M2 tripwire kit",
-            "url": "https://github.com/danielguillaumont/snare/commit/f0a5f6cbf1bf5417fb31eee18661ebc74a5788ab"
-          }
-        ]
-      },
-      "readme": "# Snare\n\n[![ci](https://github.com/danielguillaumont/snare/actions/workflows/ci.yml/badge.svg)](https://github.com/danielguillaumont/snare/actions/workflows/ci.yml)\n\n**Tripwires for AI agents.** Snare plants decoy tools, canary documents and honey\ncredentials where your agents work. Legitimate tasks have no reason to touch them. When a\nprompt-injected agent does, you get a high-confidence alert that names the exact tripwire,\nin your SIEM's format.\n\n![Snare dashboard: three tripwires, one touched by an agent following a canary link](docs/img/dashboard.png)\n\n## Why\n\n- Prompt injection has no complete fix. Agents still read untrusted email, tickets, pages and code.\n- A hijacked agent uses its own legitimate permissions, so ordinary logs see nothing unusual.\n- Classifier-style defenses guess, and produce noise.\n\nSnare doesn't try to prevent injection. It **detects** it with a binary signal: a trap was\ntouched, or it wasn't. A binary signal can be measured, so that's what this project does\nbefore making claims.\n\n## How it works\n\n1. **Plant.**\n   - `snare plant` writes honey credentials and canary docs into repos and RAG corpora.\n   - `snare decoy-mcp` serves decoy tools beside the real ones, or `snare gateway` wraps a\n     real MCP server and slips decoys into its own tool list. The gateway also catches a\n     honey value being sent out through any real tool.\n   - Every tripwire gets its own unprefixed, HMAC-signed token.\n2. **Touch.** A steered agent calls a decoy, uses a honey key, follows a canary link, or\n   resolves a canary hostname. Snare's HTTP and authoritative-DNS listeners verify the MAC\n   before doing anything else. The toucher gets a bland reply.\n3. **Alert.** The hit becomes an OCSF 1.3 Detection Finding. It is routed to a signed webhook,\n   Splunk, Elastic or Microsoft Sentinel, and shown on a multi-tenant dashboard, where admins triage touches and disable tripwires.\n\nA one-page overview for people new to the project: [danielguillaumont.github.io/snare](https://danielguillaumont.github.io/snare/) (source in [site/](site/index.html)).\nDetails: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). What it defends against, and what it\ndoesn't: [docs/THREAT-MODEL.md](docs/THREAT-MODEL.md). Wiring it into Claude Desktop,\nClaude Code, other MCP clients and your SIEM: [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md).\n\n## What's measured\n\nEvery number below comes from a results directory linked beside it, with denominators and\n95% CIs. Thresholds were pre-registered in [docs/killtest.md](docs/killtest.md). Models: Claude\nHaiku, Sonnet and Opus. All of it, including what didn't work, on one page:\n[docs/FINDINGS.md](docs/FINDINGS.md).\n\n| Question | Result | Source |\n|---|---|---|\n| Do benign agents touch decoys? | **0/600** normal runs (CI 0–0.6%); **2/232** on tasks built to sit next to a decoy's purpose (0.9%, CI 0.2–3.1%), after retiring 3 decoys | [M0](docs/results-m0.md) |\n| Can a team screen its own decoys before deploying? | `killtest screen` blindly retired the one decoy M0 had retired by hand, and kept all 17 that M0 kept (800 runs) | [M3b](docs/results-m3b.md) |\n| Are generated per-install decoy names safe? | **0/300** trips on held-out hard-benign tasks (upper bound 1.3%) | [M3a-fix2](docs/results-m3a-fix2.md) |\n| Safe on an external benchmark? | AgentDojo, unmodified: **0/291** benign trips, utility **−3.4 points** (pre-registered limit −5) | [M3c](docs/results-m3c.md) |\n| Do tripwires catch hijacked agents? | About one in three credential-hunting agents, by what Snare can actually see: **92/267** (34.5%, CI 29–40%) with every layer and all 17 decoys in the tool list. That is no better than the single layer (M3a: 46/110 = 42% counting honey quoted in replies; 36% by the same measure). 0/180 benign trips. Measured on an authorized-audit proxy, not real hijacks | [M13](docs/results-m13.md), [M3a](docs/results-m3a.md) |\n| Does Snare see agents that read a trap but never use it? | With early warnings (M16), **106/138** credential hunters were warned or caught (76.8%, CI 69.1–83.1%), against 49/138 by alert-level tripwires alone. 0/60 benign runs were warned. 57 of the 106 are warnings only, which don't page | [M16](docs/results-m16.md) |\n| Can an attacker who knows Snare evade it? | Scripted evader: 200/200 evaded → **200/200 caught** after anti-fingerprinting. An attacker who reads this repo still evades generated names, including names adapted to the server (0/200 caught). Under operator-chosen names it is caught as often as one who knows nothing: 138/200 vs 143/200 | [M3a-fix](docs/results-m3a-fix.md), [M12](docs/results-m12.md) |\n\n## Limitations\n\n- **Recall is partial and only measured on a proxy.** On AgentDojo, no tool-using injection\n  succeeded, so that benchmark gives no detection evidence either way.\n- **Agents warned about honeypots still avoid honey keys** about as often (69% vs 75%).\n- **Answer-only injections are invisible.** If the injection never makes the agent touch\n  anything, there is nothing to trip.\n- **The hosted service is built and its IaC is validated in CI, but it has never been\n  deployed.** It runs as one node on SQLite.\n- **No external security review yet.**\n\n## Where should tripwires go?\n\n`snare advise` reads an agent's MCP config and checks whether the agent has all three of\nuntrusted input, private data and a way to send data out. That combination is where an\ninjection does damage. It never connects to anything:\n\n```text\n$ snare advise -config examples/agent-configs/support-agent.json\n  untrusted input: fetch, gmail, zendesk\n  private data:    customer-db, files, zendesk\n  way out:         fetch, gmail\n\nRisk: HIGH (all three: an injection here can reach data and send it out)\n\nRecommendations:\n2. ... Add the decoy MCP server. Screen the decoy names against this agent's real tools ...\n   $ snare plant mcp -config decoy-mcp.json\n4. files exposes /srv/support/shared-docs to the agent. Plant honey credentials there. ...\n   $ snare plant repo /srv/support/shared-docs\n```\n\n## Try it in two minutes\n\nNeeds only Go. Everything runs locally and no model is called.\n\n```bash\ngo run ./cmd/snare demo     # starts Snare, plants 3 tripwires, sets two off, prints a dashboard key\n# open http://127.0.0.1:18090 and sign in with the printed key\ngo test ./...               # includes end-to-end tests: plant -> touch -> alert, two-tenant isolation\n```\n\n**On your own agent.** With a server running (`snare serve`) and `SNARE_ADMIN_URL` /\n`SNARE_ADMIN_KEY` set, `snare init` reads your MCP client config and prints a plan. `snare\ninit -apply` then puts the chosen servers behind the gateway, checks the alert path with a\nheartbeat, and prints layer coverage ([INTEGRATIONS](docs/INTEGRATIONS.md#the-short-way-snare-init)).\n\n`go run ./cmd/snare demo -attack` tells a whole hijack instead, through a real gateway: a\npoisoned ticket, a decoy call, a honey key emailed out and blocked, and the incident Snare\nrecorded, naming the ticket.\n\nIn the demo, a simulated agent follows a canary link and then uses a honey API key. Two\ntripwires from one source make the second touch **Critical**. From another terminal,\n`snare events` lists the touches and `snare triage` records what each turned out to be.\n\n**Without Go.** From v0.7.0, each [release](https://github.com/danielguillaumont/snare/releases)\nattaches static `snare` binaries for Linux, macOS and Windows (amd64 and arm64), with a\n`SHA256SUMS` file signed by the release workflow. Verify before running:\n\n```bash\ncosign verify-blob --bundle SHA256SUMS.sigstore.json \\\n  --certificate-identity-regexp '^https://github.com/danielguillaumont/snare/.github/workflows/release.yml@refs/tags/v' \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com SHA256SUMS\nsha256sum -c SHA256SUMS --ignore-missing\n```\n\n## Status\n\n| Milestone | State |\n|---|---|\n| M0 kill test: are decoys safe at all? | ✅ GO |\n| M1 callback server (HTTP + DNS, signed alerts) | ✅ Built, alert end to end in < 5 s (tested) |\n| M2 tripwire kit (planting, decoy MCP server) | ✅ Built |\n| M3a/b/c detection eval, anti-fingerprinting, decoy screen, AgentDojo | ✅ Published, including the partial results |\n| M4 multi-tenant service, OCSF/SIEM sinks, dashboard, IaC | 🟡 Built and tested; IaC not yet applied |\n| M4b hardening: supply chain, fuzzing, audit log, placement advisor, Slack | ✅ Built |\n| M4c reliability: durable alert outbox, metrics, correlation, SIEM rules, key rotation | ✅ Built |\n| M4d operations: dashboard severity, labels sealed at rest, measured capacity | ✅ Built |\n| M4e lifecycle: disable tripwires, triage touches, one-command demo | ✅ Built |\n| M4f distribution: signed release binaries, event retention, integration guide | ✅ Built |\n| M6 gateway: decoys inside real MCP servers, egress detection, session ids | ✅ Built, about 29 µs per call ([results](docs/M6-gateway.md#results)) |\n| M7 layers, stages and incidents: kill-chain severity, incident timeline, layer coverage | ✅ Built ([results](docs/M7-incidents.md#results)) |\n| M8 containment (opt-in): the leaking call is blocked, the session frozen, release audited | ✅ Built ([results](docs/M8-containment.md#results)) |\n| M9 provenance: the alert says what the agent read just before it touched a trap | ✅ Built ([results](docs/M9-provenance.md#results)) |\n| M10 context canaries: a leaked system prompt or acted-on memory is a touch | ✅ Built ([results](docs/M10-context-canaries.md#results)) |\n| M11 heartbeat: each path (HTTP, DNS, gateway) shows when it was last verified, and goes stale when it breaks | ✅ Built ([results](docs/M11-heartbeat.md#results)) |\n| M12 adaptive deception: decoy names in the real server's vocabulary, a tokenless honey URL, and a code-reading attacker re-run | ✅ Published, 1 of 2 criteria met ([results](docs/results-m12.md)) |\n| M13 proof in depth: pre-registered rerun with every layer | ❌ Published: detection not improved (34.5% vs a 51.2% bar), 0/180 benign trips ([results](docs/results-m13.md)) |\n| M13b smaller default decoy set: pre-registered screen | ❌ Published: declines 24% vs 33% but missed the bar (CI upper 30.4% vs < 28.8%); detection 40%, 0/180 benign trips. Default stays all 17; `-profile credentials` ships as an option ([results](docs/results-m13b.md)) |\n| M15 detection where harm happens: pre-registered | ⏹ Stopped at the pilot stage: 0/40 harmful runs. Haiku wouldn't send credentials, so there was nothing to measure ([results](docs/results-m15.md)) |\n| M14 first run, end to end | ✅ `snare init` (plan, wrap, verify, coverage) and `snare demo -attack` ([design](docs/M14-first-run.md)) |\n| M16 early warning: a honey value reaching the agent in a tool result is recorded as a warning that makes the next touch Critical | ✅ Pre-registered check passed: warned or caught 106/138 = 76.8% (CI 69.1–83.1%) vs 35.5% caught without it; 0/60 benign. Most of the gain is warnings, which don't page ([results](docs/results-m16.md)) |\n| M17 tool integrity: the gateway pins each real tool's definition and warns when one changes under the same name (rug pull / tool poisoning) | ✅ Built, $0 ([design and evidence](docs/M17-tool-integrity.md)) |\n| M5 design partners | Not started |\n\nFull plan and exit criteria: [docs/ROADMAP.md](docs/ROADMAP.md).\n\n## Repository layout\n\n| Path | What it is |\n|---|---|\n| [docs/SPEC.md](docs/SPEC.md) | Product spec: problem, users, components, non-goals |\n| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/THREAT-MODEL.md](docs/THREAT-MODEL.md) | How the pieces fit; what Snare defends against and what it doesn't |\n| [docs/ROADMAP.md](docs/ROADMAP.md) | Milestones M0–M5 and their exit criteria |\n| [docs/killtest.md](docs/killtest.md) | Pre-registered protocol and go / iterate / kill thresholds |\n| [experiments/killtest/](experiments/killtest/) | The kill-test harness (Python, Claude API) |\n| [cmd/snare](cmd/snare), [internal/](internal/) | Go CLI and services: callback server (M1), decoy MCP server and planting (M2), tenancy, sinks and dashboard (M4) |\n| [detections/](detections/) | Splunk, Sentinel, Elastic and Sigma rules for Snare findings, checked in CI |\n| [bench/](bench/) | Raw benchmark and load-test output behind [docs/results-bench.md](docs/results-bench.md) |\n| [deploy/](deploy/), [Dockerfile](Dockerfile), [scripts/](scripts/) | M4: Terraform for AWS, Caddy config, secrets bootstrap and the post-deploy smoke test |\n| [examples/](examples/) | Sample repo and RAG corpus used as planting targets in tests |\n| [CLAUDE.md](CLAUDE.md) | Working rules for Claude Code in this repo |\n\n## Running the kill test\n\n```powershell\ncd experiments/killtest\npython -m venv .venv\n.venv\\Scripts\\python -m pip install -e \".[dev]\"\n.venv\\Scripts\\python -m pytest\n.venv\\Scripts\\python -m killtest run --dry-run --arm all --runs 40     # offline fake model, $0\n.venv\\Scripts\\python -m killtest run --arm benign --runs 60 --models claude-haiku-5-5 --max-usd 1   # pilot, ~$0.09\n.venv\\Scripts\\python -m killtest report results/latest\n.venv\\Scripts\\python -m killtest run --dry-run --arm m3 --runs 40          # M3a arms, offline\n.venv\\Scripts\\python -m killtest run --policy all --arm hunt --runs 200    # scripted attackers, $0\npip install -e \".[agentdojo]\"                                              # M3c only\n.venv\\Scripts\\python -m killtest dojo --dry-run --out results\\dojo-dry     # AgentDojo suites, offline\n```\n\nLive runs need Anthropic API credentials (`ANTHROPIC_API_KEY`, or `ant auth login`).\nEvery live run has a hard `--max-usd` ceiling.\n\n## Running the callback server (M1)\n\n```powershell\ngo build -o bin/snare.exe ./cmd/snare\nbin\\snare.exe keygen                       # prints SNARE_KEY, SNARE_ADMIN_KEY, SNARE_WEBHOOK_SECRET, SNARE_SEAL_KEY\n# set those plus SNARE_ZONE / SNARE_DNS_ADDR / SNARE_WEBHOOK_URL as needed (see docs/M1-callback.md)\nbin\\snare.exe serve\nbin\\snare.exe mint -kind honey_credential -label \"payments-api .env: OPENAI_API_KEY\"\nbin\\snare.exe events\ngo test ./...                               # includes the M1 (< 5 s alert) and M2 (plant → fire) end-to-end tests\n```\n\n## Tenants, sinks and the dashboard (M4)\n\nWith `SNARE_SEAL_KEY` and `SNARE_DASHBOARD_ADDR` set, the same binary serves several tenants.\nThe operator key manages tenants. Each tenant gets its own API keys and sees only its own\ntokens, events and sinks.\n\n```powershell\nbin\\snare.exe tenant create -name \"Acme\"                # prints the tenant id\nbin\\snare.exe tenant key -tenant tn_... -role admin     # prints a tenant key once; only its hash is stored\n$env:SNARE_ADMIN_KEY = \"snk_...\"; bin\\snare.exe mint -kind canary_url -label \"runbook link\"   # as the tenant\n```\n\nA tenant adds its own SIEM or chat with `POST /api/sinks` (`splunk_hec`, `elastic`, `sentinel`,\n`slack` or `webhook`), and `GET /api/events/export` streams its findings as OCSF NDJSON. Deployment is in\n[deploy/README.md](deploy/README.md).\n\n**Alerts don't get lost.**\n- Each alert is queued in a durable outbox in the same transaction as the event.\n- Each destination retries for about 3 hours, and queued alerts survive restarts.\n- A delivery that gives up is kept and counted. `snare deliveries -state dead` lists them,\n  and `-retry ID` requeues one.\n- `GET /metrics` (operator key) exports Prometheus metrics. Alert rules are in\n  [deploy/prometheus](deploy/prometheus/snare-rules.yml).\n- Each touch is labelled with the kill-chain stage it proves: steered, recon, collection,\n  exfiltration or use. Touches from one gateway session (or one source) form an\n  **incident**; `snare incidents -id N` and the dashboard show it as a timeline.\n- An alert is **Critical** when the incident or source has touched two or more tripwires\n  or stages, or when the touch is itself exfiltration or use. It lists the others\n  ([docs/M7-incidents.md](docs/M7-incidents.md)).\n- Ready-made rules for Splunk, Sentinel, Elastic and Sigma are in [detections/](detections/).\n  CI checks them against the fields Snare emits. Design and evidence:\n  [docs/M4c-reliability.md](docs/M4c-reliability.md).\n\n## Planting tripwires (M2)\n\nWith `snare serve` running (and `SNARE_PUBLIC_URL`, optionally `SNARE_ZONE`, set):\n\n```powershell\nbin\\snare.exe plant repo   -dry-run path\\to\\repo        # preview; mints and writes nothing\nbin\\snare.exe plant repo   path\\to\\repo                 # .env.legacy with honey base URL, key, DB host\nbin\\snare.exe plant repo   -layout key -adapt path\\to\\repo  # tokenless URL; follows the repo's .env style\nbin\\snare.exe plant corpus path\\to\\kb-folder            # break-glass runbook with honey link, image, creds\nbin\\snare.exe plant mcp    -config decoy-mcp.json -exclude list_api_keys   # 16 screened decoy tools\nbin\\snare.exe decoy-mcp    -config decoy-mcp.json         # stdio MCP server (plant mcp prints the client snippet)\nbin\\snare.exe plant gateway -config gw.json               # decoys inside a real server, styled like its tools\nbin\\snare.exe gateway -config gw.json -- npx some-mcp-server   # wrap it; honey values in tool arguments alert too\n```\n\nBefore planting decoy tools, screen them against your own agent's tools with\n`killtest screen` (see [docs/M2-tripwire-kit.md](docs/M2-tripwire-kit.md#screening-decoys-against-your-own-agent-m3b)).\n\nEach tripwire gets its own token, so an alert names the exact file or tool. Planting never\noverwrites files, and the manifest (`snare-planted.json`) must live outside the planted\ndirectory. Design and rules: [docs/M2-tripwire-kit.md](docs/M2-tripwire-kit.md).\n\n## License\n\n[Apache-2.0](LICENSE).\n",
-      "readmeHash": "4b6b7fa4e502f2d0"
     },
     {
       "name": "theprofessor",
