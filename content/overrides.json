@@ -24,16 +24,57 @@
     },
     "case-zero": {
       "title": "Case Zero",
-      "problem": "Security operations work spans telemetry, detections, alerts, cases, hunts and response procedures, and isolated dashboards lose the links between them, so analysts restart from scratch at each step.",
-      "approach": "Case Zero pairs a FastAPI and PostgreSQL backend with a Next.js front end, and each security event, detection rule, alert, case and response playbook keeps references to the others so an analyst can pivot between them. Authentication uses Argon2 password hashing, JWTs in HttpOnly __Host- cookies, administrator, analyst and viewer roles, and PostgreSQL-backed login throttling that answers 429 with Retry-After. Each detection rule version has a SHA-256 content identity, and a replay proof grades rule versions against fixtures in CI.",
-      "outcome": "Case Zero runs as a live multi-service deployment on Vercel, Render and Neon (PostgreSQL 18), with Alembic migrations applied on each backend deploy; v2.0.1 is the current release. The backend suite passed 129 tests against a disposable PostgreSQL 18 database on 2026-11-20 (86 at the v2.0.1 release), and the regression proof fails a weakened Encoded PowerShell rule (1 false negative) while passing the corrected one.",
+      "problem": "When a Microsoft 365 mailbox is hacked, the attacker reads the finance threads and sends customers updated bank details, and the money is gone in a day or two. The person who gets the call is usually an IT generalist, and the free tools hand them thousands of rows of CSV.",
+      "approach": "Case Zero reads sign-in and audit logs and answers the first-hour questions for every account: was it taken over, how did they get past MFA, what did they leave behind, and are they still in. Every answer links to the exact log records behind it, by file, line and SHA-256. It is pure Python with zero runtime dependencies, shipped as a CLI, a Windows exe and a WebAssembly build that runs in the browser, and no AI model decides a verdict.",
+      "outcome": "On held-out attack seeds it had never been tuned on (standard, noisy and evasive), it catches 100% of victims with 99.9% finding precision and 0 false accounts. CI fails below 95% detection or precision, or if a single innocent account is flagged. The incidents are synthetic and labelled, and published as an open CC0 dataset.",
+      "highlights": [
+        "45 detections feed one verdict engine, with support for custom TOML checks and Sigma",
+        "Reads Microsoft 365, Google Workspace and Okta logs, plus browser history or proxy logs to find the phishing click",
+        "Lists the outside parties who received payment-themed mail, so someone can call them while a payment can still be recalled",
+        "1,092 tests on Linux and Windows, with every parser fuzzed in CI",
+        "Reproducible builds, SBOM and GitHub build provenance on every release file"
+      ],
       "results": [
         {
-          "value": "129",
-          "label": "backend tests passing on PostgreSQL 18",
-          "source": "Local run 2026-11-20, disposable database, 12 Alembic migrations"
+          "value": "100%",
+          "label": "of hacked accounts caught on held-out synthetic attacks",
+          "source": "case-zero evaluate: standard, noisy and evasive seeds; 99.9% finding precision"
+        },
+        {
+          "value": "0",
+          "label": "innocent accounts flagged in the same runs",
+          "source": "CI fails on a single innocent account flagged"
+        },
+        {
+          "value": "1,092",
+          "label": "tests on Linux and Windows",
+          "source": "Run on every change, with a 150-mailbox scale benchmark"
         }
-      ]
+      ],
+      "domains": {
+        "security": 1,
+        "software": 0.75,
+        "cloud": 0.5,
+        "systems": 0.3,
+        "networking": 0.1,
+        "ai": 0,
+        "data": 0.3
+      },
+      "skills": [
+        "Python",
+        "Microsoft 365",
+        "Entra ID",
+        "Incident response",
+        "Business email compromise",
+        "Digital forensics",
+        "Sigma",
+        "MITRE ATT&CK",
+        "WebAssembly",
+        "PowerShell",
+        "SBOM"
+      ],
+      "kind": "tool",
+      "status": "active"
     },
     "exploit-atlas": {
       "title": "Exploit Atlas",
@@ -416,22 +457,75 @@
     },
     "bifrost": {
       "title": "Bifröst",
-      "problem": "Hospitals are moving their PACS, the system radiologists read scans from, into the cloud. The work around it (security audits, monitoring, patching, backups and disaster recovery) is hard to learn without a real hospital and a real Azure bill.",
-      "approach": "Bifröst is a small working model: a simulated hospital sends real DICOM images and HL7 orders over a VPN-style bridge to a PACS in a simulated Azure estate. Each cloud-operations job is one Python module: a security audit that writes the fix, health monitoring, patch planning, checksummed backups, incident notes and a disaster drill. The Azure side is written as Bicep that compiles, with KQL monitoring queries.",
-      "outcome": "The whole demo runs in about 10 seconds and writes a dashboard. The disaster drill deletes everything and restores it from backup, and the one scan that arrived after the last backup is lost, which shows recovery point objective (RPO) in practice. Nothing is deployed to Azure; the estate and server health numbers are simulated, which the README states.",
+      "problem": "Cloud security tools list findings, but rarely show whether the controls would stop a real attack or break legitimate work. A test written by the same person as the detection proves little.",
+      "approach": "One command builds a small AWS environment with Terraform, maps every way an identity could become admin, attacks it with a leaked key, detects and removes the attacker, and restores the data. An IAM policy engine written for the project powers both the attack-path analysis and a replay of the audit trail against organization guardrails. It runs on a laptop against a local AWS emulator, so no AWS account is needed.",
+      "outcome": "Scored against Datadog's public catalogue, it finds all 92 AWS privilege-escalation paths, up from 19 in v5, and flags 0 of 366 near-miss twins. On a library of recorded attacks it had never seen, frozen detections recognized 20 of 54, up from 13; the README publishes every miss by name. The guardrails stopped 45 of 46 attack calls and broke 0 of 402 legitimate ones in the emulated environment.",
       "highlights": [
-        "Real DICOM and HL7 traffic across the bridge; the PACS flags orders that do not match their images",
-        "Security audit catches planted issues such as remote desktop open to the internet and a guest account that can edit production",
-        "Bicep for network, VPN, storage, Key Vault, monitoring, backup vault and servers",
-        "A PowerShell exporter lets the audit run against a real Azure account; 12 automated tests"
+        "Terraform gate runs as a GitHub Action and comments only on the attack paths and findings a pull request adds",
+        "IAM policy engine covering explicit deny, SCPs, resource policies, permissions boundaries and session policies",
+        "All 36 Stratus Red Team recordings recognized, though those were visible while the detections were written",
+        "A drill of 21 hostile pull requests runs against the gate on every CI run",
+        "Evidence pack mapped to CIS v3.0.0 and NIST 800-53"
       ],
       "results": [
         {
-          "value": "1 scan",
-          "label": "lost in the restore drill: the one after the last backup (RPO, shown)",
-          "source": "bifrost demo, Ragnarök step"
+          "value": "92/92",
+          "label": "AWS privilege-escalation paths found in Datadog's catalogue",
+          "baseline": {
+            "value": "19/92",
+            "label": "Bifröst v5.0"
+          },
+          "bar": {
+            "ours": 92,
+            "base": 19,
+            "better": "higher"
+          },
+          "source": "pathfinding.cloud, generated accounts; 0 of 366 near-miss twins flagged"
+        },
+        {
+          "value": "20/54",
+          "label": "unseen attack recordings recognized, detections frozen first",
+          "baseline": {
+            "value": "13/54",
+            "label": "Bifröst v6.0"
+          },
+          "bar": {
+            "ours": 20,
+            "base": 13,
+            "better": "higher"
+          },
+          "source": "Splunk attack_data, first look"
+        },
+        {
+          "value": "0/402",
+          "label": "legitimate calls broken by the guardrails",
+          "source": "Audit trail replay in a local AWS emulator; 45 of 46 attack calls stopped"
         }
-      ]
+      ],
+      "domains": {
+        "security": 1,
+        "cloud": 1,
+        "software": 0.6,
+        "systems": 0.3,
+        "networking": 0.2,
+        "ai": 0.2,
+        "data": 0.1
+      },
+      "skills": [
+        "AWS",
+        "Terraform",
+        "IAM",
+        "Python",
+        "CloudTrail",
+        "Service control policies",
+        "GitHub Actions",
+        "MITRE ATT&CK",
+        "EventBridge",
+        "CIS Benchmarks",
+        "NIST 800-53"
+      ],
+      "kind": "platform",
+      "status": "active"
     },
     "speak-friend": {
       "title": "Speak, Friend",

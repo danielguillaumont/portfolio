@@ -41,7 +41,7 @@ const meta = [
       <div class="wrap">
         <a class="back mono" href="/#work">← Selected work</a>
         <p class="p-meta label">
-          <span class="label-accent">Case study</span>
+          <span class="label-accent">{p.copyFrom === 'written' ? 'Case study' : 'From the README'}</span>
           <span>{KIND_LABEL[p.kind] ?? p.kind}</span>
           {roleTags.map((r) => <a href={`/${r.id}`}>{r.title}</a>)}
         </p>

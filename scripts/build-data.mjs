@@ -1,11 +1,14 @@
 #!/usr/bin/env node
 // Step 3 of the pipeline: merge GitHub snapshot + Claude enrichment + hand overrides
 // into data/portfolio.json, the single file the site renders from.
-// Priority per field: overrides > enrichment > heuristics.
-import { readFile, writeFile } from 'node:fs/promises';
+// Priority per field: overrides > enrichment > README text > heuristics.
+// Written copy only counts while the README still backs it (see lib/freshness.mjs).
+import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import { marked } from 'marked';
 import { DOMAIN_IDS, heuristicDomains, dominant, round, canonicalSkills, classifySkill } from '../src/lib/domains.js';
 import { ROLE_IDS, roleWeight } from '../src/lib/roles.js';
+import { copyHash, freshCopy, takeBaseline, wordWeights } from './lib/freshness.mjs';
+import { readmeCopy } from './lib/readme-copy.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = async (p, fallback) => {
@@ -21,6 +24,21 @@ const snapshot = await read('data/github.json');
 const enrichment = await read('data/enrichment.json', { repos: {} });
 const overrides = await read('content/overrides.json', {});
 const profile = await read('content/profile.json');
+const oldBaselines = await read('data/copy-baseline.json', {});
+const baselines = {};
+const report = [];
+const weight = wordWeights(snapshot.repos);
+
+/** Written copy minus whatever the repo's README no longer supports. New or edited copy gets a new baseline. */
+function checked(kind, copy, repo) {
+  if (!copy) return {};
+  const old = oldBaselines[repo.name]?.[kind];
+  const baseline = old?.copy === copyHash(copy) ? old : takeBaseline(copy, repo);
+  (baselines[repo.name] ??= {})[kind] = baseline;
+  const res = freshCopy(copy, baseline, repo, weight);
+  if (res.status !== 'current') report.push({ repo: repo.name, kind, ...res });
+  return res.copy;
+}
 
 const hidden = new Set(overrides.hidden ?? []);
 const featured = overrides.featured ?? [];
@@ -53,7 +71,7 @@ function renderReadme(md, repo) {
 function firstImage(html) {
   for (const m of html.matchAll(/<img[^>]+src="([^"]+)"[^>]*>/gi)) {
     const src = m[1];
-    if (/shields\.io|badge|badgen|codecov|actions\/workflows|img\.shields|\/icons?\//i.test(src)) continue;
+    if (/shields\.io|badge|badgen|codecov|actions\/workflows|img\.shields|\/icons?\/|logo|banner|lockup/i.test(src)) continue;
     if (/width="(\d+)"/i.test(m[0]) && +m[0].match(/width="(\d+)"/i)[1] < 200) continue;
     return src;
   }
@@ -108,8 +126,10 @@ function readmeLead(md = '') {
 const projects = [];
 for (const repo of snapshot.repos) {
   if (hidden.has(repo.name)) continue;
-  const ai = enrichment.repos[repo.name] ?? {};
-  const ov = overrides.projects?.[repo.name] ?? {};
+  const ai = checked('enrichment', enrichment.repos[repo.name], repo);
+  const ov = checked('override', overrides.projects?.[repo.name], repo);
+  const written = ov.problem || ov.approach || ai.problem || ai.approach;
+  const rd = readmeCopy(repo.readme);
   const heur = heuristicDomains(repo);
   const domains = Object.fromEntries(
     DOMAIN_IDS.map((id) => [id, round(Math.min(1, Math.max(0, ov.domains?.[id] ?? ai.domains?.[id] ?? heur[id])))]),
@@ -132,12 +152,13 @@ for (const repo of snapshot.repos) {
     name: repo.name,
     title: ov.title ?? ai.title ?? prettify(repo.name),
     tagline: ov.tagline ?? ai.tagline ?? fallback,
-    summary: ov.summary ?? ai.summary ?? fallback,
-    problem: ov.problem ?? ai.problem ?? '',
-    approach: ov.approach ?? ai.approach ?? '',
+    summary: ov.summary ?? ai.summary ?? rd.summary ?? fallback,
+    problem: ov.problem ?? ai.problem ?? rd.problem ?? '',
+    approach: ov.approach ?? ai.approach ?? rd.approach ?? '',
     outcome: ov.outcome ?? ai.outcome ?? '',
     highlights: ov.highlights ?? ai.highlights ?? [],
     results: cleanResults(ov.results ?? ai.results ?? []),
+    copyFrom: written ? 'written' : 'readme',
     kind: ov.kind ?? ai.kind ?? 'tool',
     status: ov.status ?? ai.status ?? (repo.commits.lastYear > 20 ? 'active' : 'stable'),
     domains,
@@ -222,3 +243,11 @@ const portfolio = {
 
 await writeFile(new URL('data/portfolio.json', root), JSON.stringify(portfolio, null, 2) + '\n');
 console.log(`Built portfolio.json — ${projects.length} projects, ${skills.length} skills, ${languages.length} languages.`);
+
+// Baselines only change when copy does; `report` says which write-ups are worth redoing.
+await writeFile(new URL('data/copy-baseline.json', root), JSON.stringify(baselines, null, 1) + '\n');
+const lines = report.map((r) => `${r.repo} (${r.kind}): ${r.status}, ${Math.round(r.support * 100)}% of its wording still in the README; removed ${r.dropped.join(', ')}`);
+if (lines.length) console.log(`Copy out of date:\n  ${lines.join('\n  ')}`);
+if (process.env.GITHUB_STEP_SUMMARY && lines.length) {
+  await appendFile(process.env.GITHUB_STEP_SUMMARY, `### Copy that no longer matches its README\n${lines.map((l) => `- ${l}`).join('\n')}\n`);
+}

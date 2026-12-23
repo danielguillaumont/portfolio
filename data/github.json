@@ -1,16 +1,16 @@
 {
-  "syncedAt": "2026-12-23T19:26:14.057Z",
+  "syncedAt": "2026-12-23T22:52:02.354Z",
   "login": "danielguillaumont",
   "user": {
     "name": "Daniel Guillaumont",
-    "bio": "Building security tools that work on both offense and defense | Security+ · SC-200",
+    "bio": "Building security tools that work on both offense and defense | Security+ · SC-200 · SC-500",
     "location": "Vancouver",
     "company": "Sheridan College",
     "avatarUrl": "https://avatars.githubusercontent.com/u/181521129?v=4",
     "followers": 4
   },
   "contributions": {
-    "total": 3723,
+    "total": 3725,
     "days": [
       [
         "2025-12-21",
@@ -406,11 +406,11 @@
       ],
       [
         "2026-03-29",
-        17
+        19
       ],
       [
         "2026-03-30",
-        2
+        0
       ],
       [
         "2026-03-31",
@@ -1122,11 +1122,11 @@
       ],
       [
         "2026-09-24",
-        1
+        2
       ],
       [
         "2026-09-25",
-        24
+        23
       ],
       [
         "2026-09-26",
@@ -1138,11 +1138,11 @@
       ],
       [
         "2026-09-28",
-        3
+        4
       ],
       [
         "2026-09-29",
-        10
+        9
       ],
       [
         "2026-09-30",
@@ -1210,11 +1210,11 @@
       ],
       [
         "2026-10-16",
-        1
+        2
       ],
       [
         "2026-10-17",
-        50
+        49
       ],
       [
         "2026-10-18",
@@ -1278,11 +1278,11 @@
       ],
       [
         "2026-11-02",
-        24
+        25
       ],
       [
         "2026-11-03",
-        25
+        24
       ],
       [
         "2026-11-04",
@@ -1362,7 +1362,7 @@
       ],
       [
         "2026-11-23",
-        9
+        10
       ],
       [
         "2026-11-24",
@@ -1374,7 +1374,7 @@
       ],
       [
         "2026-11-26",
-        324
+        323
       ],
       [
         "2026-11-27",
@@ -1386,15 +1386,15 @@
       ],
       [
         "2026-11-29",
-        123
+        124
       ],
       [
         "2026-11-30",
-        74
+        75
       ],
       [
         "2026-12-01",
-        245
+        243
       ],
       [
         "2026-12-02",
@@ -1482,11 +1482,191 @@
       ],
       [
         "2026-12-23",
-        0
+        2
       ]
     ]
   },
   "repos": [
+    {
+      "name": "portfolio",
+      "description": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
+      "url": "https://github.com/danielguillaumont/portfolio",
+      "homepage": null,
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:08:35Z",
+      "pushedAt": "2026-12-23T22:46:47Z",
+      "socialImage": null,
+      "branch": "main",
+      "topics": [],
+      "languages": [
+        {
+          "name": "Astro",
+          "color": "#ff5a03",
+          "share": 0.4552
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "share": 0.3704
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "share": 0.1067
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "share": 0.0677
+        }
+      ],
+      "release": null,
+      "commits": {
+        "total": 27,
+        "lastYear": 27,
+        "recent": [
+          {
+            "date": "2026-12-23T22:46:44Z",
+            "message": "Add Credly verify link for Security+",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/d3224417bc4cb4c64913adc807b6991e12504524"
+          },
+          {
+            "date": "2026-12-23T22:36:33Z",
+            "message": "Add SC-500 certification and verify links for Microsoft credentials",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/8d1d255affa72b93b5d1c1cce8759989a41b4c1f"
+          },
+          {
+            "date": "2026-12-23T19:26:16Z",
+            "message": "chore(data): daily refresh 2026-12-23",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/94417a6ea789a27aaaaccf0008018f01a9c79be1"
+          },
+          {
+            "date": "2026-12-22T19:47:39Z",
+            "message": "chore(data): daily refresh 2026-12-22",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/34a83f144a8a1c70b3b823b71693a0f986b2371a"
+          },
+          {
+            "date": "2026-12-21T21:24:58Z",
+            "message": "chore(data): daily refresh 2026-12-21",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/7b5c0626701c93388b145c74546daa0050a55729"
+          },
+          {
+            "date": "2026-12-20T17:35:34Z",
+            "message": "chore(data): daily refresh 2026-12-20",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/b0568757d7b04c22557021a3828593165be55522"
+          },
+          {
+            "date": "2026-12-18T17:57:53Z",
+            "message": "chore(data): daily refresh 2026-12-18",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/ee6f62cc296c6b46d2c1d103d497b69fa2568ca7"
+          },
+          {
+            "date": "2026-12-17T18:11:45Z",
+            "message": "chore(data): daily refresh 2026-12-17",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/67847b6abc06ccc883184982649490e1c66581c2"
+          },
+          {
+            "date": "2026-12-16T21:29:33Z",
+            "message": "chore(data): daily refresh 2026-12-16",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/b6f9ff275f71438d59fb4985856899c8f29cb2ae"
+          },
+          {
+            "date": "2026-12-16T06:18:13Z",
+            "message": "chore(data): daily refresh 2026-12-16",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/fd875003375d459ad4add390d28ac2194b168f34"
+          },
+          {
+            "date": "2026-12-15T10:30:23Z",
+            "message": "chore(data): daily refresh 2026-12-15",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/df2691ffea1861c9360cb99a0341c40c56f1a80a"
+          },
+          {
+            "date": "2026-12-13T05:00:00Z",
+            "message": "chore(data): daily refresh 2026-12-13",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/ee3c8d4004daf85cae55a755f06670ce26eb2228"
+          },
+          {
+            "date": "2026-12-11T06:21:15Z",
+            "message": "chore(data): daily refresh 2026-12-11",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/cbd518132f9289319489af507d2255efbcbfe791"
+          },
+          {
+            "date": "2026-12-10T03:53:24Z",
+            "message": "chore(data): daily refresh 2026-12-10",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/4e86319b8c56bd323437fc25ed4d80bbf248472a"
+          },
+          {
+            "date": "2026-12-08T23:53:03Z",
+            "message": "chore(data): daily refresh 2026-12-08",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/27c1360b4caf9d46a7e950cf75622a4f4adad029"
+          },
+          {
+            "date": "2026-12-08T02:44:54Z",
+            "message": "chore(data): daily refresh 2026-12-08",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/9c5cf490f71b714d465c336cfab4dad7ec70cc7c"
+          },
+          {
+            "date": "2026-12-07T18:53:54Z",
+            "message": "chore(data): daily refresh 2026-12-07",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/cae76dd13ecf0ef37d08b99a6cd88a9663b0042b"
+          },
+          {
+            "date": "2026-12-07T18:35:16Z",
+            "message": "README: Claude enrichment is optional; no secrets needed for the dail…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/8acfdf05936abe9c590fe0c1798de56e68aeb67a"
+          },
+          {
+            "date": "2026-12-07T18:32:17Z",
+            "message": "Case studies and README-backed results for Daredevil, The Professor, …",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/9440c0addc6221031322d6842f9a351d8ac22ef2"
+          },
+          {
+            "date": "2026-12-07T18:22:43Z",
+            "message": "Refresh data (25 projects) and fall back to the README summary for ta…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/5e6178c0eccd22dcc659f86553596995ad46c8b9"
+          },
+          {
+            "date": "2026-12-01T05:26:56Z",
+            "message": "Rebrand as Cold Water: DG seal, fog/deep-water palette, depth chart hero",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/8769272a3093ac1e629df8631427fdec65134afd"
+          },
+          {
+            "date": "2026-12-01T04:54:17Z",
+            "message": "Rebuild as a lab-report portfolio: result figures, role pages, case s…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/a7dadd50ddd6ffcbd25f1d91ab1e6e8a5b1edff7"
+          },
+          {
+            "date": "2026-12-01T04:30:26Z",
+            "message": "README: build step now merges data",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/bf15e2de9cc99dae0d8a88dc8de120ea05f2c521"
+          },
+          {
+            "date": "2026-12-01T04:29:23Z",
+            "message": "Build: always merge profile/overrides into portfolio.json before buil…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/df8016335dee227952d695a6c3c63a1f07761242"
+          },
+          {
+            "date": "2026-12-01T04:27:15Z",
+            "message": "Profile: email, LinkedIn, Sheridan program and dates",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/771da272b4abf946e43f56f73c6be015502a3f38"
+          },
+          {
+            "date": "2026-12-01T04:09:20Z",
+            "message": "chore(data): daily refresh 2026-12-01",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/73caa7ef5b7867feee1f5381c3611721db222e49"
+          },
+          {
+            "date": "2026-12-01T04:08:27Z",
+            "message": "Full Spectrum portfolio: Astro site, GitHub/Claude data pipeline, Ren…",
+            "url": "https://github.com/danielguillaumont/portfolio/commit/bdfbdd51e816f871984d4bd7cac2c649a304ff23"
+          }
+        ]
+      },
+      "readme": "# Daniel Guillaumont: portfolio\n\nA self-updating portfolio with a **\"Cold Water\"** brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver's coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*\n\n- **Result figures.** Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).\n- **Role pages.** `/security`, `/software`, `/networking`, `/cloud`, `/ai`, `/data` re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.\n- **Case studies** (problem, approach, outcome, evidence) for every featured project, plus the full README.\n- **Low-maintenance content.** A GitHub Action re-syncs every public repo each morning, and new repos show up automatically with a tagline taken from their description or README. Case studies and result figures are written by hand in `content/overrides.json`. Claude enrichment can draft them automatically, but it is optional and off unless you add an API key (see [Optional: Claude enrichment](#optional-claude-enrichment)).\n- **⌘K / Ctrl+K search** over projects, role pages and contact actions.\n- **Depth chart** hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo's own commits.\n- Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, `public/seal.svg` for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.\n\n## How it works\n\n```\nGitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)\n                                    │\nClaude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (optional; skipped without ANTHROPIC_API_KEY)\n                                    │\ncontent/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)\n                                    │\n               scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render\n```\n\nPriority for every field is **`content/overrides.json` > Claude enrichment (if enabled) > README and keyword heuristics**. You always have the last word.\n\n## Run it locally\n\n```powershell\nnpm install\nnpm run refresh   # sync + enrich + data (enrich is skipped without an API key)\nnpm run dev       # http://localhost:4321\n```\n\n| Script | What it does |\n| --- | --- |\n| `npm run sync` | Pulls public, non-fork repos via `gh auth token` or `GITHUB_TOKEN` |\n| `npm run enrich` | Optional. With `ANTHROPIC_API_KEY` set, Claude drafts copy for new or changed repos (`-- --force` regenerates everything). Without it, does nothing |\n| `npm run data` | Merges everything into `data/portfolio.json` |\n| `npm run build` | Merges the data, renders the OG images, then builds the static site |\n\n## Customize\n\n- **`content/profile.json`**: name, role line and pitch, contact, availability, education, certifications, the language list, the About text, and each role page's `headline`/`pitch` under `roles`. If `email` or `linkedin` is empty, the site hides those buttons.\n- **`content/overrides.json`**: `hidden` repos, `featured` order for the home page (the first six become case-study rows), and per-project overrides (`title`, `tagline`, `summary`, `problem`, `approach`, `outcome`, `highlights`, `results`, `domains`, `skills`, `image`, `homepage`).\n- **`results`** entries look like `{ \"value\": \"#4\", \"label\": \"worst rank of 3 planted attacks\", \"baseline\": { \"value\": \"#260\", \"label\": \"AIDE 0.18.6\" }, \"bar\": { \"ours\": 4, \"base\": 260, \"better\": \"lower\" }, \"source\": \"Head-to-head on Ubuntu 24.04.5\" }`. `baseline` and `bar` are optional. The first result is the headline figure.\n- **Résumés**: drop `public/resume.pdf` in place and the buttons appear. For role-specific versions, add e.g. `\"security\": \"/resume-security.pdf\"` under `resumes`. Each role page links its own résumé and falls back to the default.\n\n## Deploy (Render + GitHub Actions)\n\n1. Push this folder to a new GitHub repo.\n2. In Render, choose **New → Blueprint**, pick the repo, and it reads `render.yaml`: a static site with security headers and auto-deploy on push.\n3. The **Refresh portfolio** workflow runs daily at 13:00 UTC. No secrets are required. It takes about a minute, well inside GitHub's free Actions minutes. If runs fail within seconds with a billing annotation, check the account's payment settings on GitHub; the code is not at fault.\n\nThe daily commit also keeps the repo active, so GitHub won't auto-disable the scheduled workflow.\n\n### Optional: Claude enrichment\n\nThe site does not need an Anthropic API key. Without one, the enrich step is skipped. New repos then get a tagline from their description or README, and case studies are written in `content/overrides.json`.\n\nTo have Claude draft copy automatically instead, set the GitHub repo secret `ANTHROPIC_API_KEY` (billed per use by Anthropic). Then run **Actions → Refresh portfolio → Run workflow** once with *force_enrich* on. Overrides still win over anything Claude writes.\n",
+      "readmeHash": "830ca1e58d7f80fc"
+    },
     {
       "name": "snare",
       "description": "Tripwires for AI agents: decoy MCP tools, canary docs and honey credentials that alert when a hijacked agent touches them.",
@@ -2644,171 +2824,6 @@
       },
       "readme": "# Ex Machina\n\n[![ci](https://github.com/danielguillaumont/ex-machina/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/danielguillaumont/ex-machina/actions/workflows/ci.yml)\n[![release](https://img.shields.io/github/v/release/danielguillaumont/ex-machina)](https://github.com/danielguillaumont/ex-machina/releases)\n[![Go Reference](https://pkg.go.dev/badge/github.com/danielguillaumont/ex-machina.svg)](https://pkg.go.dev/github.com/danielguillaumont/ex-machina)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielguillaumont/ex-machina/badge)](https://scorecard.dev/viewer/?uri=github.com/danielguillaumont/ex-machina)\n[![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)\n\n> **When your defense turns on you.** Ex Machina finds the identities that can wipe your fleet through Microsoft Intune, counts the devices each one could destroy, and shows the ways it models for such an identity to supply the Multi Admin Approval second key itself. Read-only, one command, offline report.\n\n![exmachina stryker-test on a synthetic tenant: two identities can wipe devices and forge the MAA second key](docs/img/stryker-test.svg)\n\nThe image above is a real run on a synthetic tenant. `go test ./internal/report -run TestDemoSVG -update` regenerates it, and the test fails if it goes stale.\n\n> **Status:** `v1.3.1` (22 December 2026) is the current signed release. See\n> [`CHANGELOG.md`](CHANGELOG.md) for what has shipped and\n> [`BUILD_PLAN.md`](BUILD_PLAN.md) for scope. Read [Limitations](#limitations)\n> before you rely on a result.\n>\n> **Tested on:** six synthetic BlueBook tenants with hand-written answer keys\n> ([accuracy](docs/evaluation.md)), and one real lab tenant (two runs on\n> 2026-12-22, 0 devices enrolled; 13 findings, all hand-checked, no false\n> positives). Device counts have not yet been checked on a real tenant.\n> [Case study of the live run](docs/case-study-live-run.md).\n\n## Why\n\nOn 11 March 2026, attackers reportedly used Intune's own remote wipe to erase\ntens of thousands of Stryker devices. Stryker said it had \"no indication of\nransomware or malware\" (as quoted by\n[BleepingComputer](https://www.bleepingcomputer.com/news/security/medtech-giant-stryker-offline-after-iran-linked-wiper-malware-attack/),\n11 March 2026, and\n[Security Affairs](https://securityaffairs.com/189535/hacking/attack-on-stryker-s-microsoft-environment-wiped-employee-devices-without-malware.html),\n17 March 2026). Reports differ on the details, including the number of\ndevices; see the [threat model](docs/threat-model.md).\n\n[`docs/stryker-replay.md`](docs/stryker-replay.md) rebuilds the reported case\nas a test tenant and walks it step by step: the findings that flag it, the\nthree changes that stop it, and an alert that fires in the first 5 minutes.\n\nEx Machina answers two questions for your tenant:\n\n1. **Reach:** which identities can wipe, retire, delete, run scripts on or deploy apps to your devices? How many devices, by which path?\n2. **Four Eyes:** if Multi Admin Approval (MAA) protects those actions, can an attacker supply the second approval themselves?\n\n## Quick start\n\nTry it without a tenant. It runs on a synthetic BlueBook fixture, entirely offline.\n\n```bash\ngit clone https://github.com/danielguillaumont/ex-machina && cd ex-machina\ngo run ./cmd/exmachina stryker-test --replay fixtures/bluebook-forged-key\n```\n\nOn your own tenant, with a [release binary](#install):\n\n1. Grant the read-only permissions in [`docs/permissions.md`](docs/permissions.md).\n2. Run:\n\n   ```bash\n   exmachina auth check      # sign in; lists your token's permissions and warns on any write permission\n   exmachina stryker-test    # collect, analyze, print the doomsday list; writes exmachina-report.html\n   ```\n\n`stryker-test` keeps the snapshot (`exmachina-<UTC time>.exm.db`). It holds\nyour tenant's directory data, so keep it private. To run weekly in GitHub\nActions with OIDC sign-in and no stored secret, use the\n[GitHub Action](docs/github-action.md).\n\n## What it finds\n\nEach finding has a stable ID and a page in [`docs/findings/`](docs/findings/README.md):\nwhat it is, why it matters, how it is derived, and how to fix it.\n\n| ID | Severity | Finding |\n|---|---|---|\n| [EXM-R-001](docs/findings/EXM-R-001.md) | critical | An identity can wipe, retire or delete at least the threshold share of the fleet (default 10%) with no MAA protection |\n| [EXM-R-002](docs/findings/EXM-R-002.md) | high | An app-only identity holds a destructive capability: no human sign-in needed |\n| [EXM-R-003](docs/findings/EXM-R-003.md) | high | Self-grant escalation: an identity can give itself a destructive capability |\n| [EXM-R-004](docs/findings/EXM-R-004.md) | high | Personal devices fall inside a destructive blast radius |\n| [EXM-R-005](docs/findings/EXM-R-005.md) | high | Standing (non-PIM) Global Administrator or Intune Administrator assignments |\n| [EXM-R-006](docs/findings/EXM-R-006.md) | medium | An Intune role assignment is scoped to all devices or all users |\n| [EXM-R-007](docs/findings/EXM-R-007.md) | medium | An AI agent identity holds a destructive capability (experimental) |\n| [EXM-R-008](docs/findings/EXM-R-008.md) | medium | Ex Machina's own token holds write permissions |\n| [EXM-R-009](docs/findings/EXM-R-009.md) | high | An admin who can wipe devices can sign in without MFA to some apps; critical when the same admin has EXM-R-001 (needs Conditional Access) |\n| [EXM-R-010](docs/findings/EXM-R-010.md) | high | An identity can run code on the primary device of a Global, Intune, Privileged Role or Privileged Authentication Administrator |\n| [EXM-R-011](docs/findings/EXM-R-011.md) | high | A GitHub Actions workflow or other outside workload can get a token for an app that can wipe devices, with no secret to steal |\n| [EXM-R-012](docs/findings/EXM-R-012.md) | high | A PIM-eligible admin can activate a role that wipes devices with no approval |\n| [EXM-R-013](docs/findings/EXM-R-013.md) | medium | An account that has not signed in for 90 days still holds standing power to wipe devices |\n| [EXM-R-014](docs/findings/EXM-R-014.md) | high | A user or app can read Windows LAPS passwords or BitLocker recovery keys, which no Intune control covers |\n| [EXM-R-015](docs/findings/EXM-R-015.md) | medium | Company-owned Windows devices that can be wiped have no Autopilot registration, so they cannot set themselves up again |\n| [EXM-F-001](docs/findings/EXM-F-001.md) | high | No MAA policy covers device wipe, retire or delete |\n| [EXM-F-002](docs/findings/EXM-F-002.md) | high | No MAA policy covers scripts |\n| [EXM-F-003](docs/findings/EXM-F-003.md) | high | No MAA policy covers apps |\n| [EXM-F-004](docs/findings/EXM-F-004.md) | high | No MAA policy covers Intune RBAC changes |\n| [EXM-F-005](docs/findings/EXM-F-005.md) | medium | No MAA policy protects changes to MAA itself |\n| [EXM-F-006](docs/findings/EXM-F-006.md) | high | An MAA policy has excluded apps, which bypass it |\n| [EXM-F-007](docs/findings/EXM-F-007.md) | high | Some script channels are not documented as covered by the script policy |\n| [EXM-F-010](docs/findings/EXM-F-010.md) | high | Someone outside the approver group can add members to it |\n| [EXM-F-011](docs/findings/EXM-F-011.md) | medium | The approver group is not role-assignable |\n| [EXM-F-012](docs/findings/EXM-F-012.md) | critical | Someone can create a new account and make it an approver |\n| [EXM-F-013](docs/findings/EXM-F-013.md) | medium | Someone is PIM-eligible for a role that controls approvers or MAA policies |\n| [EXM-F-014](docs/findings/EXM-F-014.md) | high | Approvers without phishing-resistant MFA registered |\n| [EXM-F-015](docs/findings/EXM-F-015.md) | medium | The approver group has fewer than 2 enabled human members |\n| [EXM-F-016](docs/findings/EXM-F-016.md) | critical | One identity can both destroy devices and forge its own approval |\n| [EXM-F-017](docs/findings/EXM-F-017.md) | critical | Approver takeover: someone can reset an approver's credentials |\n| [EXM-F-018](docs/findings/EXM-F-018.md) | medium | Rubber-stamp approver: approves requests within minutes or with no real justification |\n| [EXM-F-019](docs/findings/EXM-F-019.md) | medium | One approver made most of the tenant's approvals |\n| [EXM-F-020](docs/findings/EXM-F-020.md) | medium | Two approvers approve each other's requests |\n\nFour Eyes findings are `modelled`: they follow Microsoft's documentation, not\nlab evidence. Gaps are tracked in [`docs/verify-list.md`](docs/verify-list.md).\n\n## Limitations\n\nRead these before you act on a result. Each one is tracked, with how to check\nit, in [`docs/verify-list.md`](docs/verify-list.md).\n\n- **Device counts are not yet checked on a live tenant.** The live lab\n  runs (2026-12-22) had no enrolled devices. They confirmed collection,\n  permissions, and the role and approval-coverage findings; device counts so\n  far come from synthetic BlueBook tenants. The checks that need Entra ID P1\n  or P2 (PIM, MFA registration, sign-in activity) were skipped on that\n  tenant and are also untested live\n  ([`docs/m11-lab-run.md`](docs/m11-lab-run.md)).\n- **Intune permission strings are not published by Microsoft.** Strings such\n  as `Microsoft.Intune_RemoteTasks_Wipe` first came from community exports.\n  All 13 in the catalog were then found, spelled exactly so, in a lab\n  tenant's built-in role definitions (2026-12-22). Which permission runs\n  Windows PowerShell platform scripts is still inferred (V-008). Every run\n  also checks the strings against your own tenant (below).\n- **Scoping is modelled.** A device counts as reachable when it is in an\n  assignment's scope groups and carries one of its scope tags (V-011).\n  Microsoft does not state that intersection for remote actions. App-only\n  Graph permissions are counted as reaching every device (V-012).\n- **Approver takeover is the worst case.** EXM-F-017 treats a password\n  reset as enough to take over an approver, even where MFA would stop it\n  (V-025). With `Policy.Read.All`, the finding names the Conditional Access\n  policies that require MFA for those approvers, but the severity does not\n  change until a lab test shows what MFA stops.\n- **Four Eyes is modelled, not proven.** Its checks follow Microsoft's\n  documentation. Lab evidence comes in Session 2.\n- **MAA exclusions come from you.** Microsoft Graph has no property for them,\n  so EXM-F-006 sees only the exclusions in the file you pass to\n  `collect --maa-exclusions` (V-017).\n\nWhere a finding depends on a verify item, its page names it. If a result looks\nwrong on your tenant, please\n[open a false-positive report](https://github.com/danielguillaumont/ex-machina/issues/new?template=false-positive.yml).\n\n[`docs/evaluation.md`](docs/evaluation.md) scores every finding against the\nBlueBook answer keys: planted cases found, traps avoided and pinned values\nmatched, by fixture and by finding. It is generated by\n`exmachina fixtures evaluate`, and a test fails if it is out of date. It\nmeasures the synthetic tenants only, not real ones.\n\n## How it compares\n\nEx Machina does one narrow job: device reach, and whether the MAA second key holds. The tools below do other jobs well, and most fit alongside it.\n\n| | Ex Machina | [Maester](https://maester.dev) | [IntuneAccess](https://github.com/ControlAltDeleteTechBits/intune-access) | [BloodHound CE](https://bloodhound.specterops.io) + AzureHound | Intune MAA (native) |\n|---|---|---|---|---|---|\n| What it is | Read-only CLI (Go) | Microsoft 365 security test framework (PowerShell) | Read-only Intune RBAC access analysis (PowerShell) | Attack-path graph for AD, Entra ID and Azure | Microsoft's control: a second admin approves protected changes |\n| Devices each identity can wipe, retire or delete | Yes, per path, scope group and scope tag | No | No; device-changing remote actions are \"not part of the roadmap\" | No; AzureHound does not collect Intune roles or managed devices | Not applicable |\n| Exact Intune RBAC per admin | Yes, as used for reach | MT.1103 checks that RBAC groups are protected | Yes, compared with audit activity | No | Not applicable |\n| Entra admin roles | Yes | Yes, many tests | Out of scope | Yes; `AZExecuteCommand` models Intune Administrator running scripts | Not applicable |\n| Is MAA configured? | Per action and script channel | MT.1096: at least one policy, optionally of given types | No | No | It is the control |\n| Can the second key be forged? | Yes: group adders, new approver accounts, credential resets, excluded apps (from an exclusions file you supply: Graph does not expose MAA exclusions), PIM-eligible roles | No | No | Not modelled | Blocks self-approval; excluded apps bypass it |\n| Licence | MIT | MIT | MIT | BloodHound CE: Apache-2.0; AzureHound: GPL-3.0 | Built into Intune; participating admins need an Intune licence by default |\n\nTo see device reach next to the rest of your Entra attack paths,\n`exmachina export opengraph` writes Ex Machina's nodes and edges as an\nOpenGraph JSON file that you upload to BloodHound CE v8.0.0 or later ([`docs/bloodhound.md`](docs/bloodhound.md)).\nEx Machina does not replace MAA. It checks whether MAA still holds when an\nidentity can supply the second approval.\n\nSources, read 2026-12-02:\n- Maester: [repository](https://github.com/maester365/maester) (v3.0.0, 2026-11-30); [MT.1096](https://maester.dev/docs/tests/MT.1096). [MT.1103](https://github.com/maester365/maester/blob/main/tests/maester/intune/Test.MT.1103.md).\n- IntuneAccess: [README](https://github.com/ControlAltDeleteTechBits/intune-access) (v5.0.0, 2026-10-04).\n- Licences: [Ex Machina](LICENSE), [Maester](https://github.com/maester365/maester/blob/main/LICENSE), [IntuneAccess](https://github.com/ControlAltDeleteTechBits/intune-access/blob/main/LICENSE), [BloodHound CE](https://github.com/SpecterOps/BloodHound/blob/main/LICENSE), [AzureHound](https://github.com/SpecterOps/AzureHound/blob/main/LICENSE.md).\n- BloodHound: [AzureHound permissions](https://bloodhound.specterops.io/collect-data/azurehound-data-permissions); [AZExecuteCommand](https://bloodhound.specterops.io/resources/edges/az-execute-command); [OpenGraph in v8.0.0](https://bloodhound.specterops.io/resources/release-notes/v8-0-0) (2025-07-29).\n- Microsoft Learn: [Multi Admin Approval](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/multi-admin-approval) (updated 2026-11-16). Two quotes from it: \"An administrator can't approve their own requests, even if they're a member of the approver group.\" \"Excluding an application bypasses MAA protection for the affected resource type.\"\n\nIf a row here is wrong or out of date, please open an issue.\n\n## Safety\n\n- **Read-only by construction.**\n  - The Graph client refuses every request except `GET`, and `POST /$batch` whose inner requests are all `GET`. It then sends its own re-encoding of the checked batch, so nothing unchecked reaches Graph.\n  - Tests and fuzzing check this (`internal/graphhttp`).\n  - Ex Machina has no code that writes to a tenant.\n- **Least privilege.** It needs only `*.Read*` Graph permissions ([`docs/permissions.md`](docs/permissions.md)). `auth check` warns, and finding EXM-R-008 reports, if its own token can write.\n- **No secrets on disk.**\n  - Tokens are never logged or recorded.\n  - `collect --record` stores each response (method, URL, status, `Retry-After` and body), never request headers.\n  - Snapshots are written `0600`, and outputs never overwrite a snapshot.\n- **Honest about evidence.** Four Eyes checks are modelled from Microsoft's documentation and marked `modelled`. Unverified assumptions are listed in [`docs/verify-list.md`](docs/verify-list.md).\n- **Authorized use only.** Run it on tenants you own or administer. See [`SECURITY.md`](SECURITY.md) and the [threat model](docs/threat-model.md).\n\n## Install\n\nDownload the archive for your system from the\n[releases page](https://github.com/danielguillaumont/ex-machina/releases).\nThere are builds for Linux, macOS and Windows, each on amd64 (x86-64) and\narm64:\n\n| System | Archive |\n|---|---|\n| Linux | `exmachina_<version>_linux_amd64.tar.gz`, `exmachina_<version>_linux_arm64.tar.gz` |\n| macOS (Intel, Apple silicon) | `exmachina_<version>_darwin_amd64.tar.gz`, `exmachina_<version>_darwin_arm64.tar.gz` |\n| Windows | `exmachina_<version>_windows_amd64.zip`, `exmachina_<version>_windows_arm64.zip` |\n\nEach release also has:\n\n- `checksums.txt`: SHA-256 of every archive, the source archive and every SBOM;\n- `checksums.txt.sigstore.json`: a [cosign](https://docs.sigstore.dev/) keyless\n  signature of `checksums.txt`, in Sigstore bundle format;\n- `<archive>.sbom.json`: an SPDX software bill of materials for each archive,\n  made by [syft](https://github.com/anchore/syft).\n\nOr build from source with Go 1.27+:\n`go install github.com/danielguillaumont/ex-machina/cmd/exmachina@latest`.\n\n### Verify a release\n\nReleases are signed by the release workflow itself. No signing key exists:\ncosign gets a short-lived certificate from Sigstore for the workflow's GitHub\nOIDC identity, and the signature is logged in Sigstore's public transparency\nlog. Verifying proves two things: `checksums.txt` was signed by\n`.github/workflows/release.yml` in this repository for that tag, and your\narchive matches it.\n\nYou need [cosign](https://docs.sigstore.dev/cosign/system_config/installation/)\nv3 or later (the release workflow signs and verifies with v3), and `git` for\nthe synthetic fixture in step 3. On Linux or macOS, this downloads a release,\nverifies it and runs it offline:\n\n<!-- readme-check: unix (CI runs this block on Linux and macOS: .github/workflows/readme-check.yml) -->\n```bash\nVERSION=v1.3.1          # the release to install\nOS=linux ARCH=amd64     # macOS: OS=darwin. Arm, including Apple silicon: ARCH=arm64\nARCHIVE=exmachina_${VERSION#v}_${OS}_${ARCH}.tar.gz\nBASE=https://github.com/danielguillaumont/ex-machina/releases/download/${VERSION}\ncurl -fsSL -O \"$BASE/$ARCHIVE\" -O \"$BASE/checksums.txt\" -O \"$BASE/checksums.txt.sigstore.json\"\n\n# 1. checksums.txt was signed by this repository's release workflow for $VERSION.\ncosign verify-blob \\\n  --certificate-identity \"https://github.com/danielguillaumont/ex-machina/.github/workflows/release.yml@refs/tags/${VERSION}\" \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  --bundle checksums.txt.sigstore.json \\\n  checksums.txt\n\n# 2. Your archive is the one in checksums.txt.\ngrep \"  ${ARCHIVE}\\$\" checksums.txt | sha256sum --check          # Linux\ngrep \"  ${ARCHIVE}\\$\" checksums.txt | shasum -a 256 --check      # macOS\n\n# 3. Unpack it and run it on a synthetic fixture from the same release.\ntar -xzf \"$ARCHIVE\" exmachina\n./exmachina --version\ngit clone --quiet --depth 1 --branch \"$VERSION\" https://github.com/danielguillaumont/ex-machina exm-src\n./exmachina stryker-test --replay exm-src/fixtures/bluebook-forged-key\n```\n\nOn macOS, use `shasum`: the `sha256sum` that macOS 15 ships has no\n`--check` option.\n\nOn Windows, in PowerShell:\n\n<!-- readme-check: windows (CI runs this block on Windows: .github/workflows/readme-check.yml) -->\n```powershell\n$VERSION = \"v1.3.1\"   # the release to install\n$ARCH = \"amd64\"       # Arm: \"arm64\"\n$ARCHIVE = \"exmachina_$($VERSION.Substring(1))_windows_$ARCH.zip\"\n$BASE = \"https://github.com/danielguillaumont/ex-machina/releases/download/$VERSION\"\nforeach ($f in $ARCHIVE, \"checksums.txt\", \"checksums.txt.sigstore.json\") { Invoke-WebRequest \"$BASE/$f\" -OutFile $f -UseBasicParsing }\n\n# 1. checksums.txt was signed by this repository's release workflow for $VERSION.\ncosign verify-blob `\n  --certificate-identity \"https://github.com/danielguillaumont/ex-machina/.github/workflows/release.yml@refs/tags/$VERSION\" `\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com `\n  --bundle checksums.txt.sigstore.json `\n  checksums.txt\n\n# 2. Your archive is the one in checksums.txt.\n$want = (Get-Content checksums.txt | Where-Object { $_ -like \"*  $ARCHIVE\" } | ForEach-Object { ($_ -split '\\s+')[0] })\n$got = (Get-FileHash $ARCHIVE -Algorithm SHA256).Hash\nif ($want -and $got -ieq $want) { \"${ARCHIVE}: OK\" } else { \"${ARCHIVE}: MISMATCH, do not run it\" }\n\n# 3. Unpack it and run it on a synthetic fixture from the same release.\nExpand-Archive $ARCHIVE -DestinationPath exmachina\n.\\exmachina\\exmachina.exe --version\ngit clone --quiet --depth 1 --branch $VERSION https://github.com/danielguillaumont/ex-machina exm-src\n.\\exmachina\\exmachina.exe stryker-test --replay exm-src\\fixtures\\bluebook-forged-key\n```\n\nStep 1 prints `Verified OK`. Step 2 prints `<archive>: OK`. Anything else\nmeans: do not run the binary. Step 3 prints the version, then the doomsday\nlist for the synthetic BlueBook \"forged key\" tenant, and writes\n`exmachina-report.html`.\n\nThe release workflow runs steps 1 and 2 before it publishes a release. The\n`readme-check` workflow runs both blocks above, as written, on fresh Linux,\nmacOS and Windows runners.\n\n### Check build provenance (optional)\n\nFrom v1.0.0, every file in `checksums.txt` also has a GitHub artifact\nattestation: signed [SLSA build provenance](https://slsa.dev/spec/v1.0/provenance)\nthat names the repository, commit, tag and workflow run that built it. The\nrelease workflow makes it with\n[`actions/attest-build-provenance`](https://github.com/actions/attest-build-provenance).\nCheck it with the [GitHub CLI](https://cli.github.com/). It fetches the\nattestation from the GitHub API, so sign in first with `gh auth login`.\n\n```bash\ngh attestation verify \"$ARCHIVE\" \\\n  --repo danielguillaumont/ex-machina \\\n  --signer-workflow danielguillaumont/ex-machina/.github/workflows/release.yml \\\n  --source-ref \"refs/tags/${VERSION}\"\n```\n\nIn PowerShell, end the lines with a backtick instead of `\\` and use\n`$ARCHIVE` and `$VERSION` from the block above. It exits with status 0\nwhen the attestation checks out, and non-zero otherwise. Outside a terminal\nit prints nothing on success; add `--format json` to see the attestation,\nincluding the commit and workflow run that built the file.\n\n## Commands\n\n```\nexmachina auth check                       # who am I, which permissions, warn on write perms\nexmachina collect --out tenant.exm.db      # read-only collection\nexmachina collect --record dir            # also keep the raw Graph responses, to replay offline\nexmachina analyze tenant.exm.db            # run Reach and Four Eyes\nexmachina report tenant.exm.db --format terminal|json|md|html|sarif\nexmachina export opengraph tenant.exm.db   # BloodHound OpenGraph\nexmachina export attack-navigator tenant.exm.db  # MITRE ATT&CK Navigator layer\nexmachina diff old.exm.db new.exm.db       # blast radius and findings delta\nexmachina trend week*.exm.db               # how the headline numbers moved over many snapshots\nexmachina plan tenant.exm.db               # fewest changes that remove unprotected reach, each proved\nexmachina plan tenant.exm.db --format html > fix.html  # step through the fixes and watch the reach shrink\nexmachina stryker-test                     # collect + analyze + report in one shot\nexmachina mcp tenant.exm.db                # serve the findings to an AI assistant (MCP, read-only)\nexmachina detections tenant.exm.db         # KQL rules naming this tenant's dangerous identities, with test logs\nexmachina tripwires tenant.exm.db          # where one alert catches the most paths to destroying devices\nexmachina brakes tenant.exm.db --break-glass <upn> --out brakes/  # report-only Conditional Access brakes, written not applied\nexmachina fixtures verify --all            # check the BlueBook answer keys\nexmachina fixtures evaluate --all --out docs/evaluation.md  # accuracy on every fixture, as Markdown\n```\n\n`stryker-test` collects a snapshot, analyzes it and prints the doomsday list:\nwho can destroy how many devices, by which path, and who can forge the MAA\nsecond key. The snapshot is kept, so `exmachina report <snapshot>.exm.db`\nreports it again without collecting.\n\n`stryker-test` also writes `exmachina-report.html`, a self-contained page\nthat opens offline. `exmachina report <snapshot> --format md|json|html|sarif`\nwrites any format again. JSON follows the versioned schema\n[`schemas/report.v1.json`](schemas/report.v1.json), and SARIF 2.1.0 is for\nGitHub code scanning.\n\n`exmachina export opengraph <snapshot>` writes BloodHound OpenGraph JSON.\nIt needs BloodHound CE v8.0.0+ on PostgreSQL. See\n[`docs/bloodhound.md`](docs/bloodhound.md) for upload steps and Cypher\nqueries.\n\nEvery finding maps to the MITRE ATT&CK Enterprise techniques an attacker\ncould use because of it (ATT&CK v20.1). The mapping shows in SARIF tags,\nthe JSON and HTML reports, and each finding's page.\n`exmachina export attack-navigator <snapshot>` writes a Navigator layer that\nscores each technique by its most severe finding. See\n[`docs/attack.md`](docs/attack.md) for the mapping and the reason behind\neach row.\n\n`exmachina diff old.exm.db new.exm.db` shows how the blast radius moved\nbetween two snapshots of one tenant. It lists new, resolved and changed\nfindings, and principals whose reach or brake changed. Use `--format\nterminal|json|md`; the JSON follows\n[`schemas/diff.v1.json`](schemas/diff.v1.json). With `--fail-on`, exit 1\nmeans a *new* finding at or above that severity.\n\n`exmachina trend a.exm.db b.exm.db c.exm.db` puts two or more snapshots of\none tenant in collection order and shows, for each: devices, principals with\nreach, the widest reach, unprotected principals (EXM-R-001), forgeable second\nkeys (EXM-F-016) and findings by severity. The terminal format adds a\nsparkline per row. The JSON follows\n[`schemas/trend.v1.json`](schemas/trend.v1.json). With `--fail-on-rise high`,\nexit 1 means the newest snapshot has more high or critical findings than the\noldest. Snapshots from different tenants are refused.\n\n`exmachina plan <snapshot>` proposes the fewest changes it can find that stop\nany identity from wiping, retiring or deleting devices without MAA. For\nexample, it can add an MAA policy, remove an exclusion, or make a standing\nadmin PIM-eligible. It proves each step by re-running the full analysis on a\nchanged copy of the snapshot, and `--changes` measures your own change list.\n`--format html` writes a page where you step through the changes and watch\nthe blast radius shrink, with no scripts.\nSee [`docs/fix-planner.md`](docs/fix-planner.md).\n\n`exmachina mcp <snapshot>` lets an assistant such as Claude or Copilot ask\nwho can wipe your fleet and by which path. It answers from the snapshot\nover stdio and never contacts a tenant. Tools and client setup are in\n[`docs/mcp.md`](docs/mcp.md).\n\n`exmachina detections <snapshot>` writes Microsoft Sentinel (KQL) rules that\nname this tenant's own dangerous identities, MAA-excluded apps, approvers and\nConditional Access policies. A bulk-wipe rule fires on 5 devices in 5\nminutes, not 5 in an hour. Each rule comes with a synthetic log that must\nfire it and one that must not, as runnable KQL. See\n[`docs/detections.md`](docs/detections.md).\n\nTo run it weekly from GitHub with OIDC sign-in (no stored secret), use the\n[GitHub Action](docs/github-action.md).\n\nExit codes: 0 no findings at or above `--fail-on` (default `none`), 1\nfindings at or above it, 2 usage or auth error, 3 partial collection or a\nfailed catalog check (below).\nExperimental findings (EXM-R-007) do not count towards `--fail-on` unless\nyou add `--fail-on-experimental`.\n\nEvery run checks its own catalog against your tenant. Microsoft does not\npublish the Intune permission strings (V-008), so Ex Machina counts how many\nof your Intune role definitions use each string in\n[`catalogs/intune_actions.yaml`](catalogs/intune_actions.yaml). If your tenant\nhas built-in Intune roles but none of them uses the catalog's wipe, retire or\ndelete strings, the strings are probably wrong for your tenant. The run then\nprints a warning and exits 3 instead of reporting less reach than there is.\nThe JSON report has the counts under `catalogCheck`.\n\nTo accept a known risk, such as a break-glass account, list it in a file\nand pass `--accepted-risks <file>` to `report` or `stryker-test`. Each entry\nnames the finding and principal, a reason, an owner and an expiry date at\nmost a year away. Accepted findings are listed apart, do not count towards\n`--fail-on`, and are marked suppressed in SARIF. When an entry expires, the\nfinding is reported again. See [`docs/accepted-risks.md`](docs/accepted-risks.md). Each finding is explained in [`docs/findings/`](docs/findings/README.md).\n\nThe permissions to grant are listed in [`docs/permissions.md`](docs/permissions.md).\n\n## Development\n\nRequirements:\n\n| Tool | Version | Used for |\n|---|---|---|\n| Go | 1.27+ | build and test |\n| [golangci-lint](https://golangci-lint.run/) | v2.15+ | lint (`go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest`) |\n| [goreleaser](https://goreleaser.com/) | v2.20.3 | optional: a local release dry run (release binary from its GitHub releases, checked against its `checksums.txt`) |\n| [syft](https://github.com/anchore/syft) | v1.57.2 | optional: SBOMs in that dry run (release binary, checked the same way) |\n| [gitleaks](https://github.com/gitleaks/gitleaks) | v8.30.1 | optional: secret scan of the full history, as CI runs it (`gitleaks git --log-opts=\"--all\" --redact`; release binary, checksum checked) |\n| [Node.js](https://nodejs.org/) | 22.12+ (developed on 26.13.1; CI uses 24) | the project site in `site/` |\n| Google Chrome | any current | optional: the site's accessibility check (`npm run a11y`; set `CHROME_PATH` if Lighthouse cannot find it) |\n\n```bash\ngo build ./...\ngo test ./... -race     # -race needs a C toolchain; CI runs it on Linux\ngolangci-lint run\ngo run ./cmd/exmachina fixtures generate --all   # after editing a fixtures/*/tenant.yaml\ngo run ./cmd/exmachina fixtures verify --all     # answer keys; CI fails on any miss or extra finding\ngo run ./cmd/exmachina fixtures evaluate --all --out docs/evaluation.md  # after any finding or fixture change\ngoreleaser release --snapshot --clean --skip=sign  # optional: release dry run into dist/ (CI runs it too)\nscripts/coverage-gate.sh coverage.out  # after go test ./... -coverprofile=coverage.out; CI fails below scripts/coverage-floors.txt\nscripts/fuzz.sh 1m   # fuzz every parser of untrusted input for 1 minute each (CI: 10s each)\n```\n\nThe project site (Vite, React, TypeScript, D3) is in [`site/`](site/README.md).\nIts explorer and Four Eyes pages can open your own\n`exmachina report <snapshot> --format json` file. The page reads it in the\nbrowser: nothing is uploaded, and it is gone when you reload. To build it:\n\n```bash\ncd site && npm ci\nnpm run data      # runs the CLI on bluebook-forged-key; needs Go\nnpm test && npm run build && npm run a11y\n```\n\nReleases are cut by pushing a `v*` tag; see\n[`docs/releasing.md`](docs/releasing.md).\n\nTest tenants live in [`fixtures/`](fixtures/README.md). Tests never touch the\nnetwork; they replay generated Graph JSON. Two checks enforce this:\n\n- Every package with tests has a `TestMain` that swaps the default HTTP\n  transport for one that refuses every dial and fails the run\n  ([`internal/nonet`](internal/nonet/nonet.go)). A test checks that every\n  test package has one.\n- On Linux, CI runs `go test` inside a network namespace with only loopback\n  up ([`scripts/offline-test.sh`](scripts/offline-test.sh)), so any other\n  network attempt fails too. Run it yourself with\n  `scripts/offline-test.sh` (needs sudo).\n\nThe answer keys are written by hand, so they only catch the mistakes their\nauthor thought of. Metamorphic tests need no expected values\n(`internal/reach/metamorphic_test.go`, `internal/findings/metamorphic_test.go`):\n\n- shuffling every collected list changes nothing;\n- adding a principal that holds nothing changes nobody else's result;\n- adding a role, permission, owner or membership never lowers anyone's\n  reach or lengthens their shortest path, and removing one never raises it;\n- adding an MAA policy never adds an EXM-R-001 finding or raises a score;\n- ±20% changes to the scoring weights never change the top 3\n  ([methodology §5](docs/methodology.md#sensitivity)).\n\nEach relation runs on every BlueBook fixture with fixed random seeds. A\ncheck that too few of the random changes had any effect stops a relation\nfrom passing without testing anything.\n\nCI writes statement coverage per package to the job summary\n(`go test ./... -coverprofile=coverage.out` locally). Total coverage is\n91.5% (2026-12-22). The build fails if it drops below 90%, or if a core\npackage such as the read-only HTTP client or the reach engine drops below\nits floor in [`scripts/coverage-floors.txt`](scripts/coverage-floors.txt).\n\n### How this was built\n\nMost of the code was written with an AI coding assistant (Claude Code),\nworking to a plan and rules I set. Two files show that process openly:\n\n- [`CLAUDE.md`](CLAUDE.md): the rules the assistant follows. Read-only\n  Graph access, no invented API facts, catalogs as data with sources,\n  fixtures before logic, no secrets.\n- [`NIGHT_LOG.md`](NIGHT_LOG.md): the log of one unattended overnight run,\n  including what failed and what was left for me to decide.\n\nAI output is treated as untrusted until something checks it:\n\n- Every Graph endpoint, field and permission name links to Microsoft Learn.\n  Anything not yet confirmed is marked `TODO(verify)` and listed in\n  [`docs/verify-list.md`](docs/verify-list.md).\n- Every finding is pinned by a hand-written answer key on a BlueBook\n  fixture, and metamorphic tests check properties that need no answer key.\n- 10 required CI checks gate every merge, including Windows, race, fuzz,\n  secret scan and a 100,000-device scale test.\n- Nothing is called \"proven\" until it has been seen in a real lab tenant.\n\n## Roadmap\n\nMajor versions are \"Sessions\" ([`BUILD_PLAN.md`](BUILD_PLAN.md)). Session 1 shipped as v1.0.0 on 2026-12-03, v1.1.0 on 2026-12-18, and v1.2.0, v1.3.0 and v1.3.1 on 2026-12-22.\n\nValidated on synthetic BlueBook tenants ([`docs/evaluation.md`](docs/evaluation.md)). Two live-tenant runs on 2026-12-22 had no enrolled devices. The first found two bugs, fixed in v1.3.1; the second matched the hand-checked list. Live validation of device counts and of the Entra ID P1/P2 checks is still to come: [`docs/m11-lab-run.md`](docs/m11-lab-run.md).\n\n| Version | Theme | What it adds |\n|---|---|---|\n| **v1.0** | **Know** | Reach and Four Eyes: who can destroy what, and whether the second key holds (shipped) |\n| v1.1 | Know | ATT&CK mapping, LAPS and BitLocker key readers (EXM-R-014), accuracy page, coverage gate (shipped) |\n| v1.2 | Know | Approval history (EXM-F-018, EXM-F-019), \"Fix it live\" plan page, tripwires, open your own report on the site (shipped) |\n| v1.3 | Know | Approvers who approve each other (EXM-F-020), rebuild readiness from Autopilot (EXM-R-015), report-only Conditional Access brakes (shipped) |\n| v1.3.1 | Know | Fixes from the first live-tenant run: tenants with no devices (shipped) |\n| next | Know | Live-tenant validation of device counts (M11, with enrolled devices) |\n| v2.0 | Trap | Canary devices that detect a forged approval, and a lab range that turns modelled Four Eyes checks into tested ones |\n| v3.0 | Stop | Pre-armed brakes, measuring how fast a wipe can be stopped |\n| v4.0 | Recover | Snapshots, drift and rebuild drills |\n| v5.0 | Beyond Intune | SCCM, Jamf and Kandji collectors, posture over time |\n\nSession 2 is the first to touch a tenant on purpose: lab tenants and canary devices only, and every write path is reviewed before it ships.\n\n## Security\n\nAuthorized use only. See [`SECURITY.md`](SECURITY.md) and the\n[threat model](docs/threat-model.md).\n\n## License\n\n[MIT](LICENSE)\n",
       "readmeHash": "f18a12f033a120c5"
-    },
-    {
-      "name": "portfolio",
-      "description": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
-      "url": "https://github.com/danielguillaumont/portfolio",
-      "homepage": null,
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2026-12-01T04:08:35Z",
-      "pushedAt": "2026-12-22T19:47:41Z",
-      "socialImage": null,
-      "branch": "main",
-      "topics": [],
-      "languages": [
-        {
-          "name": "Astro",
-          "color": "#ff5a03",
-          "share": 0.4552
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "share": 0.3704
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "share": 0.1067
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "share": 0.0677
-        }
-      ],
-      "release": null,
-      "commits": {
-        "total": 24,
-        "lastYear": 24,
-        "recent": [
-          {
-            "date": "2026-12-22T19:47:39Z",
-            "message": "chore(data): daily refresh 2026-12-22",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/34a83f144a8a1c70b3b823b71693a0f986b2371a"
-          },
-          {
-            "date": "2026-12-21T21:24:58Z",
-            "message": "chore(data): daily refresh 2026-12-21",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/7b5c0626701c93388b145c74546daa0050a55729"
-          },
-          {
-            "date": "2026-12-20T17:35:34Z",
-            "message": "chore(data): daily refresh 2026-12-20",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/b0568757d7b04c22557021a3828593165be55522"
-          },
-          {
-            "date": "2026-12-18T17:57:53Z",
-            "message": "chore(data): daily refresh 2026-12-18",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/ee6f62cc296c6b46d2c1d103d497b69fa2568ca7"
-          },
-          {
-            "date": "2026-12-17T18:11:45Z",
-            "message": "chore(data): daily refresh 2026-12-17",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/67847b6abc06ccc883184982649490e1c66581c2"
-          },
-          {
-            "date": "2026-12-16T21:29:33Z",
-            "message": "chore(data): daily refresh 2026-12-16",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/b6f9ff275f71438d59fb4985856899c8f29cb2ae"
-          },
-          {
-            "date": "2026-12-16T06:18:13Z",
-            "message": "chore(data): daily refresh 2026-12-16",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/fd875003375d459ad4add390d28ac2194b168f34"
-          },
-          {
-            "date": "2026-12-15T10:30:23Z",
-            "message": "chore(data): daily refresh 2026-12-15",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/df2691ffea1861c9360cb99a0341c40c56f1a80a"
-          },
-          {
-            "date": "2026-12-13T05:00:00Z",
-            "message": "chore(data): daily refresh 2026-12-13",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/ee3c8d4004daf85cae55a755f06670ce26eb2228"
-          },
-          {
-            "date": "2026-12-11T06:21:15Z",
-            "message": "chore(data): daily refresh 2026-12-11",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/cbd518132f9289319489af507d2255efbcbfe791"
-          },
-          {
-            "date": "2026-12-10T03:53:24Z",
-            "message": "chore(data): daily refresh 2026-12-10",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/4e86319b8c56bd323437fc25ed4d80bbf248472a"
-          },
-          {
-            "date": "2026-12-08T23:53:03Z",
-            "message": "chore(data): daily refresh 2026-12-08",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/27c1360b4caf9d46a7e950cf75622a4f4adad029"
-          },
-          {
-            "date": "2026-12-08T02:44:54Z",
-            "message": "chore(data): daily refresh 2026-12-08",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/9c5cf490f71b714d465c336cfab4dad7ec70cc7c"
-          },
-          {
-            "date": "2026-12-07T18:53:54Z",
-            "message": "chore(data): daily refresh 2026-12-07",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/cae76dd13ecf0ef37d08b99a6cd88a9663b0042b"
-          },
-          {
-            "date": "2026-12-07T18:35:16Z",
-            "message": "README: Claude enrichment is optional; no secrets needed for the dail…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/8acfdf05936abe9c590fe0c1798de56e68aeb67a"
-          },
-          {
-            "date": "2026-12-07T18:32:17Z",
-            "message": "Case studies and README-backed results for Daredevil, The Professor, …",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/9440c0addc6221031322d6842f9a351d8ac22ef2"
-          },
-          {
-            "date": "2026-12-07T18:22:43Z",
-            "message": "Refresh data (25 projects) and fall back to the README summary for ta…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/5e6178c0eccd22dcc659f86553596995ad46c8b9"
-          },
-          {
-            "date": "2026-12-01T05:26:56Z",
-            "message": "Rebrand as Cold Water: DG seal, fog/deep-water palette, depth chart hero",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/8769272a3093ac1e629df8631427fdec65134afd"
-          },
-          {
-            "date": "2026-12-01T04:54:17Z",
-            "message": "Rebuild as a lab-report portfolio: result figures, role pages, case s…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/a7dadd50ddd6ffcbd25f1d91ab1e6e8a5b1edff7"
-          },
-          {
-            "date": "2026-12-01T04:30:26Z",
-            "message": "README: build step now merges data",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/bf15e2de9cc99dae0d8a88dc8de120ea05f2c521"
-          },
-          {
-            "date": "2026-12-01T04:29:23Z",
-            "message": "Build: always merge profile/overrides into portfolio.json before buil…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/df8016335dee227952d695a6c3c63a1f07761242"
-          },
-          {
-            "date": "2026-12-01T04:27:15Z",
-            "message": "Profile: email, LinkedIn, Sheridan program and dates",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/771da272b4abf946e43f56f73c6be015502a3f38"
-          },
-          {
-            "date": "2026-12-01T04:09:20Z",
-            "message": "chore(data): daily refresh 2026-12-01",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/73caa7ef5b7867feee1f5381c3611721db222e49"
-          },
-          {
-            "date": "2026-12-01T04:08:27Z",
-            "message": "Full Spectrum portfolio: Astro site, GitHub/Claude data pipeline, Ren…",
-            "url": "https://github.com/danielguillaumont/portfolio/commit/bdfbdd51e816f871984d4bd7cac2c649a304ff23"
-          }
-        ]
-      },
-      "readme": "# Daniel Guillaumont: portfolio\n\nA self-updating portfolio with a **\"Cold Water\"** brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver's coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*\n\n- **Result figures.** Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).\n- **Role pages.** `/security`, `/software`, `/networking`, `/cloud`, `/ai`, `/data` re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.\n- **Case studies** (problem, approach, outcome, evidence) for every featured project, plus the full README.\n- **Low-maintenance content.** A GitHub Action re-syncs every public repo each morning, and new repos show up automatically with a tagline taken from their description or README. Case studies and result figures are written by hand in `content/overrides.json`. Claude enrichment can draft them automatically, but it is optional and off unless you add an API key (see [Optional: Claude enrichment](#optional-claude-enrichment)).\n- **⌘K / Ctrl+K search** over projects, role pages and contact actions.\n- **Depth chart** hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo's own commits.\n- Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, `public/seal.svg` for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.\n\n## How it works\n\n```\nGitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)\n                                    │\nClaude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (optional; skipped without ANTHROPIC_API_KEY)\n                                    │\ncontent/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)\n                                    │\n               scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render\n```\n\nPriority for every field is **`content/overrides.json` > Claude enrichment (if enabled) > README and keyword heuristics**. You always have the last word.\n\n## Run it locally\n\n```powershell\nnpm install\nnpm run refresh   # sync + enrich + data (enrich is skipped without an API key)\nnpm run dev       # http://localhost:4321\n```\n\n| Script | What it does |\n| --- | --- |\n| `npm run sync` | Pulls public, non-fork repos via `gh auth token` or `GITHUB_TOKEN` |\n| `npm run enrich` | Optional. With `ANTHROPIC_API_KEY` set, Claude drafts copy for new or changed repos (`-- --force` regenerates everything). Without it, does nothing |\n| `npm run data` | Merges everything into `data/portfolio.json` |\n| `npm run build` | Merges the data, renders the OG images, then builds the static site |\n\n## Customize\n\n- **`content/profile.json`**: name, role line and pitch, contact, availability, education, certifications, the language list, the About text, and each role page's `headline`/`pitch` under `roles`. If `email` or `linkedin` is empty, the site hides those buttons.\n- **`content/overrides.json`**: `hidden` repos, `featured` order for the home page (the first six become case-study rows), and per-project overrides (`title`, `tagline`, `summary`, `problem`, `approach`, `outcome`, `highlights`, `results`, `domains`, `skills`, `image`, `homepage`).\n- **`results`** entries look like `{ \"value\": \"#4\", \"label\": \"worst rank of 3 planted attacks\", \"baseline\": { \"value\": \"#260\", \"label\": \"AIDE 0.18.6\" }, \"bar\": { \"ours\": 4, \"base\": 260, \"better\": \"lower\" }, \"source\": \"Head-to-head on Ubuntu 24.04.5\" }`. `baseline` and `bar` are optional. The first result is the headline figure.\n- **Résumés**: drop `public/resume.pdf` in place and the buttons appear. For role-specific versions, add e.g. `\"security\": \"/resume-security.pdf\"` under `resumes`. Each role page links its own résumé and falls back to the default.\n\n## Deploy (Render + GitHub Actions)\n\n1. Push this folder to a new GitHub repo.\n2. In Render, choose **New → Blueprint**, pick the repo, and it reads `render.yaml`: a static site with security headers and auto-deploy on push.\n3. The **Refresh portfolio** workflow runs daily at 13:00 UTC. No secrets are required. It takes about a minute, well inside GitHub's free Actions minutes. If runs fail within seconds with a billing annotation, check the account's payment settings on GitHub; the code is not at fault.\n\nThe daily commit also keeps the repo active, so GitHub won't auto-disable the scheduled workflow.\n\n### Optional: Claude enrichment\n\nThe site does not need an Anthropic API key. Without one, the enrich step is skipped. New repos then get a tagline from their description or README, and case studies are written in `content/overrides.json`.\n\nTo have Claude draft copy automatically instead, set the GitHub repo secret `ANTHROPIC_API_KEY` (billed per use by Anthropic). Then run **Actions → Refresh portfolio → Run workflow** once with *force_enrich* on. Overrides still win over anything Claude writes.\n",
-      "readmeHash": "830ca1e58d7f80fc"
     },
     {
       "name": "jackal",

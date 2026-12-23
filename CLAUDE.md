@@ -11,6 +11,7 @@ Static Astro site. The only data source is `data/portfolio.json`, produced by th
 - Type: Archivo Expanded (display), Public Sans (body), IBM Plex Mono (labels and data).
 - Brand marks (DG mark and seal) come from `scripts/lib/brand.mjs`. The logo, favicon and OG cards draw text as outlines from the static fonts in `scripts/fonts/` (via `scripts/lib/type.mjs`), so never rely on system fonts in generated images.
 - Signature graphic: the depth chart (`scripts/lib/depth.mjs`, `src/components/DepthChart.astro`) draws contours from real weekly GitHub contributions. Keep it data-driven; don't replace it with decorative waves. No palms, script fonts, pastels or sunset gradients.
+- Written copy is re-checked against each repo's current README on every build and dropped when it no longer matches (`scripts/lib/freshness.mjs`, `npm test`). Don't hard-code claims about a project in components: use `needs` as in `src/components/Method.astro`.
 - Copy must stay factual: only claim what a repo's README supports. No hype words.
 - Before saying a change works, run `npm run build`, then check it in the browser with `npm run dev`.
 - Keep motion behind `prefers-reduced-motion` and keep the CSP in `render.yaml` valid: no inline scripts, and nothing loaded from third-party script hosts.

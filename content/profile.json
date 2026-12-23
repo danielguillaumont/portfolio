@@ -6,11 +6,11 @@
   "site": "https://danielguillaumont.onrender.com",
   "email": "dan1.guillaumont@gmail.com",
   "linkedin": "https://www.linkedin.com/in/daniel-guillaumont/",
-  "location": "Vancouver, BC",
+  "location": "Burnaby, BC",
   "role": "Software engineer, security focus.",
   "pitch": "I build tools, then benchmark them against the ones they replace.",
   "availability": "Open to full-time roles",
-  "graduation": "Graduating Dec 2026",
+  "graduation": "Graduated Dec 2026",
   "languages": [
     "Python",
     "Go",
@@ -22,7 +22,7 @@
     "C#"
   ],
   "about": [
-    "I am finishing an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering) at Sheridan College, graduating in December 2026. I hold CompTIA Security+, Microsoft SC-200 and Microsoft SC-500.",
+    "I graduated from Sheridan College in December 2026 with an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering). I hold CompTIA Security+, Microsoft SC-200 and Microsoft SC-500.",
     "Most of what I build is security tooling, written as real software: Python, Go, TypeScript, Rust, Swift and Kotlin, with CI, test suites and tagged releases. Where an established tool or public dataset exists, I measure against it and publish the method alongside the result.",
     "Every project on this site is a public GitHub repository. The site re-syncs from GitHub each morning, so what you see is current."
   ],

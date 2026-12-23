@@ -1,32 +1,58 @@
 ---
-// "How I work": four habits, each backed by named projects. Every claim here is in that project's README.
+// "How I work": four habits, each backed by named projects. A proof line only shows while that project's
+// README still contains everything in `needs`, so rewritten projects can't leave a stale claim behind.
 import { bySlug } from '../lib/portfolio';
 
 interface Props { num: string }
 const { num } = Astro.props;
 
-const principles = [
+const backed = (slug: string, needs: string[]) => {
+  const text = (bySlug[slug]?.readmeHtml ?? '').replace(/<[^>]+>/g, '').toLowerCase();
+  return needs.every((n) => text.includes(n.toLowerCase()));
+};
+interface Principle { title: string; body: string; proof: { slug: string; needs: string[]; text?: string }[] }
+const principles: Principle[] = [
   {
     title: 'Benchmark against the incumbent',
-    body: 'When an established tool exists, both run on the same input and the comparison is published: file integrity against AIDE, package scanning against GuardDog, exploit forecasting against EPSS, an MCP proxy against four other gateways.',
-    refs: ['argus', 'bomb-squad', 'exploit-atlas', 'gatehouse'],
+    body: 'When an established tool exists, both run on the same input and the comparison is published.',
+    proof: [
+      { slug: 'argus', needs: ['AIDE'], text: 'Argus runs against AIDE.' },
+      { slug: 'bomb-squad', needs: ['GuardDog'], text: 'Bomb Squad runs against GuardDog.' },
+      { slug: 'exploit-atlas', needs: ['EPSS'], text: 'Exploit Atlas runs against EPSS.' },
+      { slug: 'gatehouse', needs: ['gateway'] },
+    ],
   },
   {
     title: 'Score on data the tool never saw',
-    body: 'Detections are evaluated on held-out attacks with the protocol fixed before the run, and false positives are measured on benign traffic, not assumed. Snare: 0 of 600 benign agent runs touched a decoy.',
-    refs: ['bomb-squad', 'gatehouse', 'snare'],
+    body: 'Detections are evaluated on held-out attacks with the protocol fixed before the run, and false positives are measured on benign traffic, not assumed.',
+    proof: [
+      { slug: 'case-zero', needs: ['held-out', '95%'], text: 'Case Zero’s CI fails below 95% detection on held-out attacks.' },
+      { slug: 'snare', needs: ['600'], text: 'Snare: 0 of 600 benign agent runs touched a decoy.' },
+      { slug: 'bomb-squad', needs: [] },
+      { slug: 'gatehouse', needs: [] },
+    ],
   },
   {
     title: 'Ship it like production',
-    body: 'CI on every push, real test suites (1,052 tests in Blink, 545 API tests in Adjudicator), SBOMs and build provenance on releases, and a live multi-service deployment with database migrations.',
-    refs: ['blink', 'adjudicator', 'case-zero'],
+    body: 'CI on every push, real test suites, and SBOMs and build provenance on releases.',
+    proof: [
+      { slug: 'case-zero', needs: ['1,092 tests'], text: 'Case Zero has 1,092 tests.' },
+      { slug: 'blink', needs: ['1,052'], text: 'Blink has 1,052.' },
+      { slug: 'adjudicator', needs: [] },
+    ],
   },
   {
     title: 'Say “inconclusive” when it is',
     body: 'Missing evidence is reported as missing. WhyFi says a network diagnosis is inconclusive instead of guessing; Fang & Scale treats anything it did not observe as inconclusive, never a pass.',
-    refs: ['whyfi', 'fang-and-scale'],
+    proof: [
+      { slug: 'whyfi', needs: ['inconclusive'] },
+      { slug: 'fang-and-scale', needs: ['inconclusive'] },
+    ],
   },
-];
+].map((m) => {
+  const proof = m.proof.filter((x) => bySlug[x.slug] && backed(x.slug, x.needs));
+  return { ...m, proof, body: [m.body, ...proof.map((x) => x.text).filter(Boolean)].join(' ') };
+});
 ---
 
 <section class="section" id="method">
@@ -44,7 +70,7 @@ const principles = [
             <h3 class="p-title">{m.title}</h3>
             <p class="p-body">{m.body}</p>
             <p class="p-refs mono">
-              {m.refs.filter((s) => bySlug[s]).map((s) => <a href={`/work/${s}`}>{bySlug[s].title}</a>)}
+              {m.proof.map(({ slug }) => <a href={`/work/${slug}`}>{bySlug[slug].title}</a>)}
             </p>
           </li>
         ))

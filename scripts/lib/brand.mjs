@@ -1,7 +1,7 @@
 // The "Cold Water" brand marks, as SVG strings. One source for the site header and footer,
 // the favicon and the social cards.
 //   mark: deep-water disc, "DG", one swell line, a buoy-orange dot. Small sizes (favicon, nav).
-//   seal: the same disc with name and Vancouver coordinates set around the rim. Large sizes.
+//   seal: the same disc with name and Burnaby coordinates set around the rim. Large sizes.
 import { textPath, ringText, measure } from './type.mjs';
 
 export const COLORS = {
@@ -18,7 +18,7 @@ export const COLORS = {
   rule: '#c9d1cf',
   base: '#a9b4b6',
 };
-export const COORDS = '49.28°N 123.12°W';
+export const COORDS = '49.25°N 122.98°W';
 
 const swell = (x0, y, seg, n) => {
   let d = `M${x0} ${y} q${seg / 2} ${-seg * 0.38} ${seg} 0`;
@@ -37,7 +37,7 @@ ${textPath('DG', { face: 'display', size: 23, x: 32.5, y: 38, anchor: 'middle', 
 }
 
 /** Full seal with the rim text. */
-export function sealSvg({ size = 96, ink = 'var(--ink)', paper = 'var(--paper)', accent = 'var(--accent)', name = 'Daniel Guillaumont', place = 'Vancouver, BC', title = '' } = {}) {
+export function sealSvg({ size = 96, ink = 'var(--ink)', paper = 'var(--paper)', accent = 'var(--accent)', name = 'Daniel Guillaumont', place = 'Burnaby, BC', title = '' } = {}) {
   const rim = `${name} · ${COORDS} · ${place} · `.toUpperCase();
   const r = 24.4;
   const fontSize = 4.4;

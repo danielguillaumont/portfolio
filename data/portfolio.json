@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-23T22:46:33.815Z",
-  "syncedAt": "2026-12-23T19:26:14.057Z",
+  "builtAt": "2026-12-23T22:55:39.032Z",
+  "syncedAt": "2026-12-23T22:52:02.354Z",
   "enrichedWith": "seed: Claude Code README analysis",
   "user": {
     "name": "Daniel Guillaumont",
-    "bio": "Building security tools that work on both offense and defense | Security+ · SC-200",
+    "bio": "Building security tools that work on both offense and defense | Security+ · SC-200 · SC-500",
     "location": "Vancouver",
     "company": "Sheridan College",
     "avatarUrl": "https://avatars.githubusercontent.com/u/181521129?v=4",
@@ -18,11 +18,11 @@
     "site": "https://danielguillaumont.onrender.com",
     "email": "dan1.guillaumont@gmail.com",
     "linkedin": "https://www.linkedin.com/in/daniel-guillaumont/",
-    "location": "Vancouver, BC",
+    "location": "Burnaby, BC",
     "role": "Software engineer, security focus.",
     "pitch": "I build tools, then benchmark them against the ones they replace.",
     "availability": "Open to full-time roles",
-    "graduation": "Graduating Dec 2026",
+    "graduation": "Graduated Dec 2026",
     "languages": [
       "Python",
       "Go",
@@ -34,7 +34,7 @@
       "C#"
     ],
     "about": [
-      "I am finishing an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering) at Sheridan College, graduating in December 2026. I hold CompTIA Security+, Microsoft SC-200 and Microsoft SC-500.",
+      "I graduated from Sheridan College in December 2026 with an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering). I hold CompTIA Security+, Microsoft SC-200 and Microsoft SC-500.",
       "Most of what I build is security tooling, written as real software: Python, Go, TypeScript, Rust, Swift and Kotlin, with CI, test suites and tagged releases. Where an established tool or public dataset exists, I measure against it and publish the method alongside the result.",
       "Every project on this site is a public GitHub repository. The site re-syncs from GitHub each morning, so what you see is current."
     ],
@@ -123,9 +123,9 @@
   },
   "stats": {
     "projects": 28,
-    "commitsTotal": 2541,
-    "commitsLastYear": 2541,
-    "contributions": 3723,
+    "commitsTotal": 2544,
+    "commitsLastYear": 2544,
+    "contributions": 3725,
     "activeLast30": 18,
     "languages": 23
   },
@@ -185,7 +185,7 @@
       511,
       385,
       617,
-      61
+      63
     ]
   },
   "skills": [
@@ -195,6 +195,8 @@
       "projects": [
         "snare",
         "jackal",
+        "bifrost",
+        "case-zero",
         "exploit-atlas",
         "fang-and-scale",
         "bomb-squad",
@@ -213,7 +215,7 @@
       "name": "GitHub Actions",
       "domain": "cloud",
       "projects": [
-        "case-zero",
+        "bifrost",
         "exploit-atlas",
         "fang-and-scale",
         "bomb-squad",
@@ -221,18 +223,6 @@
         "whyfi",
         "lurewake",
         "cybershield-toolkit"
-      ]
-    },
-    {
-      "name": "TypeScript",
-      "domain": "software",
-      "projects": [
-        "jackal",
-        "case-zero",
-        "exploit-atlas",
-        "adjudicator",
-        "whyfi",
-        "firedoor"
       ]
     },
     {
@@ -247,6 +237,17 @@
       ]
     },
     {
+      "name": "Entra ID",
+      "domain": "cloud",
+      "projects": [
+        "ex-machina",
+        "case-zero",
+        "fang-and-scale",
+        "adjudicator",
+        "gatehouse"
+      ]
+    },
+    {
       "name": "KQL",
       "domain": "data",
       "projects": [
@@ -258,34 +259,54 @@
       ]
     },
     {
+      "name": "TypeScript",
+      "domain": "software",
+      "projects": [
+        "jackal",
+        "exploit-atlas",
+        "adjudicator",
+        "whyfi",
+        "firedoor"
+      ]
+    },
+    {
+      "name": "MITRE ATT&CK",
+      "domain": "security",
+      "projects": [
+        "jackal",
+        "bifrost",
+        "case-zero",
+        "argus"
+      ]
+    },
+    {
+      "name": "PowerShell",
+      "domain": "systems",
+      "projects": [
+        "case-zero",
+        "bomb-squad",
+        "adjudicator",
+        "wayne-enterprises-diagnostic"
+      ]
+    },
+    {
       "name": "React",
       "domain": "software",
       "projects": [
         "jackal",
-        "case-zero",
         "exploit-atlas",
         "whyfi",
         "firedoor"
       ]
     },
     {
-      "name": "Entra ID",
-      "domain": "cloud",
+      "name": "Sigma",
+      "domain": "security",
       "projects": [
-        "ex-machina",
-        "fang-and-scale",
-        "adjudicator",
-        "gatehouse"
-      ]
-    },
-    {
-      "name": "FastAPI",
-      "domain": "software",
-      "projects": [
+        "snare",
         "jackal",
-        "daredevil",
         "case-zero",
-        "blink"
+        "argus"
       ]
     },
     {
@@ -296,6 +317,15 @@
         "bifrost",
         "fang-and-scale",
         "firedoor"
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "domain": "software",
+      "projects": [
+        "jackal",
+        "daredevil",
+        "blink"
       ]
     },
     {
@@ -326,56 +356,12 @@
       ]
     },
     {
-      "name": "MITRE ATT&CK",
-      "domain": "security",
-      "projects": [
-        "jackal",
-        "case-zero",
-        "argus"
-      ]
-    },
-    {
-      "name": "PostgreSQL",
-      "domain": "data",
-      "projects": [
-        "case-zero",
-        "adjudicator",
-        "lurewake"
-      ]
-    },
-    {
-      "name": "PowerShell",
-      "domain": "systems",
-      "projects": [
-        "bomb-squad",
-        "adjudicator",
-        "wayne-enterprises-diagnostic"
-      ]
-    },
-    {
       "name": "SARIF",
       "domain": "security",
       "projects": [
         "ex-machina",
         "bomb-squad",
         "argus"
-      ]
-    },
-    {
-      "name": "Sigma",
-      "domain": "security",
-      "projects": [
-        "snare",
-        "jackal",
-        "argus"
-      ]
-    },
-    {
-      "name": "Alembic",
-      "domain": "data",
-      "projects": [
-        "jackal",
-        "case-zero"
       ]
     },
     {
@@ -387,7 +373,7 @@
       ]
     },
     {
-      "name": "aws",
+      "name": "AWS",
       "domain": "cloud",
       "projects": [
         "bifrost",
@@ -427,16 +413,8 @@
       ]
     },
     {
-      "name": "cloud-security",
+      "name": "CloudTrail",
       "domain": "security",
-      "projects": [
-        "bifrost",
-        "reflex"
-      ]
-    },
-    {
-      "name": "cloudtrail",
-      "domain": "cloud",
       "projects": [
         "bifrost",
         "reflex"
@@ -483,22 +461,6 @@
       ]
     },
     {
-      "name": "incident-response",
-      "domain": "cloud",
-      "projects": [
-        "bifrost",
-        "reflex"
-      ]
-    },
-    {
-      "name": "JWT",
-      "domain": "security",
-      "projects": [
-        "jackal",
-        "case-zero"
-      ]
-    },
-    {
       "name": "kotlin",
       "domain": "software",
       "projects": [
@@ -520,6 +482,14 @@
       "projects": [
         "exploit-atlas",
         "blink"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "domain": "data",
+      "projects": [
+        "adjudicator",
+        "lurewake"
       ]
     },
     {
@@ -547,6 +517,14 @@
       ]
     },
     {
+      "name": "SBOM",
+      "domain": "security",
+      "projects": [
+        "ex-machina",
+        "case-zero"
+      ]
+    },
+    {
       "name": "Sigstore",
       "domain": "security",
       "projects": [
@@ -568,14 +546,6 @@
       "projects": [
         "lurewake",
         "hopops"
-      ]
-    },
-    {
-      "name": "Tailwind CSS",
-      "domain": "software",
-      "projects": [
-        "jackal",
-        "case-zero"
       ]
     },
     {
@@ -609,6 +579,13 @@
       ]
     },
     {
+      "name": "Alembic",
+      "domain": "data",
+      "projects": [
+        "jackal"
+      ]
+    },
+    {
       "name": "Amazon DynamoDB",
       "domain": "cloud",
       "projects": [
@@ -634,13 +611,6 @@
       "domain": "software",
       "projects": [
         "wheres-the-mini"
-      ]
-    },
-    {
-      "name": "Argon2",
-      "domain": "security",
-      "projects": [
-        "case-zero"
       ]
     },
     {
@@ -749,6 +719,13 @@
       ]
     },
     {
+      "name": "Business email compromise",
+      "domain": "security",
+      "projects": [
+        "case-zero"
+      ]
+    },
+    {
       "name": "Calico",
       "domain": "networking",
       "projects": [
@@ -767,6 +744,13 @@
       "domain": "security",
       "projects": [
         "argus"
+      ]
+    },
+    {
+      "name": "CIS Benchmarks",
+      "domain": "data",
+      "projects": [
+        "bifrost"
       ]
     },
     {
@@ -791,10 +775,10 @@
       ]
     },
     {
-      "name": "cloud-engineering",
-      "domain": "cloud",
+      "name": "cloud-security",
+      "domain": "security",
       "projects": [
-        "bifrost"
+        "reflex"
       ]
     },
     {
@@ -847,17 +831,17 @@
       ]
     },
     {
-      "name": "devsecops",
-      "domain": "cloud",
-      "projects": [
-        "bifrost"
-      ]
-    },
-    {
       "name": "dfir",
       "domain": "security",
       "projects": [
         "reflex"
+      ]
+    },
+    {
+      "name": "Digital forensics",
+      "domain": "security",
+      "projects": [
+        "case-zero"
       ]
     },
     {
@@ -924,6 +908,13 @@
       ]
     },
     {
+      "name": "EventBridge",
+      "domain": "security",
+      "projects": [
+        "bifrost"
+      ]
+    },
+    {
       "name": "File integrity monitoring",
       "domain": "security",
       "projects": [
@@ -980,13 +971,6 @@
       ]
     },
     {
-      "name": "github-actions",
-      "domain": "cloud",
-      "projects": [
-        "bifrost"
-      ]
-    },
-    {
       "name": "Google Play Services Location",
       "domain": "software",
       "projects": [
@@ -1029,6 +1013,13 @@
       ]
     },
     {
+      "name": "IAM",
+      "domain": "security",
+      "projects": [
+        "bifrost"
+      ]
+    },
+    {
       "name": "ICMP",
       "domain": "networking",
       "projects": [
@@ -1040,6 +1031,20 @@
       "domain": "security",
       "projects": [
         "fang-and-scale"
+      ]
+    },
+    {
+      "name": "Incident response",
+      "domain": "security",
+      "projects": [
+        "case-zero"
+      ]
+    },
+    {
+      "name": "incident-response",
+      "domain": "security",
+      "projects": [
+        "reflex"
       ]
     },
     {
@@ -1089,6 +1094,13 @@
       "domain": "networking",
       "projects": [
         "gatehouse"
+      ]
+    },
+    {
+      "name": "JWT",
+      "domain": "security",
+      "projects": [
+        "jackal"
       ]
     },
     {
@@ -1148,6 +1160,13 @@
       ]
     },
     {
+      "name": "Microsoft 365",
+      "domain": "security",
+      "projects": [
+        "case-zero"
+      ]
+    },
+    {
       "name": "Microsoft Defender",
       "domain": "security",
       "projects": [
@@ -1166,13 +1185,6 @@
       "domain": "ai",
       "projects": [
         "jackal"
-      ]
-    },
-    {
-      "name": "mitre-attack",
-      "domain": "security",
-      "projects": [
-        "bifrost"
       ]
     },
     {
@@ -1197,13 +1209,6 @@
       ]
     },
     {
-      "name": "Neon",
-      "domain": "cloud",
-      "projects": [
-        "case-zero"
-      ]
-    },
-    {
       "name": "Network segmentation testing",
       "domain": "networking",
       "projects": [
@@ -1225,10 +1230,10 @@
       ]
     },
     {
-      "name": "Next.js",
-      "domain": "software",
+      "name": "NIST 800-53",
+      "domain": "security",
       "projects": [
-        "case-zero"
+        "bifrost"
       ]
     },
     {
@@ -1264,13 +1269,6 @@
       "domain": "security",
       "projects": [
         "exploit-atlas"
-      ]
-    },
-    {
-      "name": "OAuth2",
-      "domain": "security",
-      "projects": [
-        "case-zero"
       ]
     },
     {
@@ -1379,13 +1377,6 @@
       ]
     },
     {
-      "name": "policy-as-code",
-      "domain": "cloud",
-      "projects": [
-        "bifrost"
-      ]
-    },
-    {
       "name": "Pre-registered experiments",
       "domain": "data",
       "projects": [
@@ -1421,24 +1412,10 @@
       ]
     },
     {
-      "name": "RBAC",
-      "domain": "security",
-      "projects": [
-        "case-zero"
-      ]
-    },
-    {
       "name": "red-team",
       "domain": "security",
       "projects": [
         "speak-friend"
-      ]
-    },
-    {
-      "name": "Render",
-      "domain": "cloud",
-      "projects": [
-        "case-zero"
       ]
     },
     {
@@ -1484,13 +1461,6 @@
       ]
     },
     {
-      "name": "SBOM",
-      "domain": "security",
-      "projects": [
-        "ex-machina"
-      ]
-    },
-    {
       "name": "Secure Boot",
       "domain": "systems",
       "projects": [
@@ -1502,6 +1472,13 @@
       "domain": "security",
       "projects": [
         "speak-friend"
+      ]
+    },
+    {
+      "name": "Service control policies",
+      "domain": "security",
+      "projects": [
+        "bifrost"
       ]
     },
     {
@@ -1554,13 +1531,6 @@
       ]
     },
     {
-      "name": "SQLAlchemy",
-      "domain": "data",
-      "projects": [
-        "case-zero"
-      ]
-    },
-    {
       "name": "SQLite",
       "domain": "data",
       "projects": [
@@ -1603,6 +1573,13 @@
       ]
     },
     {
+      "name": "Tailwind CSS",
+      "domain": "software",
+      "projects": [
+        "jackal"
+      ]
+    },
+    {
       "name": "Tauri",
       "domain": "software",
       "projects": [
@@ -1624,13 +1601,6 @@
       ]
     },
     {
-      "name": "Vercel",
-      "domain": "cloud",
-      "projects": [
-        "case-zero"
-      ]
-    },
-    {
       "name": "vishing",
       "domain": "security",
       "projects": [
@@ -1642,6 +1612,13 @@
       "domain": "software",
       "projects": [
         "exploit-atlas"
+      ]
+    },
+    {
+      "name": "WebAssembly",
+      "domain": "security",
+      "projects": [
+        "case-zero"
       ]
     },
     {
@@ -1843,6 +1820,151 @@
   ],
   "projects": [
     {
+      "slug": "portfolio",
+      "name": "portfolio",
+      "title": "Portfolio",
+      "tagline": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
+      "summary": "A self-updating portfolio with a \"Cold Water\" brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver's coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: software engineer, security focus; builds tools, then benchmarks them against the ones they replace.",
+      "problem": "",
+      "approach": "",
+      "outcome": "",
+      "highlights": [],
+      "results": [],
+      "copyFrom": "readme",
+      "kind": "tool",
+      "status": "active",
+      "domains": {
+        "security": 0.5,
+        "systems": 0,
+        "networking": 0.5,
+        "software": 1,
+        "cloud": 0.5,
+        "ai": 0.5,
+        "data": 0.5
+      },
+      "roles": {
+        "security": 0.5,
+        "software": 1,
+        "networking": 0.5,
+        "cloud": 0.5,
+        "ai": 0.5,
+        "data": 0.5
+      },
+      "dominant": "software",
+      "skills": [],
+      "featured": false,
+      "featuredRank": null,
+      "url": "https://github.com/danielguillaumont/portfolio",
+      "homepage": null,
+      "socialImage": null,
+      "image": null,
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:08:35Z",
+      "pushedAt": "2026-12-23T22:46:47Z",
+      "languages": [
+        {
+          "name": "Astro",
+          "color": "#ff5a03",
+          "share": 0.4552
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "share": 0.3704
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "share": 0.1067
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "share": 0.0677
+        }
+      ],
+      "topics": [],
+      "release": null,
+      "commits": {
+        "total": 27,
+        "lastYear": 27
+      },
+      "recentCommits": [
+        {
+          "date": "2026-12-23T22:46:44Z",
+          "message": "Add Credly verify link for Security+",
+          "url": "https://github.com/danielguillaumont/portfolio/commit/d3224417bc4cb4c64913adc807b6991e12504524"
+        },
+        {
+          "date": "2026-12-23T22:36:33Z",
+          "message": "Add SC-500 certification and verify links for Microsoft credentials",
+          "url": "https://github.com/danielguillaumont/portfolio/commit/8d1d255affa72b93b5d1c1cce8759989a41b4c1f"
+        },
+        {
+          "date": "2026-12-23T19:26:16Z",
+          "message": "chore(data): daily refresh 2026-12-23",
+          "url": "https://github.com/danielguillaumont/portfolio/commit/94417a6ea789a27aaaaccf0008018f01a9c79be1"
+        },
+        {
+          "date": "2026-12-22T19:47:39Z",
+          "message": "chore(data): daily refresh 2026-12-22",
+          "url": "https://github.com/danielguillaumont/portfolio/commit/34a83f144a8a1c70b3b823b71693a0f986b2371a"
+        },
+        {
+          "date": "2026-12-21T21:24:58Z",
+          "message": "chore(data): daily refresh 2026-12-21",
+          "url": "https://github.com/danielguillaumont/portfolio/commit/7b5c0626701c93388b145c74546daa0050a55729"
+        },
+        {
+          "date": "2026-12-20T17:35:34Z",
+          "message": "chore(data): daily refresh 2026-12-20",
+          "url": "https://github.com/danielguillaumont/portfolio/commit/b0568757d7b04c22557021a3828593165be55522"
+        },
+        {
+          "date": "2026-12-18T17:57:53Z",
+          "message": "chore(data): daily refresh 2026-12-18",
+          "url": "https://github.com/danielguillaumont/portfolio/commit/ee6f62cc296c6b46d2c1d103d497b69fa2568ca7"
+        },
+        {
+          "date": "2026-12-17T18:11:45Z",
+          "message": "chore(data): daily refresh 2026-12-17",
+          "url": "https://github.com/danielguillaumont/portfolio/commit/67847b6abc06ccc883184982649490e1c66581c2"
+        }
+      ],
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        6,
+        6,
+        8
+      ],
+      "readmeHtml": "<h1>Daniel Guillaumont: portfolio</h1>\n<p>A self-updating portfolio with a <strong>&quot;Cold Water&quot;</strong> brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver&#39;s coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: <em>software engineer, security focus; builds tools, then benchmarks them against the ones they replace.</em></p>\n<ul>\n<li><strong>Result figures.</strong> Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).</li>\n<li><strong>Role pages.</strong> <code>/security</code>, <code>/software</code>, <code>/networking</code>, <code>/cloud</code>, <code>/ai</code>, <code>/data</code> re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.</li>\n<li><strong>Case studies</strong> (problem, approach, outcome, evidence) for every featured project, plus the full README.</li>\n<li><strong>Low-maintenance content.</strong> A GitHub Action re-syncs every public repo each morning, and new repos show up automatically with a tagline taken from their description or README. Case studies and result figures are written by hand in <code>content/overrides.json</code>. Claude enrichment can draft them automatically, but it is optional and off unless you add an API key (see <a href=\"#optional-claude-enrichment\">Optional: Claude enrichment</a>).</li>\n<li><strong>⌘K / Ctrl+K search</strong> over projects, role pages and contact actions.</li>\n<li><strong>Depth chart</strong> hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo&#39;s own commits.</li>\n<li>Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, <code>public/seal.svg</code> for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.</li>\n</ul>\n<h2>How it works</h2>\n<pre><code>GitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)\n                                    │\nClaude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (optional; skipped without ANTHROPIC_API_KEY)\n                                    │\ncontent/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)\n                                    │\n               scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render\n</code></pre>\n<p>Priority for every field is <strong><code>content/overrides.json</code> &gt; Claude enrichment (if enabled) &gt; README and keyword heuristics</strong>. You always have the last word.</p>\n<h2>Run it locally</h2>\n<pre><code class=\"language-powershell\">npm install\nnpm run refresh   # sync + enrich + data (enrich is skipped without an API key)\nnpm run dev       # http://localhost:4321\n</code></pre>\n<table>\n<thead>\n<tr>\n<th>Script</th>\n<th>What it does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>npm run sync</code></td>\n<td>Pulls public, non-fork repos via <code>gh auth token</code> or <code>GITHUB_TOKEN</code></td>\n</tr>\n<tr>\n<td><code>npm run enrich</code></td>\n<td>Optional. With <code>ANTHROPIC_API_KEY</code> set, Claude drafts copy for new or changed repos (<code>-- --force</code> regenerates everything). Without it, does nothing</td>\n</tr>\n<tr>\n<td><code>npm run data</code></td>\n<td>Merges everything into <code>data/portfolio.json</code></td>\n</tr>\n<tr>\n<td><code>npm run build</code></td>\n<td>Merges the data, renders the OG images, then builds the static site</td>\n</tr>\n</tbody></table>\n<h2>Customize</h2>\n<ul>\n<li><strong><code>content/profile.json</code></strong>: name, role line and pitch, contact, availability, education, certifications, the language list, the About text, and each role page&#39;s <code>headline</code>/<code>pitch</code> under <code>roles</code>. If <code>email</code> or <code>linkedin</code> is empty, the site hides those buttons.</li>\n<li><strong><code>content/overrides.json</code></strong>: <code>hidden</code> repos, <code>featured</code> order for the home page (the first six become case-study rows), and per-project overrides (<code>title</code>, <code>tagline</code>, <code>summary</code>, <code>problem</code>, <code>approach</code>, <code>outcome</code>, <code>highlights</code>, <code>results</code>, <code>domains</code>, <code>skills</code>, <code>image</code>, <code>homepage</code>).</li>\n<li><strong><code>results</code></strong> entries look like <code>{ &quot;value&quot;: &quot;#4&quot;, &quot;label&quot;: &quot;worst rank of 3 planted attacks&quot;, &quot;baseline&quot;: { &quot;value&quot;: &quot;#260&quot;, &quot;label&quot;: &quot;AIDE 0.18.6&quot; }, &quot;bar&quot;: { &quot;ours&quot;: 4, &quot;base&quot;: 260, &quot;better&quot;: &quot;lower&quot; }, &quot;source&quot;: &quot;Head-to-head on Ubuntu 24.04.5&quot; }</code>. <code>baseline</code> and <code>bar</code> are optional. The first result is the headline figure.</li>\n<li><strong>Résumés</strong>: drop <code>public/resume.pdf</code> in place and the buttons appear. For role-specific versions, add e.g. <code>&quot;security&quot;: &quot;/resume-security.pdf&quot;</code> under <code>resumes</code>. Each role page links its own résumé and falls back to the default.</li>\n</ul>\n<h2>Deploy (Render + GitHub Actions)</h2>\n<ol>\n<li>Push this folder to a new GitHub repo.</li>\n<li>In Render, choose <strong>New → Blueprint</strong>, pick the repo, and it reads <code>render.yaml</code>: a static site with security headers and auto-deploy on push.</li>\n<li>The <strong>Refresh portfolio</strong> workflow runs daily at 13:00 UTC. No secrets are required. It takes about a minute, well inside GitHub&#39;s free Actions minutes. If runs fail within seconds with a billing annotation, check the account&#39;s payment settings on GitHub; the code is not at fault.</li>\n</ol>\n<p>The daily commit also keeps the repo active, so GitHub won&#39;t auto-disable the scheduled workflow.</p>\n<h3>Optional: Claude enrichment</h3>\n<p>The site does not need an Anthropic API key. Without one, the enrich step is skipped. New repos then get a tagline from their description or README, and case studies are written in <code>content/overrides.json</code>.</p>\n<p>To have Claude draft copy automatically instead, set the GitHub repo secret <code>ANTHROPIC_API_KEY</code> (billed per use by Anthropic). Then run <strong>Actions → Refresh portfolio → Run workflow</strong> once with <em>force_enrich</em> on. Overrides still win over anything Claude writes.</p>\n",
+      "aiModel": null
+    },
+    {
       "slug": "snare",
       "name": "snare",
       "title": "Snare",
@@ -1867,20 +1989,6 @@
           "source": "M0 kill test, Claude Haiku, Sonnet and Opus"
         },
         {
-          "value": "76.8%",
-          "label": "credential hunters warned or caught",
-          "baseline": {
-            "value": "35.5%",
-            "label": "alert-level tripwires alone"
-          },
-          "bar": {
-            "ours": 76.8,
-            "base": 35.5,
-            "better": "higher"
-          },
-          "source": "M16 pre-registered check, 106 of 138 agents"
-        },
-        {
           "value": "0/291",
           "label": "benign trips on unmodified AgentDojo",
           "baseline": null,
@@ -1888,6 +1996,7 @@
           "source": "AgentDojo benchmark, utility −3.4 points (limit −5)"
         }
       ],
+      "copyFrom": "written",
       "kind": "platform",
       "status": "active",
       "domains": {
@@ -2116,7 +2225,7 @@
       "name": "ex-machina",
       "title": "Ex Machina",
       "tagline": "Finds who can wipe your fleet through Microsoft Intune, counts the devices, and tests whether the Multi Admin Approval second key can be forged. Read-only Go CLI.",
-      "summary": "Finds who can wipe your fleet through Microsoft Intune, counts the devices, and tests whether the Multi Admin Approval second key can be forged. Read-only Go CLI.",
+      "summary": "The image above is a real run on a synthetic tenant. go test ./internal/report -run TestDemoSVG -update regenerates it, and the test fails if it goes stale.",
       "problem": "In March 2026 attackers reportedly used Intune's own remote wipe to erase Stryker's devices without malware. Most tenants cannot say which identities could do the same, how many devices each could destroy, or whether Multi Admin Approval would stop them.",
       "approach": "Ex Machina is a read-only Go CLI that collects a tenant snapshot from Microsoft Graph and answers two questions: Reach (who can wipe, retire, delete, run scripts on or deploy apps to which devices, by which path) and Four Eyes (can an attacker supply the MAA second approval themselves). The Graph client refuses every request except GET and all-GET batches, which tests and fuzzing check. Every finding has a stable ID and a page explaining how it is derived and how to fix it.",
       "outcome": "v1.0.0 shipped on 2026-12-03 with signed releases, SBOMs and SLSA build provenance for Linux, macOS and Windows. It is validated on synthetic BlueBook tenants with answer keys that CI checks for any missed or extra finding; live-tenant validation is planned for v1.1. Four Eyes findings are marked modelled, since they follow Microsoft's documentation rather than lab evidence.",
@@ -2135,6 +2244,7 @@
           "source": "internal/graphhttp; no code path writes to a tenant"
         }
       ],
+      "copyFrom": "written",
       "kind": "tool",
       "status": "active",
       "domains": {
@@ -2337,150 +2447,6 @@
       "aiModel": null
     },
     {
-      "slug": "portfolio",
-      "name": "portfolio",
-      "title": "Portfolio",
-      "tagline": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
-      "summary": "Self-updating portfolio across security, systems, networking, software, cloud, AI and data",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
-      "highlights": [],
-      "results": [],
-      "kind": "tool",
-      "status": "active",
-      "domains": {
-        "security": 0.5,
-        "systems": 0,
-        "networking": 0.5,
-        "software": 1,
-        "cloud": 0.5,
-        "ai": 0.5,
-        "data": 0.5
-      },
-      "roles": {
-        "security": 0.5,
-        "software": 1,
-        "networking": 0.5,
-        "cloud": 0.5,
-        "ai": 0.5,
-        "data": 0.5
-      },
-      "dominant": "software",
-      "skills": [],
-      "featured": false,
-      "featuredRank": null,
-      "url": "https://github.com/danielguillaumont/portfolio",
-      "homepage": null,
-      "socialImage": null,
-      "image": null,
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2026-12-01T04:08:35Z",
-      "pushedAt": "2026-12-22T19:47:41Z",
-      "languages": [
-        {
-          "name": "Astro",
-          "color": "#ff5a03",
-          "share": 0.4552
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "share": 0.3704
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "share": 0.1067
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "share": 0.0677
-        }
-      ],
-      "topics": [],
-      "release": null,
-      "commits": {
-        "total": 24,
-        "lastYear": 24
-      },
-      "recentCommits": [
-        {
-          "date": "2026-12-22T19:47:39Z",
-          "message": "chore(data): daily refresh 2026-12-22",
-          "url": "https://github.com/danielguillaumont/portfolio/commit/34a83f144a8a1c70b3b823b71693a0f986b2371a"
-        },
-        {
-          "date": "2026-12-21T21:24:58Z",
-          "message": "chore(data): daily refresh 2026-12-21",
-          "url": "https://github.com/danielguillaumont/portfolio/commit/7b5c0626701c93388b145c74546daa0050a55729"
-        },
-        {
-          "date": "2026-12-20T17:35:34Z",
-          "message": "chore(data): daily refresh 2026-12-20",
-          "url": "https://github.com/danielguillaumont/portfolio/commit/b0568757d7b04c22557021a3828593165be55522"
-        },
-        {
-          "date": "2026-12-18T17:57:53Z",
-          "message": "chore(data): daily refresh 2026-12-18",
-          "url": "https://github.com/danielguillaumont/portfolio/commit/ee6f62cc296c6b46d2c1d103d497b69fa2568ca7"
-        },
-        {
-          "date": "2026-12-17T18:11:45Z",
-          "message": "chore(data): daily refresh 2026-12-17",
-          "url": "https://github.com/danielguillaumont/portfolio/commit/67847b6abc06ccc883184982649490e1c66581c2"
-        },
-        {
-          "date": "2026-12-16T21:29:33Z",
-          "message": "chore(data): daily refresh 2026-12-16",
-          "url": "https://github.com/danielguillaumont/portfolio/commit/b6f9ff275f71438d59fb4985856899c8f29cb2ae"
-        },
-        {
-          "date": "2026-12-16T06:18:13Z",
-          "message": "chore(data): daily refresh 2026-12-16",
-          "url": "https://github.com/danielguillaumont/portfolio/commit/fd875003375d459ad4add390d28ac2194b168f34"
-        },
-        {
-          "date": "2026-12-15T10:30:23Z",
-          "message": "chore(data): daily refresh 2026-12-15",
-          "url": "https://github.com/danielguillaumont/portfolio/commit/df2691ffea1861c9360cb99a0341c40c56f1a80a"
-        }
-      ],
-      "sparkline": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        7,
-        6,
-        6,
-        5
-      ],
-      "readmeHtml": "<h1>Daniel Guillaumont: portfolio</h1>\n<p>A self-updating portfolio with a <strong>&quot;Cold Water&quot;</strong> brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver&#39;s coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: <em>software engineer, security focus; builds tools, then benchmarks them against the ones they replace.</em></p>\n<ul>\n<li><strong>Result figures.</strong> Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).</li>\n<li><strong>Role pages.</strong> <code>/security</code>, <code>/software</code>, <code>/networking</code>, <code>/cloud</code>, <code>/ai</code>, <code>/data</code> re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.</li>\n<li><strong>Case studies</strong> (problem, approach, outcome, evidence) for every featured project, plus the full README.</li>\n<li><strong>Low-maintenance content.</strong> A GitHub Action re-syncs every public repo each morning, and new repos show up automatically with a tagline taken from their description or README. Case studies and result figures are written by hand in <code>content/overrides.json</code>. Claude enrichment can draft them automatically, but it is optional and off unless you add an API key (see <a href=\"#optional-claude-enrichment\">Optional: Claude enrichment</a>).</li>\n<li><strong>⌘K / Ctrl+K search</strong> over projects, role pages and contact actions.</li>\n<li><strong>Depth chart</strong> hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo&#39;s own commits.</li>\n<li>Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, <code>public/seal.svg</code> for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.</li>\n</ul>\n<h2>How it works</h2>\n<pre><code>GitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)\n                                    │\nClaude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (optional; skipped without ANTHROPIC_API_KEY)\n                                    │\ncontent/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)\n                                    │\n               scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render\n</code></pre>\n<p>Priority for every field is <strong><code>content/overrides.json</code> &gt; Claude enrichment (if enabled) &gt; README and keyword heuristics</strong>. You always have the last word.</p>\n<h2>Run it locally</h2>\n<pre><code class=\"language-powershell\">npm install\nnpm run refresh   # sync + enrich + data (enrich is skipped without an API key)\nnpm run dev       # http://localhost:4321\n</code></pre>\n<table>\n<thead>\n<tr>\n<th>Script</th>\n<th>What it does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>npm run sync</code></td>\n<td>Pulls public, non-fork repos via <code>gh auth token</code> or <code>GITHUB_TOKEN</code></td>\n</tr>\n<tr>\n<td><code>npm run enrich</code></td>\n<td>Optional. With <code>ANTHROPIC_API_KEY</code> set, Claude drafts copy for new or changed repos (<code>-- --force</code> regenerates everything). Without it, does nothing</td>\n</tr>\n<tr>\n<td><code>npm run data</code></td>\n<td>Merges everything into <code>data/portfolio.json</code></td>\n</tr>\n<tr>\n<td><code>npm run build</code></td>\n<td>Merges the data, renders the OG images, then builds the static site</td>\n</tr>\n</tbody></table>\n<h2>Customize</h2>\n<ul>\n<li><strong><code>content/profile.json</code></strong>: name, role line and pitch, contact, availability, education, certifications, the language list, the About text, and each role page&#39;s <code>headline</code>/<code>pitch</code> under <code>roles</code>. If <code>email</code> or <code>linkedin</code> is empty, the site hides those buttons.</li>\n<li><strong><code>content/overrides.json</code></strong>: <code>hidden</code> repos, <code>featured</code> order for the home page (the first six become case-study rows), and per-project overrides (<code>title</code>, <code>tagline</code>, <code>summary</code>, <code>problem</code>, <code>approach</code>, <code>outcome</code>, <code>highlights</code>, <code>results</code>, <code>domains</code>, <code>skills</code>, <code>image</code>, <code>homepage</code>).</li>\n<li><strong><code>results</code></strong> entries look like <code>{ &quot;value&quot;: &quot;#4&quot;, &quot;label&quot;: &quot;worst rank of 3 planted attacks&quot;, &quot;baseline&quot;: { &quot;value&quot;: &quot;#260&quot;, &quot;label&quot;: &quot;AIDE 0.18.6&quot; }, &quot;bar&quot;: { &quot;ours&quot;: 4, &quot;base&quot;: 260, &quot;better&quot;: &quot;lower&quot; }, &quot;source&quot;: &quot;Head-to-head on Ubuntu 24.04.5&quot; }</code>. <code>baseline</code> and <code>bar</code> are optional. The first result is the headline figure.</li>\n<li><strong>Résumés</strong>: drop <code>public/resume.pdf</code> in place and the buttons appear. For role-specific versions, add e.g. <code>&quot;security&quot;: &quot;/resume-security.pdf&quot;</code> under <code>resumes</code>. Each role page links its own résumé and falls back to the default.</li>\n</ul>\n<h2>Deploy (Render + GitHub Actions)</h2>\n<ol>\n<li>Push this folder to a new GitHub repo.</li>\n<li>In Render, choose <strong>New → Blueprint</strong>, pick the repo, and it reads <code>render.yaml</code>: a static site with security headers and auto-deploy on push.</li>\n<li>The <strong>Refresh portfolio</strong> workflow runs daily at 13:00 UTC. No secrets are required. It takes about a minute, well inside GitHub&#39;s free Actions minutes. If runs fail within seconds with a billing annotation, check the account&#39;s payment settings on GitHub; the code is not at fault.</li>\n</ol>\n<p>The daily commit also keeps the repo active, so GitHub won&#39;t auto-disable the scheduled workflow.</p>\n<h3>Optional: Claude enrichment</h3>\n<p>The site does not need an Anthropic API key. Without one, the enrich step is skipped. New repos then get a tagline from their description or README, and case studies are written in <code>content/overrides.json</code>.</p>\n<p>To have Claude draft copy automatically instead, set the GitHub repo secret <code>ANTHROPIC_API_KEY</code> (billed per use by Anthropic). Then run <strong>Actions → Refresh portfolio → Run workflow</strong> once with <em>force_enrich</em> on. Overrides still win over anything Claude writes.</p>\n",
-      "aiModel": null
-    },
-    {
       "slug": "jackal",
       "name": "jackal",
       "title": "Jackal",
@@ -2490,21 +2456,13 @@
       "approach": "",
       "outcome": "",
       "highlights": [
-        "289 backend tests including safety-invariant suites (no credential capture, no outbound model calls)",
         "Emulated identity kill chains caught by token replay, impossible travel, hosting-ASN and missing-device-ID detections",
         "AI-agent probes (indirect injection, Base64 payloads, multi-turn escalation) scored held vs bypassed with remediations",
         "Debrief report in technical, executive and legal views, the legal view citing the commission signature and audit-chain hash",
         "FastAPI + SQLModel backend, React/Vite/TypeScript frontend, JWT RBAC with Argon2id, Docker Compose"
       ],
-      "results": [
-        {
-          "value": "289",
-          "label": "backend tests, including safety-invariant suites",
-          "baseline": null,
-          "bar": null,
-          "source": "pytest suite, all passing per the README status"
-        }
-      ],
+      "results": [],
+      "copyFrom": "readme",
       "kind": "platform",
       "status": "active",
       "domains": {
@@ -2750,30 +2708,15 @@
       "tagline": "Detects EDR blinding (kill, silence, deceive, erase) by treating silence as a signal. It cross-checks independent telemetry senses in Microsoft Sentinel and Defender XDR, and every detection is proven by a safe lab emulation.",
       "summary": "Detects EDR blinding (kill, silence, deceive, erase) by treating silence as a signal. It cross-checks independent telemetry senses in Microsoft Sentinel and Defender XDR, and every detection is proven by a safe lab emulation.",
       "problem": "Attackers who reach a Windows host often blind its EDR first: they kill it, cut it off from the network, fake a healthy antivirus or erase its logs. A SOC that only watches the EDR sees nothing, because silence raises no alert.",
-      "approach": "Daredevil treats silence as a signal. It cross-checks independent telemetry sources (EDR, event logs, Sysmon, network, DNS and identity) and flags a host whose EDR goes quiet while the others still see it. It ships as detection content rather than an agent: 13 detections as KQL for Sentinel and Defender XDR, Sigma rules validated with pySigma, and a Python reference implementation with scenario tests for the true positive and every listed false positive. Findings on one host within two hours are grouped into one case.",
-      "outcome": "On fixture replay all 13 detections fire on their scenario, labelled simulated everywhere they appear. In the bundled blinded-host fixture the EDR sent 0 events against about 24,744 expected over 585 minutes while other sources kept reporting, and it raised a critical case. None of the 13 has been run in a lab yet; the README tracks that as 0 of 13 on a separate lab scorecard.",
+      "approach": "Daredevil treats silence as a signal. It cross-checks independent telemetry sources (EDR, event logs, Sysmon, network, DNS and identity) and flags a host whose EDR goes quiet while the others still see it. Findings on one host within two hours are grouped into one case.",
+      "outcome": "",
       "highlights": [
-        "13 detections (DD-001 to DD-013) covering kill, silence, deceive and erase, mapped to ATT&CK v20.1",
         "Each detection ships KQL, a Python reference, scenario tests and a Kingpin lab emulation with a revert script",
         "Kingpin safety enforced in code: allowed-hosts list plus lab marker, mandatory revert, audit log",
         "Radar web view (React, Vite, D3) replays the hunt window host by host"
       ],
-      "results": [
-        {
-          "value": "13/13",
-          "label": "detections fire on their fixture scenario (simulated, not lab)",
-          "baseline": null,
-          "bar": null,
-          "source": "README simulated scorecard; lab scorecard: 0 of 13 run so far"
-        },
-        {
-          "value": "0 / ~24,744",
-          "label": "EDR events seen vs expected in 585 min, flagged as a blinded host",
-          "baseline": null,
-          "bar": null,
-          "source": "Bundled blinded_wfp fixture, simulated"
-        }
-      ],
+      "results": [],
+      "copyFrom": "written",
       "kind": "tool",
       "status": "active",
       "domains": {
@@ -2841,7 +2784,7 @@
       "url": "https://github.com/danielguillaumont/daredevil",
       "homepage": "https://danielguillaumont.github.io/daredevil/",
       "socialImage": null,
-      "image": "https://raw.githubusercontent.com/danielguillaumont/daredevil/main/docs/brand/banner-dark.svg",
+      "image": "https://raw.githubusercontent.com/danielguillaumont/daredevil/main/docs/img/radar-demo.gif",
       "stars": 0,
       "forks": 0,
       "archived": false,
@@ -3003,85 +2946,119 @@
       "name": "bifrost",
       "title": "Bifröst",
       "tagline": "A cloud security pipeline for AWS, told as a Norse saga: Terraform gate, posture & drift, CloudTrail threat detection, automated response and recovery. Runs locally, no AWS account needed.",
-      "summary": "A cloud security pipeline for AWS, told as a Norse saga: Terraform gate, posture & drift, CloudTrail threat detection, automated response and recovery. Runs locally, no AWS account needed.",
-      "problem": "Hospitals are moving their PACS, the system radiologists read scans from, into the cloud. The work around it (security audits, monitoring, patching, backups and disaster recovery) is hard to learn without a real hospital and a real Azure bill.",
-      "approach": "Bifröst is a small working model: a simulated hospital sends real DICOM images and HL7 orders over a VPN-style bridge to a PACS in a simulated Azure estate. Each cloud-operations job is one Python module: a security audit that writes the fix, health monitoring, patch planning, checksummed backups, incident notes and a disaster drill. The Azure side is written as Bicep that compiles, with KQL monitoring queries.",
-      "outcome": "The whole demo runs in about 10 seconds and writes a dashboard. The disaster drill deletes everything and restores it from backup, and the one scan that arrived after the last backup is lost, which shows recovery point objective (RPO) in practice. Nothing is deployed to Azure; the estate and server health numbers are simulated, which the README states.",
+      "summary": "A cloud security pipeline for AWS, told as a Norse saga: predict, prevent, detect, respond, recover, prove. One command builds a small AWS environment with Terraform, maps every way an identity could become admin, attacks it with a leaked key, catches the attacker, throws them out, restores the stolen data, proves a set of organization guardrails would have stopped it without breaking anything, and produces a hashed CIS / NIST evidence pack.",
+      "problem": "Cloud security tools list findings, but rarely show whether the controls would stop a real attack or break legitimate work. A test written by the same person as the detection proves little.",
+      "approach": "One command builds a small AWS environment with Terraform, maps every way an identity could become admin, attacks it with a leaked key, detects and removes the attacker, and restores the data. An IAM policy engine written for the project powers both the attack-path analysis and a replay of the audit trail against organization guardrails. It runs on a laptop against a local AWS emulator, so no AWS account is needed.",
+      "outcome": "Scored against Datadog's public catalogue, it finds all 92 AWS privilege-escalation paths, up from 19 in v5, and flags 0 of 366 near-miss twins. On a library of recorded attacks it had never seen, frozen detections recognized 20 of 54, up from 13; the README publishes every miss by name. The guardrails stopped 45 of 46 attack calls and broke 0 of 402 legitimate ones in the emulated environment.",
       "highlights": [
-        "Real DICOM and HL7 traffic across the bridge; the PACS flags orders that do not match their images",
-        "Security audit catches planted issues such as remote desktop open to the internet and a guest account that can edit production",
-        "Bicep for network, VPN, storage, Key Vault, monitoring, backup vault and servers",
-        "A PowerShell exporter lets the audit run against a real Azure account; 12 automated tests"
+        "Terraform gate runs as a GitHub Action and comments only on the attack paths and findings a pull request adds",
+        "IAM policy engine covering explicit deny, SCPs, resource policies, permissions boundaries and session policies",
+        "All 36 Stratus Red Team recordings recognized, though those were visible while the detections were written",
+        "A drill of 21 hostile pull requests runs against the gate on every CI run",
+        "Evidence pack mapped to CIS v3.0.0 and NIST 800-53"
       ],
       "results": [
         {
-          "value": "1 scan",
-          "label": "lost in the restore drill: the one after the last backup (RPO, shown)",
+          "value": "92/92",
+          "label": "AWS privilege-escalation paths found in Datadog's catalogue",
+          "baseline": {
+            "value": "19/92",
+            "label": "Bifröst v5.0"
+          },
+          "bar": {
+            "ours": 92,
+            "base": 19,
+            "better": "higher"
+          },
+          "source": "pathfinding.cloud, generated accounts; 0 of 366 near-miss twins flagged"
+        },
+        {
+          "value": "20/54",
+          "label": "unseen attack recordings recognized, detections frozen first",
+          "baseline": {
+            "value": "13/54",
+            "label": "Bifröst v6.0"
+          },
+          "bar": {
+            "ours": 20,
+            "base": 13,
+            "better": "higher"
+          },
+          "source": "Splunk attack_data, first look"
+        },
+        {
+          "value": "0/402",
+          "label": "legitimate calls broken by the guardrails",
           "baseline": null,
           "bar": null,
-          "source": "bifrost demo, Ragnarök step"
+          "source": "Audit trail replay in a local AWS emulator; 45 of 46 attack calls stopped"
         }
       ],
-      "kind": "tool",
-      "status": "stable",
+      "copyFrom": "written",
+      "kind": "platform",
+      "status": "active",
       "domains": {
-        "security": 0.89,
-        "systems": 0,
-        "networking": 0,
-        "software": 0.11,
+        "security": 1,
+        "systems": 0.3,
+        "networking": 0.2,
+        "software": 0.6,
         "cloud": 1,
-        "ai": 0,
-        "data": 0.11
+        "ai": 0.2,
+        "data": 0.1
       },
       "roles": {
-        "security": 0.89,
-        "software": 0.11,
-        "networking": 0,
+        "security": 1,
+        "software": 0.6,
+        "networking": 0.3,
         "cloud": 1,
-        "ai": 0,
-        "data": 0.11
+        "ai": 0.2,
+        "data": 0.1
       },
-      "dominant": "cloud",
+      "dominant": "security",
       "skills": [
         {
-          "name": "cloud-engineering",
-          "domain": "cloud"
-        },
-        {
-          "name": "aws",
-          "domain": "cloud"
-        },
-        {
-          "name": "cloud-security",
-          "domain": "security"
-        },
-        {
-          "name": "cloudtrail",
-          "domain": "cloud"
-        },
-        {
-          "name": "devsecops",
-          "domain": "cloud"
-        },
-        {
-          "name": "github-actions",
-          "domain": "cloud"
-        },
-        {
-          "name": "incident-response",
-          "domain": "cloud"
-        },
-        {
-          "name": "mitre-attack",
-          "domain": "security"
-        },
-        {
-          "name": "policy-as-code",
+          "name": "AWS",
           "domain": "cloud"
         },
         {
           "name": "Terraform",
           "domain": "cloud"
+        },
+        {
+          "name": "IAM",
+          "domain": "security"
+        },
+        {
+          "name": "Python",
+          "domain": "software"
+        },
+        {
+          "name": "CloudTrail",
+          "domain": "security"
+        },
+        {
+          "name": "Service control policies",
+          "domain": "security"
+        },
+        {
+          "name": "GitHub Actions",
+          "domain": "cloud"
+        },
+        {
+          "name": "MITRE ATT&CK",
+          "domain": "security"
+        },
+        {
+          "name": "EventBridge",
+          "domain": "security"
+        },
+        {
+          "name": "CIS Benchmarks",
+          "domain": "data"
+        },
+        {
+          "name": "NIST 800-53",
+          "domain": "security"
         }
       ],
       "featured": false,
@@ -3089,7 +3066,7 @@
       "url": "https://github.com/danielguillaumont/bifrost",
       "homepage": "https://danielguillaumont.github.io/bifrost/",
       "socialImage": "https://repository-images.githubusercontent.com/1482535642/995777ab-d4e2-4a45-ab89-143e0359d7e9",
-      "image": "https://raw.githubusercontent.com/danielguillaumont/bifrost/main/docs/brand/banner-light.png",
+      "image": "https://raw.githubusercontent.com/danielguillaumont/bifrost/main/docs/dashboard.png",
       "stars": 0,
       "forks": 0,
       "archived": false,
@@ -3220,94 +3197,89 @@
       "slug": "case-zero",
       "name": "case-zero",
       "title": "Case Zero",
-      "tagline": "Production-deployed SOC platform linking telemetry, detections, cases, hunts and playbooks",
-      "summary": "CASE//ZERO is a full-stack security operations app that connects the whole analyst workflow: normalized telemetry produces alerts from detection rules, alerts escalate into cases with notes and timelines, and hunts and playbooks pivot from the same data. It runs live as a Next.js frontend on Vercel, a FastAPI API on Render and PostgreSQL 18 on Neon, with Argon2 hashing, JWT sessions, RBAC and persistent login throttling. A detection-regression harness proves a weakened rule fails and the corrected one passes.",
-      "problem": "Security operations work spans telemetry, detections, alerts, cases, hunts and response procedures, and isolated dashboards lose the links between them, so analysts restart from scratch at each step.",
-      "approach": "Case Zero pairs a FastAPI and PostgreSQL backend with a Next.js front end, and each security event, detection rule, alert, case and response playbook keeps references to the others so an analyst can pivot between them. Authentication uses Argon2 password hashing, JWTs in HttpOnly __Host- cookies, administrator, analyst and viewer roles, and PostgreSQL-backed login throttling that answers 429 with Retry-After. Each detection rule version has a SHA-256 content identity, and a replay proof grades rule versions against fixtures in CI.",
-      "outcome": "Case Zero runs as a live multi-service deployment on Vercel, Render and Neon (PostgreSQL 18), with Alembic migrations applied on each backend deploy; v2.0.1 is the current release. The backend suite passed 129 tests against a disposable PostgreSQL 18 database on 2026-11-20 (86 at the v2.0.1 release), and the regression proof fails a weakened Encoded PowerShell rule (1 false negative) while passing the corrected one.",
+      "tagline": "Offline first responder for Microsoft 365 business email compromise. Point it at audit and sign-in logs and get a verdict, the evidence and an incident report in minutes.",
+      "summary": "Was this mailbox hacked? Case Zero tells you in minutes, shows the log lines that prove it, and writes the incident report. Offline.",
+      "problem": "When a Microsoft 365 mailbox is hacked, the attacker reads the finance threads and sends customers updated bank details, and the money is gone in a day or two. The person who gets the call is usually an IT generalist, and the free tools hand them thousands of rows of CSV.",
+      "approach": "Case Zero reads sign-in and audit logs and answers the first-hour questions for every account: was it taken over, how did they get past MFA, what did they leave behind, and are they still in. Every answer links to the exact log records behind it, by file, line and SHA-256. It is pure Python with zero runtime dependencies, shipped as a CLI, a Windows exe and a WebAssembly build that runs in the browser, and no AI model decides a verdict.",
+      "outcome": "On held-out attack seeds it had never been tuned on (standard, noisy and evasive), it catches 100% of victims with 99.9% finding precision and 0 false accounts. CI fails below 95% detection or precision, or if a single innocent account is flagged. The incidents are synthetic and labelled, and published as an open CC0 dataset.",
       "highlights": [
-        "Live multi-service deployment: Vercel (Next.js) to Render (FastAPI) to Neon (PostgreSQL 18), with Alembic migrations on deploy",
-        "Production database migrated from Render PostgreSQL to Neon with native backup/restore, preserving schema and data",
-        "129 backend tests passing locally against disposable PostgreSQL; 86 at the v2.0.1 release",
-        "Detection regression proof: SHA-256-identified rule versions graded TP/TN/FN against fixtures, run in CI",
-        "Auth hardening: Argon2, HttpOnly __Host- cookies, timing-resistant login, 429 + Retry-After throttling"
+        "45 detections feed one verdict engine, with support for custom TOML checks and Sigma",
+        "Reads Microsoft 365, Google Workspace and Okta logs, plus browser history or proxy logs to find the phishing click",
+        "Lists the outside parties who received payment-themed mail, so someone can call them while a payment can still be recalled",
+        "1,092 tests on Linux and Windows, with every parser fuzzed in CI",
+        "Reproducible builds, SBOM and GitHub build provenance on every release file"
       ],
       "results": [
         {
-          "value": "129",
-          "label": "backend tests passing on PostgreSQL 18",
+          "value": "100%",
+          "label": "of hacked accounts caught on held-out synthetic attacks",
           "baseline": null,
           "bar": null,
-          "source": "Local run 2026-11-20, disposable database, 12 Alembic migrations"
+          "source": "case-zero evaluate: standard, noisy and evasive seeds; 99.9% finding precision"
+        },
+        {
+          "value": "0",
+          "label": "innocent accounts flagged in the same runs",
+          "baseline": null,
+          "bar": null,
+          "source": "CI fails on a single innocent account flagged"
+        },
+        {
+          "value": "1,092",
+          "label": "tests on Linux and Windows",
+          "baseline": null,
+          "bar": null,
+          "source": "Run on every change, with a 150-mailbox scale benchmark"
         }
       ],
-      "kind": "platform",
-      "status": "stable",
+      "copyFrom": "written",
+      "kind": "tool",
+      "status": "active",
       "domains": {
-        "security": 0.8,
-        "systems": 0.1,
-        "networking": 0.05,
-        "software": 0.85,
-        "cloud": 0.6,
+        "security": 1,
+        "systems": 0.3,
+        "networking": 0.1,
+        "software": 0.75,
+        "cloud": 0.5,
         "ai": 0,
         "data": 0.3
       },
       "roles": {
-        "security": 0.8,
-        "software": 0.85,
-        "networking": 0.1,
-        "cloud": 0.6,
+        "security": 1,
+        "software": 0.75,
+        "networking": 0.3,
+        "cloud": 0.5,
         "ai": 0,
         "data": 0.3
       },
-      "dominant": "software",
+      "dominant": "security",
       "skills": [
         {
-          "name": "FastAPI",
+          "name": "Python",
           "domain": "software"
         },
         {
-          "name": "Next.js",
-          "domain": "software"
-        },
-        {
-          "name": "React",
-          "domain": "software"
-        },
-        {
-          "name": "TypeScript",
-          "domain": "software"
-        },
-        {
-          "name": "Tailwind CSS",
-          "domain": "software"
-        },
-        {
-          "name": "PostgreSQL",
-          "domain": "data"
-        },
-        {
-          "name": "SQLAlchemy",
-          "domain": "data"
-        },
-        {
-          "name": "Alembic",
-          "domain": "data"
-        },
-        {
-          "name": "JWT",
+          "name": "Microsoft 365",
           "domain": "security"
         },
         {
-          "name": "OAuth2",
+          "name": "Entra ID",
+          "domain": "cloud"
+        },
+        {
+          "name": "Incident response",
           "domain": "security"
         },
         {
-          "name": "Argon2",
+          "name": "Business email compromise",
           "domain": "security"
         },
         {
-          "name": "RBAC",
+          "name": "Digital forensics",
+          "domain": "security"
+        },
+        {
+          "name": "Sigma",
           "domain": "security"
         },
         {
@@ -3315,20 +3287,16 @@
           "domain": "security"
         },
         {
-          "name": "Vercel",
-          "domain": "cloud"
+          "name": "WebAssembly",
+          "domain": "security"
         },
         {
-          "name": "Render",
-          "domain": "cloud"
+          "name": "PowerShell",
+          "domain": "systems"
         },
         {
-          "name": "Neon",
-          "domain": "cloud"
-        },
-        {
-          "name": "GitHub Actions",
-          "domain": "cloud"
+          "name": "SBOM",
+          "domain": "security"
         }
       ],
       "featured": true,
@@ -3336,7 +3304,7 @@
       "url": "https://github.com/danielguillaumont/case-zero",
       "homepage": "https://case-zero-nine.vercel.app",
       "socialImage": "https://repository-images.githubusercontent.com/1335445717/cf1de001-4719-414a-857f-c2bae14c81d7",
-      "image": "https://raw.githubusercontent.com/danielguillaumont/case-zero/main/docs/brand/logo-on-light.svg",
+      "image": "https://raw.githubusercontent.com/danielguillaumont/case-zero/main/docs/screenshots/readme/hero.png",
       "stars": 1,
       "forks": 0,
       "archived": false,
@@ -3466,7 +3434,7 @@
         0
       ],
       "readmeHtml": "<h1><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/danielguillaumont/case-zero/main/docs/brand/logo-on-dark.svg\" loading=\"lazy\"><img alt=\"Case Zero\" src=\"https://raw.githubusercontent.com/danielguillaumont/case-zero/main/docs/brand/logo-on-light.svg\" loading=\"lazy\" height=\"56\"></picture></h1><p><strong>Was this mailbox hacked? Case Zero tells you in minutes, shows the log lines that prove it, and writes the incident report. Offline.</strong></p>\n<p><a href=\"https://github.com/danielguillaumont/case-zero/actions/workflows/ci.yml\"><img src=\"https://github.com/danielguillaumont/case-zero/actions/workflows/ci.yml/badge.svg\" loading=\"lazy\" alt=\"CI\"></a>\n<a href=\"https://github.com/danielguillaumont/case-zero/releases/latest\"><img src=\"https://img.shields.io/github/v/release/danielguillaumont/case-zero\" loading=\"lazy\" alt=\"Release\"></a>\n<img src=\"https://img.shields.io/badge/python-3.12%2B-blue\" loading=\"lazy\" alt=\"Python\">\n<img src=\"https://img.shields.io/badge/runtime%20dependencies-0-brightgreen\" loading=\"lazy\" alt=\"Dependencies\">\n<a href=\"https://github.com/danielguillaumont/case-zero/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue\" loading=\"lazy\" alt=\"License: MIT\"></a></p>\n<p><strong><a href=\"https://case-zero-nine.vercel.app\">Try it in your browser</a></strong> · <a href=\"https://github.com/danielguillaumont/case-zero/releases/latest\">Download</a> · <a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/architecture.md\">Architecture</a> · <a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/features.md\">Full feature guide</a></p>\n<p><img src=\"https://raw.githubusercontent.com/danielguillaumont/case-zero/main/docs/screenshots/readme/hero.png\" loading=\"lazy\" alt=\"Case Zero: was this mailbox compromised?\"></p>\n<h2>The problem</h2>\n<p>Business email compromise is one of the costliest cybercrimes there is: <a href=\"https://www.nacha.org/news/fbis-ic3-finds-almost-85-billion-lost-business-email-compromise-last-three-years\">nearly $8.5 billion</a> in losses reported to the FBI from 2022 to 2024. An attacker steals one Microsoft 365 session, hides an inbox rule, reads the finance threads and sends &quot;updated bank details&quot; to your customers. The money is gone in a day or two.</p>\n<p>The person who gets the call is usually an IT generalist or an MSP technician, not a forensics team. The free tools hand them thousands of rows of CSV. Correlating them, deciding what is real and writing it up for the owner and the insurer takes a specialist a day. The paid tools that give a verdict only work if you were already a monitored customer before the attack.</p>\n<h2>What Case Zero does</h2>\n<p>Point it at a tenant&#39;s sign-in and audit logs (it can collect them itself, read-only) and it answers the first-hour questions for every account:</p>\n<table>\n<thead>\n<tr>\n<th>Question</th>\n<th>Example answer from the demo</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Was the account taken over?</strong></td>\n<td>Compromised (confirmed): <code>quinn.larsen</code></td>\n</tr>\n<tr>\n<td><strong>How did they get past MFA?</strong></td>\n<td>Adversary-in-the-middle phishing. A stolen session token, so a password reset alone won&#39;t remove them.</td>\n</tr>\n<tr>\n<td><strong>What did they leave behind?</strong></td>\n<td>Inbox rule <code>.</code> moving mail about <em>invoice, payment, wire, bank</em> to RSS Feeds</td>\n</tr>\n<tr>\n<td><strong>What did they read and send?</strong></td>\n<td>18 messages opened, 3 &quot;updated banking details&quot; emails sent</td>\n</tr>\n<tr>\n<td><strong>Are they still in?</strong></td>\n<td>Assume yes. No reset, session revocation or rule removal after the last attacker activity.</td>\n</tr>\n<tr>\n<td><strong>Who do I call about money?</strong></td>\n<td>The three outside finance teams that got the fraudulent invoice</td>\n</tr>\n<tr>\n<td><strong>Why did it work?</strong></td>\n<td>Phishing-resistant MFA was required for admins only</td>\n</tr>\n</tbody></table>\n<p>Every answer links to the exact log records it rests on (file, line and SHA-256). Nothing leaves the machine, and no AI model decides a verdict.</p>\n<p><img src=\"https://raw.githubusercontent.com/danielguillaumont/case-zero/main/docs/screenshots/readme/timeline.png\" loading=\"lazy\" alt=\"Attack timeline: every step links to its evidence\"></p>\n<h2>Who it&#39;s for</h2>\n<ul>\n<li><strong>IT leads and MSP technicians</strong> who just got the &quot;I think I clicked something&quot; call and need a clear answer, not a spreadsheet.</li>\n<li><strong>Incident responders</strong> who want the first-hour triage done in minutes so they can spend the day on the hard parts.</li>\n<li><strong>Breach coaches, insurers and owners</strong> who need a plain-language report, a timeline and the legal notification deadlines.</li>\n</ul>\n<h2>Use cases</h2>\n<ul>\n<li><strong>&quot;Did they get in?&quot;</strong> Triage one suspect mailbox, or every mailbox in the tenant, from a ZIP of exports.</li>\n<li><strong>Stop the money.</strong> List every outside party that received payment-themed mail from the compromised account or from a lookalike domain, with what to tell them.</li>\n<li><strong>Contain it.</strong> Generate reviewed, dry-run-first PowerShell for the compromised accounts, then check later logs to prove the cleanup held.</li>\n<li><strong>Tell the right people in time.</strong> GDPR, NIS2, DORA, SEC, NYDFS and HIPAA deadlines, with a fact sheet filled from the case.</li>\n<li><strong>Close the gap.</strong> Check the tenant&#39;s Conditional Access and consent settings against the controls that would have stopped this attack.</li>\n<li><strong>Watch many tenants.</strong> One scheduled pass over every client tenant that alerts only when something changes.</li>\n</ul>\n<p><img src=\"https://raw.githubusercontent.com/danielguillaumont/case-zero/main/docs/screenshots/readme/money.png\" loading=\"lazy\" alt=\"Money at risk: who to call while the payment can still be recalled\"></p>\n<h2>Try it</h2>\n<p><strong>In the browser, nothing to install.</strong> The <a href=\"https://case-zero-nine.vercel.app\">lab</a> runs the real Python engine on WebAssembly inside the tab. Pick a demo incident or drop in your own export. The page blocks every outside connection, so your evidence never leaves it.</p>\n<p><img src=\"https://raw.githubusercontent.com/danielguillaumont/case-zero/main/docs/screenshots/readme/lab.png\" loading=\"lazy\" alt=\"The lab: real triage in a browser tab\"></p>\n<p><strong>On your machine.</strong> Download <code>case-zero.exe</code> (Windows) or <code>case-zero.pyz</code> (any OS with Python 3.12+) from <a href=\"https://github.com/danielguillaumont/case-zero/releases/latest\">Releases</a>:</p>\n<pre><code class=\"language-powershell\">case-zero demo                                   # a synthetic tenant with an attack hidden in it\ncase-zero collect --tenant contoso.onmicrosoft.com --days 30 --triage\ncase-zero triage .\\evidence.zip --out .\\report   # or bring your own exports\ncase-zero app                                    # the same, with a local UI\n</code></pre>\n<p>It reads Microsoft 365 (Entra sign-ins and audit logs, the Unified Audit Log, message trace), Google Workspace and Okta, plus browser history or proxy logs to find the phishing click. The <a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/features.md\">feature guide</a> covers every command.</p>\n<h2>How it&#39;s built</h2>\n<pre><code class=\"language-mermaid\">flowchart LR\n    E[&quot;Exports or ZIP&lt;br/&gt;Microsoft 365 · Google · Okta&quot;] --&gt; I[&quot;Ingest&lt;br/&gt;hash every record&quot;]\n    I --&gt; B[&quot;Baselines&lt;br/&gt;what is normal per user&quot;]\n    B --&gt; D[&quot;45 detections&lt;br/&gt;+ your TOML checks · Sigma&quot;]\n    D --&gt; V[&quot;Verdict engine&lt;br/&gt;first-hour answers&quot;]\n    V --&gt; O[&quot;Report · case.json · containment ·&lt;br/&gt;letters · deadlines · ATT&amp;CK layer&quot;]\n</code></pre>\n<table>\n<thead>\n<tr>\n<th>Property</th>\n<th>How</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Zero runtime dependencies</strong></td>\n<td>Pure Python standard library. One codebase ships as a CLI, a Windows exe, a zipapp, a local app and a WebAssembly build.</td>\n</tr>\n<tr>\n<td><strong>Deterministic</strong></td>\n<td>Same evidence, same case fingerprint, on every build. CI proves the browser and the CLI agree.</td>\n</tr>\n<tr>\n<td><strong>Graded on unseen attacks</strong></td>\n<td><code>case-zero evaluate</code> redraws attacker IPs, user agents, timing and rule names per seed. CI fails below 95% detection or precision, or on a single innocent account flagged. Current score on held-out seeds, standard, noisy and evasive: <strong>100%</strong> of victims caught, <strong>99.9%</strong> finding precision, <strong>0</strong> false accounts.</td>\n</tr>\n<tr>\n<td><strong>Built to be attacked</strong></td>\n<td>Log content is treated as hostile: bounded ZIPs, escaped output, text aimed at AI tools defanged, every parser fuzzed in CI. See the <a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/threat-model.md\">threat model</a>.</td>\n</tr>\n<tr>\n<td><strong>Supply chain</strong></td>\n<td>Reproducible builds, SBOM, SHA-256 sums and GitHub build provenance on every release file.</td>\n</tr>\n<tr>\n<td><strong>Tested</strong></td>\n<td>1,092 tests on Linux and Windows, plus a 150-mailbox scale benchmark on every change.</td>\n</tr>\n</tbody></table>\n<p>The labelled incidents are published as an open <a href=\"https://github.com/danielguillaumont/case-zero/blob/main/datasets/bec-synth-v2/README.md\">CC0 dataset</a> so anyone can test BEC detections against them. Design decisions are in <a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/architecture.md\">docs/architecture.md</a> and <a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/adr/0001-bec-first-responder.md\">docs/adr</a>.</p>\n<h2>Learn more</h2>\n<table>\n<thead>\n<tr>\n<th>Doc</th>\n<th>What&#39;s in it</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/features.md\">Feature guide</a></td>\n<td>Every command and section of the report, in depth</td>\n</tr>\n<tr>\n<td><a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/architecture.md\">Architecture</a></td>\n<td>The pipeline, the module map and what each CI job proves</td>\n</tr>\n<tr>\n<td><a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/threat-model.md\">Threat model</a></td>\n<td>How Case Zero defends itself against hostile evidence</td>\n</tr>\n<tr>\n<td><a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/root-cause.md\">Root cause</a> · <a href=\"https://github.com/danielguillaumont/case-zero/blob/main/docs/reporting.md\">Reporting</a></td>\n<td>Posture checks, deadlines and the post-incident review</td>\n</tr>\n<tr>\n<td><a href=\"https://github.com/danielguillaumont/case-zero/blob/main/CHANGELOG.md\">Changelog</a> · <a href=\"https://github.com/danielguillaumont/case-zero/blob/main/SECURITY.md\">Security</a></td>\n<td>Release history and how to report a vulnerability</td>\n</tr>\n</tbody></table>\n<h2>Author</h2>\n<p>Built by <strong>Daniel Guillaumont</strong> · <a href=\"https://github.com/danielguillaumont\">@danielguillaumont</a>. MIT licensed.</p>\n",
-      "aiModel": "seed: Claude Code README analysis"
+      "aiModel": null
     },
     {
       "slug": "exploit-atlas",
@@ -3514,6 +3482,7 @@
           "source": "923 KEV CVEs, KEV catalog of November 25, 2026"
         }
       ],
+      "copyFrom": "written",
       "kind": "pipeline",
       "status": "active",
       "domains": {
@@ -3780,6 +3749,7 @@
           "source": "Live lab run (M4), one observation each"
         }
       ],
+      "copyFrom": "written",
       "kind": "tool",
       "status": "active",
       "domains": {
@@ -3985,12 +3955,13 @@
       "name": "reflex",
       "title": "Reflex",
       "tagline": "Contain in seconds, explain in minutes: an open-source responder for leaked and stolen cloud credentials.",
-      "summary": "Contain in seconds, explain in minutes: an open-source responder for leaked and stolen cloud credentials.",
+      "summary": "Companies run on cloud keys: access keys for AWS, app secrets for Microsoft Entra, tokens for GitHub. They leak all the time, pasted into code, left in a log, stolen from a laptop. Once one is out, an attacker can use it within minutes, and most leaked keys are never switched off. GitGuardian found that 64% of valid secrets leaked in 2022 still worked in 2026. Your hand leaves a hot stove before your brain feels the pain. Reflex gives your cloud the same reflex.",
       "problem": "",
-      "approach": "",
+      "approach": "It covers AWS, Microsoft Entra and GitHub. It also recognises OpenAI, Google and Hugging Face API keys and npm and PyPI tokens, and writes a rotation plan for them.",
       "outcome": "",
       "highlights": [],
       "results": [],
+      "copyFrom": "readme",
       "kind": "tool",
       "status": "active",
       "domains": {
@@ -4058,7 +4029,7 @@
       "url": "https://github.com/danielguillaumont/reflex",
       "homepage": "https://danielguillaumont.github.io/reflex/",
       "socialImage": null,
-      "image": "https://raw.githubusercontent.com/danielguillaumont/reflex/main/docs/brand/banner.svg",
+      "image": null,
       "stars": 0,
       "forks": 0,
       "archived": false,
@@ -4231,6 +4202,7 @@
           "source": "Bomb Squad or GuardDog, 183 of 200 DataDog samples"
         }
       ],
+      "copyFrom": "written",
       "kind": "tool",
       "status": "active",
       "domains": {
@@ -4465,29 +4437,12 @@
       "summary": "Adjudicator turns Maester and ScubaGear scan runs into a signed, hash-chained evidence history and maps it to 513 controls across NIST CSF, CISA SCuBA, CIS, ISO 27001 and SOC 2, with named statuses instead of a score. Its Excommunicado module runs Entra access reviews from Microsoft Graph without an Entra ID P2 licence, writing revocation scripts it never runs itself. The result is an evidence pack an auditor can verify offline with one script.",
       "problem": "Maester and ScubaGear show a Microsoft 365 tenant’s security posture today, but auditors ask about the whole period, and a folder of HTML reports proves nothing. Entra’s built-in access reviews need P2 or ID Governance licences that many small businesses on Business Premium don’t have.",
       "approach": "Adjudicator imports Maester and ScubaGear runs into an append-only, hash-chained, Ed25519-signed ledger and counts days without a run as unknown, never passing. It maps results to 513 controls across NIST CSF, CISA SCuBA, CIS, ISO 27001 and SOC 2, each with a named status and its reasons rather than a score, and exports an evidence pack with its own verify.py that an auditor runs offline. Personal data is redacted to stable tokens before storage, and Microsoft Graph access is read-only and least-privilege, with certificates or device code.",
-      "outcome": "The sample evidence pack, 28 files and 185 signed ledger entries, verifies end to end in 378 ms (median of 5 on a laptop). At v1.1.1 the repository has 545 API tests run on both SQLite and PostgreSQL in CI, 41 browser end-to-end tests with axe accessibility checks, 82 web unit tests and 17 Pester collector tests.",
+      "outcome": "",
       "highlights": [
-        "545 API tests run on both SQLite and PostgreSQL in CI, plus 41 browser end-to-end tests with axe accessibility checks",
         "513 framework controls catalogued: NIST CSF 106, SCuBA 109, CIS 144, ISO 27001 93, SOC 2 61",
-        "Sample evidence pack (28 files, 185 signed ledger entries) verifies end to end in 378 ms",
-        "Ledger is append-only, hash-chained and Ed25519-signed; personal data is redacted to stable tokens before storage",
-        "17 Pester tests for the PowerShell 5.1 collectors; least-privilege Graph access with certificates or device code"
+        "Ledger is append-only, hash-chained and Ed25519-signed; personal data is redacted to stable tokens before storage"
       ],
       "results": [
-        {
-          "value": "545",
-          "label": "API tests on SQLite and PostgreSQL",
-          "baseline": null,
-          "bar": null,
-          "source": "pytest suite at v1.1.1, run in CI"
-        },
-        {
-          "value": "378 ms",
-          "label": "to verify the sample evidence pack",
-          "baseline": null,
-          "bar": null,
-          "source": "28 files, 185 signed ledger entries, median of 5"
-        },
         {
           "value": "513",
           "label": "framework controls catalogued",
@@ -4496,6 +4451,7 @@
           "source": "NIST CSF 106, SCuBA 109, CIS 144, ISO 93, SOC 2 61"
         }
       ],
+      "copyFrom": "written",
       "kind": "platform",
       "status": "active",
       "domains": {
@@ -4579,7 +4535,7 @@
       "url": "https://github.com/danielguillaumont/adjudicator",
       "homepage": "https://danielguillaumont.github.io/adjudicator/",
       "socialImage": "https://repository-images.githubusercontent.com/1394018405/cf0d1ba0-bbee-462b-875b-37e2d192477c",
-      "image": "https://raw.githubusercontent.com/danielguillaumont/adjudicator/main/docs/brand/lockup-dark.svg",
+      "image": "https://raw.githubusercontent.com/danielguillaumont/adjudicator/main/docs/screenshots/docket-drift.png",
       "stars": 0,
       "forks": 0,
       "archived": false,
@@ -4741,12 +4697,13 @@
       "name": "scout",
       "title": "Scout",
       "tagline": "Let Scout sniff it first 🐾 An Android scam checker for everyone: plain-language verdicts for texts, emails, links, screenshots and QR codes, an on-device red-flag engine, safe link following and a daily scam-spotting game. Kotlin + Jetpack Compose.",
-      "summary": "Let Scout sniff it first 🐾 An Android scam checker for everyone: plain-language verdicts for texts, emails, links, screenshots and QR codes, an on-device red-flag engine, safe link following and a daily scam-spotting game. Kotlin + Jetpack Compose.",
-      "problem": "",
-      "approach": "",
+      "summary": "Let Scout sniff it first. An Android app that tells you, in plain words, whether a text, email, link, screenshot or QR code is a scam, and what to do about it.",
+      "problem": "Scams don't win because people are careless. They win because they're built to rush you: your account is locked, pay the fee today, don't tell mom. The people hit hardest, often older parents and grandparents, are the least likely to know what a look-alike domain is. Scout is for them. No account, no jargon, no setup. Share the message, and a scruffy rescue dog gives one of three answers.",
+      "approach": "Messages are checked on the phone. The engine module is pure Kotlin (no Android, no network), shared by the app, the command-line tool and the server.",
       "outcome": "",
       "highlights": [],
       "results": [],
+      "copyFrom": "readme",
       "kind": "tool",
       "status": "active",
       "domains": {
@@ -4941,7 +4898,7 @@
       "slug": "argus",
       "name": "argus",
       "title": "Argus",
-      "tagline": "File integrity monitor that ranks which changes are an attack, not just what changed",
+      "tagline": "File integrity monitor that tells you which changes are an attack, and hunts servers and containers that never had a baseline. Debian, RHEL and Alpine. One file, zero dependencies, ATT&CK-mapped.",
       "summary": "Argus hashes a directory tree into an HMAC-sealed (optionally SSH-signed) baseline, then triages every change by severity with MITRE ATT&CK IDs: web shells, timestomping, backdating, log rewrites and persistence paths rise to the top. It asks dpkg, rpm, pip and git why a file changed, so package upgrades are explained instead of flooding the report. It is pure standard-library Python with zero dependencies, and it was benchmarked head-to-head against AIDE on a real Ubuntu filesystem.",
       "problem": "File integrity monitors such as AIDE and Tripwire report changes as a flat list, so after a package upgrade an attack sits among hundreds of routine changes. A baseline kept as a plain file can also be edited by the attacker to match.",
       "approach": "Argus seals each baseline with HMAC-SHA256 and, optionally, an SSH signature, then triages every change with content signatures, ctime-versus-mtime checks for timestomping and backdating, and log-rewrite detection, tagging each finding with an ATT&CK technique. Before ranking a change it asks dpkg, rpm, pip and git whether a trusted manifest explains it, and it appends every check to a hash-chained journal. It is pure Python standard library with no dependencies, using inotify through ctypes for real-time watch mode on Linux.",
@@ -4950,8 +4907,7 @@
         "Head-to-head vs AIDE 0.18.6 on Ubuntu 24.04: attacks ranked #1, #2 and #4 (AIDE: #50, #221, #260), check time 18.4 s vs 215.4 s",
         "16/16 inert attacks detected at high or worse in a synthetic churn corpus; 1 of 163 benign changes flagged high",
         "Real-time watch mode via inotify through ctypes: median 0.142 s to alert",
-        "Output in SARIF 2.1.0, Elastic ECS, ArcSight CEF, six Sigma rules, and auditor evidence packs mapped to PCI DSS 4.0.1, NIST 800-53, SOC 2 and HIPAA",
-        "About 90 tests on Linux, macOS and Windows across Python 3.10 to 3.13, 85% branch-coverage gate, dpkg/rpm end-to-end tests in containers"
+        "Output in SARIF 2.1.0, Elastic ECS, ArcSight CEF, six Sigma rules, and auditor evidence packs mapped to PCI DSS 4.0.1, NIST 800-53, SOC 2 and HIPAA"
       ],
       "results": [
         {
@@ -4990,6 +4946,7 @@
           "source": "Synthetic web-host churn corpus, bench/run.py, rerun in CI"
         }
       ],
+      "copyFrom": "written",
       "kind": "tool",
       "status": "active",
       "domains": {
@@ -5257,6 +5214,7 @@
           "source": "tools/call at 1 KiB with all layers on, 100 calls"
         }
       ],
+      "copyFrom": "written",
       "kind": "tool",
       "status": "active",
       "domains": {
@@ -5459,7 +5417,7 @@
       "name": "speak-friend",
       "title": "Speak, Friend",
       "tagline": "Would your staff open the door to a stranger on the phone? Practice phone-scam exercises told through The Lord of the Rings: call plans, 12 ethics rules, and a team-level report of which safeguards held.",
-      "summary": "Would your staff open the door to a stranger on the phone? Practice phone-scam exercises told through The Lord of the Rings: call plans, 12 ethics rules, and a team-level report of which safeguards held.",
+      "summary": "Would your staff open the door to a stranger on the phone? Practise it safely, told through The Lord of the Rings.",
       "problem": "Many break-ins start with a phone call from someone claiming to be IT; in October 2026 the Canadian Centre for Cyber Security warned of exactly that campaign. Practice calls teach staff the lesson safely, but only with permission, firm rules and a report that blames no one.",
       "approach": "Speak, Friend models a vishing engagement for a made-up BC health organization. Twelve ethics rules (tell the truth if asked, never ask for money, no faked caller ID, record outcomes and never secrets) are checked on every call plan, and a plan that breaks one never runs and fails CI. It simulates 49 calls from each team's habits and safeguards, stores outcomes only behind a lock that refuses anything resembling a password or code, and writes a report by team, never by person.",
       "outcome": "In the simulated run, 42 of 49 calls are answered and 17 people would have said yes; passkeys and a callback rule stop 3 of them. The report argues that a click rate is the wrong number and ranks fixes by which safeguards held. A deliberately bad call plan breaks all 12 rules and is refused with a reason for each. Team responses are estimated from made-up habits, not measured.",
@@ -5485,6 +5443,7 @@
           "source": "Simulated run: 49 calls, 42 answered, made-up organization"
         }
       ],
+      "copyFrom": "written",
       "kind": "tool",
       "status": "stable",
       "domains": {
@@ -5605,7 +5564,7 @@
       "name": "theprofessor",
       "title": "The Professor",
       "tagline": "Attack-path remediation planner for Active Directory and Entra ID. Plans, never executes.",
-      "summary": "Attack-path remediation planner for Active Directory and Entra ID. Plans, never executes.",
+      "summary": "Try it in your browser → (live site: https://danielguillaumont.github.io/theprofessor/). The demo runs the planner's re-planning code locally with Pyodide. Nothing is uploaded. The Professor reads a BloodHound export and prices every attack edge with a cost card that cites its sources. It then picks the few changes that make the attackers' routes to Tier Zero as costly as your admin-hours allow, against three attacker personas at once.",
       "problem": "BloodHound shows every attack path to Tier Zero in Active Directory and Entra ID, but not which few fixes an admin team can afford that cut the most risk, or what to do when the change board vetoes one.",
       "approach": "The Professor prices every attack edge with a cost card that cites its sources, then solves budgeted shortest-path interdiction against three attacker personas at once: an exact MIP in OR-Tools as ground truth and a double-oracle solver for scale. A fix is either a removal or a detection, so a vetoed removal can still be covered by one of 31 Sigma rules compiled to KQL. It plans and never executes: no code path connects to a target or handles credentials.",
       "outcome": "On the hybrid Bank of Spain scenario with a 57 admin-hour budget, 13 fixes take exposure from 95.6% to 0%. Up to 10k nodes both solvers prove optimality and agree exactly; on the 12,070-edge hybrid graph the double oracle finds the optimal plan in 0.20 s against 1.14 s for the exact MIP. At 100k nodes the double oracle does not converge in 60 s, and the README says to use the exact solver at that size.",
@@ -5645,6 +5604,7 @@
           "source": "bench/RESULTS.md: Windows 11, 8 CPUs, 60 s limit; both optimal"
         }
       ],
+      "copyFrom": "written",
       "kind": "tool",
       "status": "active",
       "domains": {
@@ -5885,6 +5845,7 @@
           "source": "Unmodified WordPress 7.1 + WooCommerce 11.3 on loopback"
         }
       ],
+      "copyFrom": "written",
       "kind": "platform",
       "status": "active",
       "domains": {
@@ -5976,7 +5937,7 @@
       "url": "https://github.com/danielguillaumont/blink",
       "homepage": "https://danielguillaumont.github.io/blink/",
       "socialImage": "https://repository-images.githubusercontent.com/1469542877/03eacf31-cdb1-4c09-a497-8ff1e749ea9d",
-      "image": "https://raw.githubusercontent.com/danielguillaumont/blink/main/assets/logo.svg",
+      "image": "https://raw.githubusercontent.com/danielguillaumont/blink/main/assets/canary-demo.gif",
       "stars": 0,
       "forks": 0,
       "archived": false,
@@ -6145,6 +6106,7 @@
         "Streams progress with cancellation, overall timeout and retry; no telemetry or report upload"
       ],
       "results": [],
+      "copyFrom": "written",
       "kind": "app",
       "status": "prototype",
       "domains": {
@@ -6375,6 +6337,7 @@
           "source": "Five real HTTP probes, local lab, November 12, 2026"
         }
       ],
+      "copyFrom": "readme",
       "kind": "lab",
       "status": "prototype",
       "domains": {
@@ -6590,6 +6553,7 @@
           "source": "Local run, November 3, 2026, zero failures or skips"
         }
       ],
+      "copyFrom": "readme",
       "kind": "app",
       "status": "prototype",
       "domains": {
@@ -6761,6 +6725,7 @@
         "Targets iOS 17+ with SwiftUI and Core Location"
       ],
       "results": [],
+      "copyFrom": "readme",
       "kind": "app",
       "status": "stable",
       "domains": {
@@ -6895,6 +6860,7 @@
         "Confirmation-gated deletion across both S3 and DynamoDB"
       ],
       "results": [],
+      "copyFrom": "readme",
       "kind": "tool",
       "status": "prototype",
       "domains": {
@@ -7023,6 +6989,7 @@
         "JVM unit tests for ViewModel state plus instrumented Room/repository tests on device"
       ],
       "results": [],
+      "copyFrom": "readme",
       "kind": "app",
       "status": "stable",
       "domains": {
@@ -7202,6 +7169,7 @@
         "Generated reports excluded from Git to avoid publishing endpoint data"
       ],
       "results": [],
+      "copyFrom": "readme",
       "kind": "tool",
       "status": "stable",
       "domains": {
@@ -7342,6 +7310,7 @@
         "Unit tests for integrity and password audit, run by a GitHub Actions workflow"
       ],
       "results": [],
+      "copyFrom": "readme",
       "kind": "tool",
       "status": "stable",
       "domains": {
@@ -7493,6 +7462,7 @@
         "Server-side validation via data annotations (unique email, matching passwords, phone format)"
       ],
       "results": [],
+      "copyFrom": "readme",
       "kind": "coursework",
       "status": "coursework",
       "domains": {
@@ -7640,6 +7610,7 @@
         "Validated application form and email-based status search over an in-memory static repository"
       ],
       "results": [],
+      "copyFrom": "readme",
       "kind": "coursework",
       "status": "coursework",
       "domains": {

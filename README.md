@@ -1,6 +1,6 @@
 # Daniel Guillaumont: portfolio
 
-A self-updating portfolio with a **"Cold Water"** brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver's coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*
+A self-updating portfolio with a **"Cold Water"** brand: fog, deep water and one buoy orange, with a DG seal set to Burnaby's coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: *software engineer, security focus; builds tools, then benchmarks them against the ones they replace.*
 
 - **Result figures.** Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).
 - **Role pages.** `/security`, `/software`, `/networking`, `/cloud`, `/ai`, `/data` re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.
@@ -22,7 +22,17 @@ content/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the
                scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render
 ```
 
-Priority for every field is **`content/overrides.json` > Claude enrichment (if enabled) > README and keyword heuristics**. You always have the last word.
+Priority for every field is **`content/overrides.json` > Claude enrichment (if enabled) > README and keyword heuristics**, as long as the project's README still backs it.
+
+### When a project changes
+
+Written copy goes stale when a project is reworked, so every build re-checks it against the current README (`scripts/lib/freshness.mjs`). `data/copy-baseline.json` records which words and numbers the README backed when the copy was written. After that:
+
+- **A number leaves the README:** the sentence, highlight or result figure that used it comes off the site.
+- **The project is rewritten:** all of its old copy is dropped, and the page uses the introduction, problem and approach from the new README (labelled "From the README").
+- **The GitHub description changes:** it replaces an older tagline.
+
+Editing copy in `content/overrides.json` resets its baseline automatically. The build log and the GitHub Actions run summary list copy that is out of date. The checks are tested by `npm test`.
 
 ## Run it locally
 
@@ -37,6 +47,7 @@ npm run dev       # http://localhost:4321
 | `npm run sync` | Pulls public, non-fork repos via `gh auth token` or `GITHUB_TOKEN` |
 | `npm run enrich` | Optional. With `ANTHROPIC_API_KEY` set, Claude drafts copy for new or changed repos (`-- --force` regenerates everything). Without it, does nothing |
 | `npm run data` | Merges everything into `data/portfolio.json` |
+| `npm test` | Tests the check that drops outdated copy |
 | `npm run build` | Merges the data, renders the OG images, then builds the static site |
 
 ## Customize

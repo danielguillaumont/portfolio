@@ -14,7 +14,8 @@
     "enrich": "node scripts/enrich.mjs",
     "data": "node scripts/build-data.mjs",
     "refresh": "npm run sync && npm run enrich && npm run data",
-    "og": "node scripts/og.mjs"
+    "og": "node scripts/og.mjs",
+    "test": "node --test scripts/lib/freshness.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.15.0",
