@@ -30,7 +30,8 @@
     {
       "name": "CompTIA Security+",
       "issuer": "CompTIA",
-      "domain": "security"
+      "domain": "security",
+      "url": "https://www.credly.com/badges/77172a07-f8af-495a-a05f-60f8e015935c"
     },
     {
       "name": "SC-200: Security Operations Analyst Associate",

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T22:36:18.691Z",
+  "builtAt": "2026-12-23T22:46:33.815Z",
   "syncedAt": "2026-12-23T19:26:14.057Z",
   "enrichedWith": "seed: Claude Code README analysis",
   "user": {
@@ -42,7 +42,8 @@
       {
         "name": "CompTIA Security+",
         "issuer": "CompTIA",
-        "domain": "security"
+        "domain": "security",
+        "url": "https://www.credly.com/badges/77172a07-f8af-495a-a05f-60f8e015935c"
       },
       {
         "name": "SC-200: Security Operations Analyst Associate",
@@ -6333,8 +6334,8 @@
         0,
         0,
         0,
-        14,
-        18,
+        15,
+        17,
         0,
         0,
         0,
