@@ -18,7 +18,7 @@ const work = selectionFor(view);
 const title = role ? `${profile.name} · ${role.title}` : `${profile.name} · ${profile.role.replace(/\.$/, '')}`;
 const description = role
   ? `${portfolio.roles[view as RoleId].headline} ${portfolio.roles[view as RoleId].pitch}`
-  : `${profile.role} ${profile.pitch} ${profile.graduation}, Sheridan College. Security+, SC-200. ${profile.location}.`;
+  : `${profile.role} ${profile.pitch} ${profile.graduation}, Sheridan College. ${profile.certifications.map((c) => c.name.split(':')[0].replace('CompTIA ', '')).join(', ')}. ${profile.location}.`;
 const image = role ? `/og-${view}.png` : '/og.png';
 ---
 

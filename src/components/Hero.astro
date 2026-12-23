@@ -60,7 +60,7 @@ const langs: string[] = (profile as { languages?: string[] }).languages ?? portf
         <dt class="label">Certifications</dt>
         <dd>
           {profile.certifications.map((c) => c.name.split(':')[0]).join(' · ')}
-          <span>{profile.certifications.map((c) => c.issuer).join(' · ')}</span>
+          <span>{[...new Set(profile.certifications.map((c) => c.issuer))].join(' · ')}</span>
         </dd>
       </div>
       <div>

@@ -29,7 +29,7 @@ const edu = profile.education?.[0];
           {profile.certifications.map((c) => (
             <div>
               <dt class="label">Certification</dt>
-              <dd>{c.name} <span class="muted">· {c.issuer}</span></dd>
+              <dd>{c.name} <span class="muted">· {c.issuer}</span>{c.url && <> · <a href={c.url} rel="noopener" target="_blank" aria-label={`Verify ${c.name}`}>Verify ↗</a></>}</dd>
             </div>
           ))}
           <div>

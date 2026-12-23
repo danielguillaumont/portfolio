@@ -22,7 +22,7 @@
     "C#"
   ],
   "about": [
-    "I am finishing an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering) at Sheridan College, graduating in December 2026. I hold CompTIA Security+ and Microsoft SC-200.",
+    "I am finishing an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering) at Sheridan College, graduating in December 2026. I hold CompTIA Security+, Microsoft SC-200 and Microsoft SC-500.",
     "Most of what I build is security tooling, written as real software: Python, Go, TypeScript, Rust, Swift and Kotlin, with CI, test suites and tagged releases. Where an established tool or public dataset exists, I measure against it and publish the method alongside the result.",
     "Every project on this site is a public GitHub repository. The site re-syncs from GitHub each morning, so what you see is current."
   ],
@@ -33,9 +33,16 @@
       "domain": "security"
     },
     {
-      "name": "SC-200: Security Operations Analyst",
+      "name": "SC-200: Security Operations Analyst Associate",
       "issuer": "Microsoft",
-      "domain": "security"
+      "domain": "security",
+      "url": "https://learn.microsoft.com/en-ca/users/danielg-0872/credentials/584ca79afb670169"
+    },
+    {
+      "name": "SC-500: Cloud and AI Security Engineer Associate",
+      "issuer": "Microsoft",
+      "domain": "security",
+      "url": "https://learn.microsoft.com/en-ca/users/danielg-0872/credentials/e16099c300c4956f"
     }
   ],
   "education": [

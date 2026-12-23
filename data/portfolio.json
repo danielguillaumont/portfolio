@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T19:26:14.653Z",
+  "builtAt": "2026-12-23T22:36:18.691Z",
   "syncedAt": "2026-12-23T19:26:14.057Z",
   "enrichedWith": "seed: Claude Code README analysis",
   "user": {
@@ -34,7 +34,7 @@
       "C#"
     ],
     "about": [
-      "I am finishing an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering) at Sheridan College, graduating in December 2026. I hold CompTIA Security+ and Microsoft SC-200.",
+      "I am finishing an Advanced Diploma in Computer Systems Technology (Software Development and Network Engineering) at Sheridan College, graduating in December 2026. I hold CompTIA Security+, Microsoft SC-200 and Microsoft SC-500.",
       "Most of what I build is security tooling, written as real software: Python, Go, TypeScript, Rust, Swift and Kotlin, with CI, test suites and tagged releases. Where an established tool or public dataset exists, I measure against it and publish the method alongside the result.",
       "Every project on this site is a public GitHub repository. The site re-syncs from GitHub each morning, so what you see is current."
     ],
@@ -45,9 +45,16 @@
         "domain": "security"
       },
       {
-        "name": "SC-200: Security Operations Analyst",
+        "name": "SC-200: Security Operations Analyst Associate",
         "issuer": "Microsoft",
-        "domain": "security"
+        "domain": "security",
+        "url": "https://learn.microsoft.com/en-ca/users/danielg-0872/credentials/584ca79afb670169"
+      },
+      {
+        "name": "SC-500: Cloud and AI Security Engineer Associate",
+        "issuer": "Microsoft",
+        "domain": "security",
+        "url": "https://learn.microsoft.com/en-ca/users/danielg-0872/credentials/e16099c300c4956f"
       }
     ],
     "education": [
@@ -2466,8 +2473,8 @@
         0,
         7,
         6,
-        5,
-        6
+        6,
+        5
       ],
       "readmeHtml": "<h1>Daniel Guillaumont: portfolio</h1>\n<p>A self-updating portfolio with a <strong>&quot;Cold Water&quot;</strong> brand: fog, deep water and one buoy orange, with a DG seal set to Vancouver&#39;s coordinates and a depth chart drawn from real GitHub activity. It positions one engineer clearly: <em>software engineer, security focus; builds tools, then benchmarks them against the ones they replace.</em></p>\n<ul>\n<li><strong>Result figures.</strong> Every featured project leads with its measured number, a bar against the baseline it beat, and the source of that number (for example Argus vs AIDE, or Exploit Atlas vs EPSS).</li>\n<li><strong>Role pages.</strong> <code>/security</code>, <code>/software</code>, <code>/networking</code>, <code>/cloud</code>, <code>/ai</code>, <code>/data</code> re-order the whole site for one kind of job: the headline, selected work, figures, skills and index all change. Put the matching link on each role-specific résumé.</li>\n<li><strong>Case studies</strong> (problem, approach, outcome, evidence) for every featured project, plus the full README.</li>\n<li><strong>Low-maintenance content.</strong> A GitHub Action re-syncs every public repo each morning, and new repos show up automatically with a tagline taken from their description or README. Case studies and result figures are written by hand in <code>content/overrides.json</code>. Claude enrichment can draft them automatically, but it is optional and off unless you add an API key (see <a href=\"#optional-claude-enrichment\">Optional: Claude enrichment</a>).</li>\n<li><strong>⌘K / Ctrl+K search</strong> over projects, role pages and contact actions.</li>\n<li><strong>Depth chart</strong> hero: contour lines whose relief is the last 12 months of GitHub contributions, rebuilt daily. Project cards without screenshots get a chart of that repo&#39;s own commits.</li>\n<li>Social preview cards for every page (text drawn as outlines, so they render the same on Render), favicon and touch icon, <code>public/seal.svg</code> for résumé headers, dark mode, view transitions, reduced-motion support, strict security headers, and no client framework.</li>\n</ul>\n<h2>How it works</h2>\n<pre><code>GitHub API ──► scripts/sync-github.mjs ──► data/github.json        (repos, commits, READMEs)\n                                    │\nClaude API ──► scripts/enrich.mjs ──┼──► data/enrichment.json     (optional; skipped without ANTHROPIC_API_KEY)\n                                    │\ncontent/*.json ─► scripts/build-data.mjs ──► data/portfolio.json  (the only file the site reads)\n                                    │\n               scripts/og.mjs ──► public/og*.png ──► astro build ──► dist/ ──► Render\n</code></pre>\n<p>Priority for every field is <strong><code>content/overrides.json</code> &gt; Claude enrichment (if enabled) &gt; README and keyword heuristics</strong>. You always have the last word.</p>\n<h2>Run it locally</h2>\n<pre><code class=\"language-powershell\">npm install\nnpm run refresh   # sync + enrich + data (enrich is skipped without an API key)\nnpm run dev       # http://localhost:4321\n</code></pre>\n<table>\n<thead>\n<tr>\n<th>Script</th>\n<th>What it does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>npm run sync</code></td>\n<td>Pulls public, non-fork repos via <code>gh auth token</code> or <code>GITHUB_TOKEN</code></td>\n</tr>\n<tr>\n<td><code>npm run enrich</code></td>\n<td>Optional. With <code>ANTHROPIC_API_KEY</code> set, Claude drafts copy for new or changed repos (<code>-- --force</code> regenerates everything). Without it, does nothing</td>\n</tr>\n<tr>\n<td><code>npm run data</code></td>\n<td>Merges everything into <code>data/portfolio.json</code></td>\n</tr>\n<tr>\n<td><code>npm run build</code></td>\n<td>Merges the data, renders the OG images, then builds the static site</td>\n</tr>\n</tbody></table>\n<h2>Customize</h2>\n<ul>\n<li><strong><code>content/profile.json</code></strong>: name, role line and pitch, contact, availability, education, certifications, the language list, the About text, and each role page&#39;s <code>headline</code>/<code>pitch</code> under <code>roles</code>. If <code>email</code> or <code>linkedin</code> is empty, the site hides those buttons.</li>\n<li><strong><code>content/overrides.json</code></strong>: <code>hidden</code> repos, <code>featured</code> order for the home page (the first six become case-study rows), and per-project overrides (<code>title</code>, <code>tagline</code>, <code>summary</code>, <code>problem</code>, <code>approach</code>, <code>outcome</code>, <code>highlights</code>, <code>results</code>, <code>domains</code>, <code>skills</code>, <code>image</code>, <code>homepage</code>).</li>\n<li><strong><code>results</code></strong> entries look like <code>{ &quot;value&quot;: &quot;#4&quot;, &quot;label&quot;: &quot;worst rank of 3 planted attacks&quot;, &quot;baseline&quot;: { &quot;value&quot;: &quot;#260&quot;, &quot;label&quot;: &quot;AIDE 0.18.6&quot; }, &quot;bar&quot;: { &quot;ours&quot;: 4, &quot;base&quot;: 260, &quot;better&quot;: &quot;lower&quot; }, &quot;source&quot;: &quot;Head-to-head on Ubuntu 24.04.5&quot; }</code>. <code>baseline</code> and <code>bar</code> are optional. The first result is the headline figure.</li>\n<li><strong>Résumés</strong>: drop <code>public/resume.pdf</code> in place and the buttons appear. For role-specific versions, add e.g. <code>&quot;security&quot;: &quot;/resume-security.pdf&quot;</code> under <code>resumes</code>. Each role page links its own résumé and falls back to the default.</li>\n</ul>\n<h2>Deploy (Render + GitHub Actions)</h2>\n<ol>\n<li>Push this folder to a new GitHub repo.</li>\n<li>In Render, choose <strong>New → Blueprint</strong>, pick the repo, and it reads <code>render.yaml</code>: a static site with security headers and auto-deploy on push.</li>\n<li>The <strong>Refresh portfolio</strong> workflow runs daily at 13:00 UTC. No secrets are required. It takes about a minute, well inside GitHub&#39;s free Actions minutes. If runs fail within seconds with a billing annotation, check the account&#39;s payment settings on GitHub; the code is not at fault.</li>\n</ol>\n<p>The daily commit also keeps the repo active, so GitHub won&#39;t auto-disable the scheduled workflow.</p>\n<h3>Optional: Claude enrichment</h3>\n<p>The site does not need an Anthropic API key. Without one, the enrich step is skipped. New repos then get a tagline from their description or README, and case studies are written in <code>content/overrides.json</code>.</p>\n<p>To have Claude draft copy automatically instead, set the GitHub repo secret <code>ANTHROPIC_API_KEY</code> (billed per use by Anthropic). Then run <strong>Actions → Refresh portfolio → Run workflow</strong> once with <em>force_enrich</em> on. Overrides still win over anything Claude writes.</p>\n",
       "aiModel": null
@@ -6326,8 +6333,8 @@
         0,
         0,
         0,
-        8,
-        24,
+        14,
+        18,
         0,
         0,
         0,
@@ -6547,8 +6554,8 @@
         0,
         0,
         0,
-        86,
-        14,
+        90,
+        10,
         0,
         0,
         0,
