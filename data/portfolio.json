@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T22:57:15.343Z",
+  "builtAt": "2026-12-23T22:59:29.071Z",
   "syncedAt": "2026-12-23T22:57:14.032Z",
   "enrichedWith": "seed: Claude Code README analysis",
   "user": {
@@ -195,10 +195,12 @@
       "projects": [
         "snare",
         "jackal",
+        "daredevil",
         "bifrost",
         "case-zero",
         "exploit-atlas",
         "fang-and-scale",
+        "reflex",
         "bomb-squad",
         "adjudicator",
         "argus",
@@ -218,11 +220,24 @@
         "bifrost",
         "exploit-atlas",
         "fang-and-scale",
+        "reflex",
         "bomb-squad",
         "argus",
         "whyfi",
         "lurewake",
         "cybershield-toolkit"
+      ]
+    },
+    {
+      "name": "Entra ID",
+      "domain": "cloud",
+      "projects": [
+        "ex-machina",
+        "case-zero",
+        "fang-and-scale",
+        "reflex",
+        "adjudicator",
+        "gatehouse"
       ]
     },
     {
@@ -237,17 +252,6 @@
       ]
     },
     {
-      "name": "Entra ID",
-      "domain": "cloud",
-      "projects": [
-        "ex-machina",
-        "case-zero",
-        "fang-and-scale",
-        "adjudicator",
-        "gatehouse"
-      ]
-    },
-    {
       "name": "KQL",
       "domain": "data",
       "projects": [
@@ -256,6 +260,50 @@
         "fang-and-scale",
         "gatehouse",
         "theprofessor"
+      ]
+    },
+    {
+      "name": "MITRE ATT&CK",
+      "domain": "security",
+      "projects": [
+        "jackal",
+        "daredevil",
+        "bifrost",
+        "case-zero",
+        "argus"
+      ]
+    },
+    {
+      "name": "PowerShell",
+      "domain": "systems",
+      "projects": [
+        "daredevil",
+        "case-zero",
+        "bomb-squad",
+        "adjudicator",
+        "wayne-enterprises-diagnostic"
+      ]
+    },
+    {
+      "name": "React",
+      "domain": "software",
+      "projects": [
+        "jackal",
+        "daredevil",
+        "exploit-atlas",
+        "whyfi",
+        "firedoor"
+      ]
+    },
+    {
+      "name": "Sigma",
+      "domain": "security",
+      "projects": [
+        "snare",
+        "jackal",
+        "daredevil",
+        "case-zero",
+        "argus"
       ]
     },
     {
@@ -270,46 +318,6 @@
       ]
     },
     {
-      "name": "MITRE ATT&CK",
-      "domain": "security",
-      "projects": [
-        "jackal",
-        "bifrost",
-        "case-zero",
-        "argus"
-      ]
-    },
-    {
-      "name": "PowerShell",
-      "domain": "systems",
-      "projects": [
-        "case-zero",
-        "bomb-squad",
-        "adjudicator",
-        "wayne-enterprises-diagnostic"
-      ]
-    },
-    {
-      "name": "React",
-      "domain": "software",
-      "projects": [
-        "jackal",
-        "exploit-atlas",
-        "whyfi",
-        "firedoor"
-      ]
-    },
-    {
-      "name": "Sigma",
-      "domain": "security",
-      "projects": [
-        "snare",
-        "jackal",
-        "case-zero",
-        "argus"
-      ]
-    },
-    {
       "name": "Terraform",
       "domain": "cloud",
       "projects": [
@@ -317,15 +325,6 @@
         "bifrost",
         "fang-and-scale",
         "firedoor"
-      ]
-    },
-    {
-      "name": "FastAPI",
-      "domain": "software",
-      "projects": [
-        "jackal",
-        "daredevil",
-        "blink"
       ]
     },
     {
@@ -353,6 +352,15 @@
         "ex-machina",
         "fang-and-scale",
         "adjudicator"
+      ]
+    },
+    {
+      "name": "Microsoft Sentinel",
+      "domain": "security",
+      "projects": [
+        "snare",
+        "daredevil",
+        "gatehouse"
       ]
     },
     {
@@ -389,19 +397,19 @@
       ]
     },
     {
-      "name": "blue-team",
-      "domain": "security",
-      "projects": [
-        "daredevil",
-        "reflex"
-      ]
-    },
-    {
       "name": "Bootstrap",
       "domain": "software",
       "projects": [
         "library-labs",
         "job_boardapplication"
+      ]
+    },
+    {
+      "name": "boto3",
+      "domain": "cloud",
+      "projects": [
+        "reflex",
+        "lockbox"
       ]
     },
     {
@@ -429,22 +437,6 @@
       ]
     },
     {
-      "name": "cybersecurity",
-      "domain": "security",
-      "projects": [
-        "daredevil",
-        "scout"
-      ]
-    },
-    {
-      "name": "detection-engineering",
-      "domain": "security",
-      "projects": [
-        "daredevil",
-        "theprofessor"
-      ]
-    },
-    {
       "name": "Ed25519 signing",
       "domain": "security",
       "projects": [
@@ -453,15 +445,23 @@
       ]
     },
     {
-      "name": "entra-id",
-      "domain": "cloud",
+      "name": "FastAPI",
+      "domain": "software",
       "projects": [
-        "reflex",
-        "theprofessor"
+        "jackal",
+        "blink"
       ]
     },
     {
-      "name": "kotlin",
+      "name": "Incident response",
+      "domain": "security",
+      "projects": [
+        "case-zero",
+        "reflex"
+      ]
+    },
+    {
+      "name": "Jetpack Compose",
       "domain": "software",
       "projects": [
         "scout",
@@ -469,11 +469,27 @@
       ]
     },
     {
-      "name": "Microsoft Sentinel",
-      "domain": "security",
+      "name": "Kotlin",
+      "domain": "software",
       "projects": [
-        "snare",
-        "gatehouse"
+        "scout",
+        "wheres-the-mini"
+      ]
+    },
+    {
+      "name": "Material 3",
+      "domain": "software",
+      "projects": [
+        "scout",
+        "wheres-the-mini"
+      ]
+    },
+    {
+      "name": "Pester",
+      "domain": "systems",
+      "projects": [
+        "daredevil",
+        "adjudicator"
       ]
     },
     {
@@ -517,6 +533,14 @@
       ]
     },
     {
+      "name": "Room",
+      "domain": "data",
+      "projects": [
+        "scout",
+        "wheres-the-mini"
+      ]
+    },
+    {
       "name": "SBOM",
       "domain": "security",
       "projects": [
@@ -530,6 +554,14 @@
       "projects": [
         "ex-machina",
         "fang-and-scale"
+      ]
+    },
+    {
+      "name": "Supply-chain security",
+      "domain": "security",
+      "projects": [
+        "reflex",
+        "bomb-squad"
       ]
     },
     {
@@ -565,8 +597,8 @@
       ]
     },
     {
-      "name": "accessibility",
-      "domain": "security",
+      "name": "Accessibility",
+      "domain": "software",
       "projects": [
         "scout"
       ]
@@ -593,7 +625,7 @@
       ]
     },
     {
-      "name": "android",
+      "name": "Android",
       "domain": "software",
       "projects": [
         "scout"
@@ -663,13 +695,6 @@
       ]
     },
     {
-      "name": "azure",
-      "domain": "cloud",
-      "projects": [
-        "reflex"
-      ]
-    },
-    {
       "name": "Azure Bicep",
       "domain": "cloud",
       "projects": [
@@ -698,7 +723,7 @@
       ]
     },
     {
-      "name": "bicep",
+      "name": "Bicep",
       "domain": "cloud",
       "projects": [
         "daredevil"
@@ -709,13 +734,6 @@
       "domain": "security",
       "projects": [
         "wayne-enterprises-diagnostic"
-      ]
-    },
-    {
-      "name": "Boto3",
-      "domain": "cloud",
-      "projects": [
-        "lockbox"
       ]
     },
     {
@@ -775,13 +793,6 @@
       ]
     },
     {
-      "name": "cloud-security",
-      "domain": "security",
-      "projects": [
-        "reflex"
-      ]
-    },
-    {
       "name": "Compose Navigation",
       "domain": "software",
       "projects": [
@@ -810,13 +821,6 @@
       ]
     },
     {
-      "name": "d3",
-      "domain": "security",
-      "projects": [
-        "daredevil"
-      ]
-    },
-    {
       "name": "dbt",
       "domain": "data",
       "projects": [
@@ -824,17 +828,24 @@
       ]
     },
     {
-      "name": "defender-for-endpoint",
+      "name": "Defender XDR",
       "domain": "security",
       "projects": [
         "daredevil"
       ]
     },
     {
-      "name": "dfir",
+      "name": "Detection engineering",
       "domain": "security",
       "projects": [
-        "reflex"
+        "daredevil"
+      ]
+    },
+    {
+      "name": "detection-engineering",
+      "domain": "security",
+      "projects": [
+        "theprofessor"
       ]
     },
     {
@@ -866,20 +877,6 @@
       ]
     },
     {
-      "name": "edr",
-      "domain": "security",
-      "projects": [
-        "daredevil"
-      ]
-    },
-    {
-      "name": "edr-evasion",
-      "domain": "security",
-      "projects": [
-        "daredevil"
-      ]
-    },
-    {
       "name": "Elastic",
       "domain": "security",
       "projects": [
@@ -898,6 +895,13 @@
       "domain": "data",
       "projects": [
         "library-labs"
+      ]
+    },
+    {
+      "name": "entra-id",
+      "domain": "cloud",
+      "projects": [
+        "theprofessor"
       ]
     },
     {
@@ -943,13 +947,6 @@
       ]
     },
     {
-      "name": "fraud-prevention",
-      "domain": "security",
-      "projects": [
-        "scout"
-      ]
-    },
-    {
       "name": "game-theory",
       "domain": "security",
       "projects": [
@@ -961,13 +958,6 @@
       "domain": "networking",
       "projects": [
         "whyfi"
-      ]
-    },
-    {
-      "name": "github",
-      "domain": "security",
-      "projects": [
-        "reflex"
       ]
     },
     {
@@ -1034,20 +1024,6 @@
       ]
     },
     {
-      "name": "Incident response",
-      "domain": "security",
-      "projects": [
-        "case-zero"
-      ]
-    },
-    {
-      "name": "incident-response",
-      "domain": "security",
-      "projects": [
-        "reflex"
-      ]
-    },
-    {
       "name": "inotify",
       "domain": "systems",
       "projects": [
@@ -1066,20 +1042,6 @@
       "domain": "security",
       "projects": [
         "adjudicator"
-      ]
-    },
-    {
-      "name": "Jetpack Compose",
-      "domain": "software",
-      "projects": [
-        "wheres-the-mini"
-      ]
-    },
-    {
-      "name": "jetpack-compose",
-      "domain": "software",
-      "projects": [
-        "scout"
       ]
     },
     {
@@ -1104,8 +1066,8 @@
       ]
     },
     {
-      "name": "ktor",
-      "domain": "security",
+      "name": "Ktor",
+      "domain": "software",
       "projects": [
         "scout"
       ]
@@ -1115,13 +1077,6 @@
       "domain": "cloud",
       "projects": [
         "firedoor"
-      ]
-    },
-    {
-      "name": "leaked-credentials",
-      "domain": "security",
-      "projects": [
-        "reflex"
       ]
     },
     {
@@ -1143,20 +1098,6 @@
       "domain": "networking",
       "projects": [
         "hopops"
-      ]
-    },
-    {
-      "name": "Material 3",
-      "domain": "software",
-      "projects": [
-        "wheres-the-mini"
-      ]
-    },
-    {
-      "name": "material3",
-      "domain": "software",
-      "projects": [
-        "scout"
       ]
     },
     {
@@ -1185,6 +1126,13 @@
       "domain": "ai",
       "projects": [
         "jackal"
+      ]
+    },
+    {
+      "name": "ML Kit",
+      "domain": "software",
+      "projects": [
+        "scout"
       ]
     },
     {
@@ -1286,6 +1234,13 @@
       ]
     },
     {
+      "name": "OIDC federation",
+      "domain": "security",
+      "projects": [
+        "reflex"
+      ]
+    },
+    {
       "name": "OpenSSH signing",
       "domain": "security",
       "projects": [
@@ -1342,21 +1297,7 @@
       ]
     },
     {
-      "name": "Pester",
-      "domain": "systems",
-      "projects": [
-        "adjudicator"
-      ]
-    },
-    {
-      "name": "phishing",
-      "domain": "security",
-      "projects": [
-        "scout"
-      ]
-    },
-    {
-      "name": "phishing-detection",
+      "name": "Phishing detection",
       "domain": "security",
       "projects": [
         "scout"
@@ -1384,6 +1325,13 @@
       ]
     },
     {
+      "name": "Privacy by design",
+      "domain": "software",
+      "projects": [
+        "scout"
+      ]
+    },
+    {
       "name": "Prompt-injection defense",
       "domain": "ai",
       "projects": [
@@ -1395,6 +1343,13 @@
       "domain": "security",
       "projects": [
         "theprofessor"
+      ]
+    },
+    {
+      "name": "Pydantic",
+      "domain": "security",
+      "projects": [
+        "reflex"
       ]
     },
     {
@@ -1430,13 +1385,6 @@
       "domain": "software",
       "projects": [
         "lurewake"
-      ]
-    },
-    {
-      "name": "Room",
-      "domain": "data",
-      "projects": [
-        "wheres-the-mini"
       ]
     },
     {
@@ -1552,17 +1500,17 @@
       ]
     },
     {
-      "name": "Supply-chain security",
-      "domain": "security",
-      "projects": [
-        "bomb-squad"
-      ]
-    },
-    {
       "name": "Swift Testing",
       "domain": "software",
       "projects": [
         "lurewake"
+      ]
+    },
+    {
+      "name": "Sysmon",
+      "domain": "security",
+      "projects": [
+        "daredevil"
       ]
     },
     {
@@ -1584,6 +1532,13 @@
       "domain": "software",
       "projects": [
         "whyfi"
+      ]
+    },
+    {
+      "name": "Threat modelling",
+      "domain": "ai",
+      "projects": [
+        "reflex"
       ]
     },
     {
@@ -1969,31 +1924,44 @@
       "name": "snare",
       "title": "Snare",
       "tagline": "Decoy tools and honey credentials that alert when a hijacked AI agent touches them",
-      "summary": "Snare plants decoy MCP tools, canary documents and HMAC-signed honey credentials where AI agents work, then raises a high-confidence alert (as an OCSF Detection Finding to Splunk, Elastic or Sentinel) when a prompt-injected agent touches one. It is a Go service with HTTP and authoritative-DNS callback listeners, an MCP gateway, multi-tenancy and a durable alert outbox. Every claim is measured in pre-registered experiments against Claude models, with confidence intervals and failed milestones published alongside the wins.",
-      "problem": "Prompt injection has no complete fix, and a hijacked agent acts with its own legitimate permissions, so ordinary logs see nothing unusual. Classifier-style defenses guess, and produce noise.",
-      "approach": "Snare plants decoy MCP tools, canary documents and honey credentials where agents work, each with its own HMAC-signed token, so a touch is a binary signal that names the exact tripwire. The Go service verifies the MAC on HTTP and authoritative-DNS callbacks, can wrap a real MCP server to add decoys to its tool list and catch honey values sent out through real tools, and emits OCSF 1.3 findings to Splunk, Elastic, Microsoft Sentinel or a signed webhook. Claims are tested against pre-registered thresholds with Claude Haiku, Sonnet and Opus agents.",
-      "outcome": "Across 600 normal benign agent runs, none touched a decoy, and the unmodified AgentDojo benchmark produced 0 of 291 benign trips at a utility cost of 3.4 points. With early warnings, 106 of 138 credential-hunting agents were warned or caught (76.8%, 95% CI 69.1–83.1%), against 49 of 138 for alert-level tripwires alone; 57 of the 106 are warnings, which don’t page.",
+      "summary": "Snare plants honey secrets and decoy tools that no honest task needs, so a touch is an alert. It also fingerprints your real secrets and stops an AI agent from sending one out without your OK.",
+      "problem": "A coding agent that reads a poisoned issue, web page or README can be steered into leaking secrets with its own legitimate permissions. Prompt injection has no complete fix.",
+      "approach": "Snare watches for the moment an injection works. Decoy tools and honey credentials name the trap, the session and what the agent read just before. A hook in Claude Code, Cursor, Codex and GitHub Copilot checks each tool call for real secrets, storing only salted fingerprints. It makes no model calls, runs locally, and in CI it blocks the call and fails the job.",
+      "outcome": "None of 600 normal agent runs touched a decoy, and the AgentDojo benchmark gave 0 of 291 false trips. In tests with a real agent, the share of leaks noticed rose from 10 of 17 to 39 of 40 over five rounds of fixes, each on new prompts. Decoys alone catch only about one in three credential-hunting agents (92 of 267), and that is measured on a proxy task, not real hijacks.",
       "highlights": [
-        "0/600 benign agent runs touched a decoy; 0/291 benign trips on the unmodified AgentDojo benchmark",
-        "With early warnings, 106/138 credential-hunting agents warned or caught (76.8%, 95% CI 69.1 to 83.1%)",
-        "MCP gateway adds about 29 microseconds per tool call; alert delivered end to end in under 5 s",
-        "Detection rules for Splunk, Sentinel, Elastic and Sigma checked in CI; Terraform for AWS",
-        "Signed static release binaries for Linux, macOS and Windows verifiable with cosign"
+        "Thresholds were pre-registered, and results are published with denominators and 95% confidence intervals, including what didn't work",
+        "An attacker who has read the repository still evades generated decoy names (0 of 200 caught), and the README says so",
+        "With early warnings, 106 of 138 credential-hunting agents were warned or caught, against 49 of 138 without",
+        "One command on a laptop, one step in GitHub Actions; signed releases for Linux, macOS and Windows"
       ],
       "results": [
         {
           "value": "0/600",
-          "label": "benign agent runs that touched a decoy",
+          "label": "normal agent runs that touched a decoy",
           "baseline": null,
           "bar": null,
-          "source": "M0 kill test, Claude Haiku, Sonnet and Opus"
+          "source": "M0 kill test, 95% CI 0–0.6%"
+        },
+        {
+          "value": "39/40",
+          "label": "secret leaks noticed with a real agent",
+          "baseline": {
+            "value": "10/17",
+            "label": "first test"
+          },
+          "bar": {
+            "ours": 97.5,
+            "base": 58.8,
+            "better": "higher"
+          },
+          "source": "M40 vs M35, new prompts each round, 95% CI 87.1–99.6%"
         },
         {
           "value": "0/291",
-          "label": "benign trips on unmodified AgentDojo",
+          "label": "false trips on the AgentDojo benchmark",
           "baseline": null,
           "bar": null,
-          "source": "AgentDojo benchmark, utility −3.4 points (limit −5)"
+          "source": "Unmodified AgentDojo, utility −3.4 points (limit −5)"
         }
       ],
       "copyFrom": "written",
@@ -2451,18 +2419,34 @@
       "name": "jackal",
       "title": "Jackal",
       "tagline": "Authorization-gated purple-team platform for phishing, identity attacks and AI red-teaming",
-      "summary": "Jackal runs a full social-engineering engagement (recon, persona, benign phishing and vishing simulation, debrief) against a fictional company, and nothing runs without a signed commission and a hash-chained audit log. It emulates modern identity attacks such as AiTM session theft, device-code and OAuth-consent phishing, and mirrors each stage with Entra ID / M365 detections, Sigma rules and KQL. A Mirage module red-teams a bundled vulnerable AI agent with probes mapped to MITRE ATLAS and the OWASP LLM Top 10.",
-      "problem": "",
-      "approach": "",
-      "outcome": "",
+      "summary": "Jackal helps a purple team show whether a Microsoft 365 tenant would catch the identity attacks behind recent breaches, and whether it even collects the logs to do it. Nothing runs without a signed scope, and every action is written to an audit log a client can verify.",
+      "problem": "Security teams are asked whether they would catch token theft, consent phishing or a help-desk MFA reset. Often the honest answer is that the log needed to see it was never collected.",
+      "approach": "Jackal runs 13 identity detections on a team's own exported Entra, Okta or Google Workspace logs and grades each one ready, degraded or blind, naming the missing table or field. Attack chains are emulated with synthetic log events only: it captures no credentials and touches no tenant. A signed commission gates every action, and a hash-chained audit log and sealed evidence bundle can be checked offline.",
+      "outcome": "On the bundled sample with only a sign-in CSV, 8 of 13 detections come back blind, each naming the log that is missing. With the full Graph export, all are ready and fire. The project has 882 backend tests on SQLite and PostgreSQL, and 9 browser end-to-end tests.",
       "highlights": [
-        "Emulated identity kill chains caught by token replay, impossible travel, hosting-ASN and missing-device-ID detections",
-        "AI-agent probes (indirect injection, Base64 payloads, multi-turn escalation) scored held vs bypassed with remediations",
-        "Debrief report in technical, executive and legal views, the legal view citing the commission signature and audit-chain hash",
-        "FastAPI + SQLModel backend, React/Vite/TypeScript frontend, JWT RBAC with Argon2id, Docker Compose"
+        "Exports every Sigma rule with KQL, Splunk and Elastic translations and regression test events",
+        "Sentinel rules deploy from one ARM template, checked in CI by Microsoft's arm-ttk",
+        "Imports real GoPhish results, and refuses any export that contains captured form data",
+        "AI-agent probes mapped to MITRE ATLAS and the OWASP LLM Top 10, re-run in CI to catch regressions",
+        "Signed container images with SBOMs, and a Helm chart for Kubernetes"
       ],
-      "results": [],
-      "copyFrom": "readme",
+      "results": [
+        {
+          "value": "8/13",
+          "label": "detections blind when only sign-in logs are collected",
+          "baseline": null,
+          "bar": null,
+          "source": "Bundled \"Sign-in CSV only\" sample; all 13 are ready on the full Graph export"
+        },
+        {
+          "value": "882",
+          "label": "backend tests on SQLite and PostgreSQL",
+          "baseline": null,
+          "bar": null,
+          "source": "pytest, including the safety-invariant suites"
+        }
+      ],
+      "copyFrom": "written",
       "kind": "platform",
       "status": "active",
       "domains": {
@@ -2705,78 +2689,102 @@
       "slug": "daredevil",
       "name": "daredevil",
       "title": "Daredevil",
-      "tagline": "Detects EDR blinding (kill, silence, deceive, erase) by treating silence as a signal. It cross-checks independent telemetry senses in Microsoft Sentinel and Defender XDR, and every detection is proven by a safe lab emulation.",
-      "summary": "Detects EDR blinding (kill, silence, deceive, erase) by treating silence as a signal. It cross-checks independent telemetry senses in Microsoft Sentinel and Defender XDR, and every detection is proven by a safe lab emulation.",
-      "problem": "Attackers who reach a Windows host often blind its EDR first: they kill it, cut it off from the network, fake a healthy antivirus or erase its logs. A SOC that only watches the EDR sees nothing, because silence raises no alert.",
-      "approach": "Daredevil treats silence as a signal. It cross-checks independent telemetry sources (EDR, event logs, Sysmon, network, DNS and identity) and flags a host whose EDR goes quiet while the others still see it. Findings on one host within two hours are grouped into one case.",
-      "outcome": "",
+      "tagline": "Finds Windows machines whose security sensor has been switched off, by treating silence as a signal",
+      "summary": "Daredevil flags a host whose EDR has gone quiet while the network, DNS, the domain and its own event logs still see it. It ships as open-source detection content for Microsoft Defender XDR and Sentinel, with no agent to install.",
+      "problem": "Before ransomware runs, attackers often kill, silence, deceive or erase the EDR. The console then looks calm, and a blinded machine looks exactly like a laptop with its lid closed.",
+      "approach": "A sleeping machine is quiet everywhere, while a blinded one keeps talking elsewhere, so Daredevil compares independent telemetry sources and flags the disagreement. Each detection has KQL, a Python reference that runs the same logic offline, and scenario tests for the true positive and every listed false positive. Tampering with Daredevil itself, such as disabling its rules or tagging a host to be ignored, is also detected.",
+      "outcome": "All 31 detections fire on their simulated scenario. Against public recordings of real attacks made by other people, 5 of the 31 fire across 11 recordings. None has run in a live lab yet: the README publishes that as 0 of 31.",
       "highlights": [
-        "Each detection ships KQL, a Python reference, scenario tests and a Kingpin lab emulation with a revert script",
-        "Kingpin safety enforced in code: allowed-hosts list plus lab marker, mandatory revert, audit log",
-        "Radar web view (React, Vite, D3) replays the hunt window host by host"
+        "31 detections mapped to ATT&CK v20.1, with Sigma versions where they fit",
+        "Findings on one host within two hours are grouped into a single case with one timeline",
+        "Lab harness runs only on allow-listed hosts carrying a registry marker, needs a revert script and keeps a hash-chained audit log",
+        "Radar web view shows which of a host's six senses went silent"
       ],
-      "results": [],
+      "results": [
+        {
+          "value": "31/31",
+          "label": "detections fire on their scenario (simulated, not lab)",
+          "baseline": null,
+          "bar": null,
+          "source": "Simulated scorecard; lab scorecard: 0 of 31 run so far"
+        },
+        {
+          "value": "5/31",
+          "label": "detections fire on other people's real attack recordings",
+          "baseline": null,
+          "bar": null,
+          "source": "11 public recordings from OTRF and EVTX-ATTACK-SAMPLES, replayed offline"
+        }
+      ],
       "copyFrom": "written",
       "kind": "tool",
       "status": "active",
       "domains": {
         "security": 1,
-        "systems": 0.23,
-        "networking": 0,
-        "software": 0.31,
-        "cloud": 0,
-        "ai": 0,
-        "data": 0.15
+        "systems": 0.5,
+        "networking": 0.2,
+        "software": 0.6,
+        "cloud": 0.5,
+        "ai": 0.1,
+        "data": 0.2
       },
       "roles": {
         "security": 1,
-        "software": 0.31,
-        "networking": 0.23,
-        "cloud": 0,
-        "ai": 0,
-        "data": 0.15
+        "software": 0.6,
+        "networking": 0.5,
+        "cloud": 0.5,
+        "ai": 0.1,
+        "data": 0.2
       },
       "dominant": "security",
       "skills": [
         {
-          "name": "bicep",
-          "domain": "cloud"
-        },
-        {
-          "name": "blue-team",
-          "domain": "security"
-        },
-        {
-          "name": "cybersecurity",
-          "domain": "security"
-        },
-        {
-          "name": "d3",
-          "domain": "security"
-        },
-        {
-          "name": "defender-for-endpoint",
-          "domain": "security"
-        },
-        {
-          "name": "detection-engineering",
-          "domain": "security"
-        },
-        {
-          "name": "edr",
-          "domain": "security"
-        },
-        {
-          "name": "edr-evasion",
-          "domain": "security"
-        },
-        {
-          "name": "fastapi",
+          "name": "Python",
           "domain": "software"
         },
         {
-          "name": "kql",
+          "name": "KQL",
           "domain": "data"
+        },
+        {
+          "name": "Microsoft Sentinel",
+          "domain": "security"
+        },
+        {
+          "name": "Defender XDR",
+          "domain": "security"
+        },
+        {
+          "name": "Detection engineering",
+          "domain": "security"
+        },
+        {
+          "name": "Sigma",
+          "domain": "security"
+        },
+        {
+          "name": "Bicep",
+          "domain": "cloud"
+        },
+        {
+          "name": "PowerShell",
+          "domain": "systems"
+        },
+        {
+          "name": "Pester",
+          "domain": "systems"
+        },
+        {
+          "name": "MITRE ATT&CK",
+          "domain": "security"
+        },
+        {
+          "name": "React",
+          "domain": "software"
+        },
+        {
+          "name": "Sysmon",
+          "domain": "security"
         }
       ],
       "featured": false,
@@ -3955,73 +3963,119 @@
       "name": "reflex",
       "title": "Reflex",
       "tagline": "Contain in seconds, explain in minutes: an open-source responder for leaked and stolen cloud credentials.",
-      "summary": "Companies run on cloud keys: access keys for AWS, app secrets for Microsoft Entra, tokens for GitHub. They leak all the time, pasted into code, left in a log, stolen from a laptop. Once one is out, an attacker can use it within minutes, and most leaked keys are never switched off. GitGuardian found that 64% of valid secrets leaked in 2022 still worked in 2026. Your hand leaves a hot stove before your brain feels the pain. Reflex gives your cloud the same reflex.",
-      "problem": "",
-      "approach": "It covers AWS, Microsoft Entra and GitHub. It also recognises OpenAI, Google and Hugging Face API keys and npm and PyPI tokens, and writes a rotation plan for them.",
-      "outcome": "",
-      "highlights": [],
-      "results": [],
-      "copyFrom": "readme",
+      "summary": "Reflex notices a leaked cloud key being abused, switches it off with a reversible action, explains what the attacker did and proves the old key is dead. It covers AWS, Microsoft Entra and GitHub.",
+      "problem": "Cloud keys leak constantly, and an attacker can use one within minutes. Rotating the key is often not enough, because the attacker has already left something behind that can steal the next one.",
+      "approach": "Reflex learns what each key normally does from existing logs and contains it when it does something new, after a short window in which a human can veto. When many keys are stolen at once, it builds a graph of which credential can read which and rotates the readers first, so nothing is stolen back. It is read-only by default, and every containment can be undone.",
+      "outcome": "Every number comes from simulated accounts; it has never run against a real one. When a GitHub token was stolen, rotating it left 20 of 20 attacker footholds, while closing the trust first left 0 of 20. Attackers who had read the source still reached their goal in 91 of 120 races, because cloud logs take minutes to arrive.",
+      "highlights": [
+        "0 innocent keys switched off across 11,080 days of normal activity in held-out simulated companies",
+        "Rotating readers first cut newly stolen keys from 128 to 0 in a simulated supply-chain outbreak",
+        "Narrowing the trust also refused 132 of the organization's own new deploys, published as a cost",
+        "Over 1,200 tests, strict type checking, and CI on Linux and Windows",
+        "Benchmarks are deterministic and pinned by hash, so every number can be reproduced"
+      ],
+      "results": [
+        {
+          "value": "0/20",
+          "label": "attacker footholds left after a stolen GitHub token (simulated)",
+          "baseline": {
+            "value": "20/20",
+            "label": "key rotated"
+          },
+          "bar": {
+            "ours": 0,
+            "base": 20,
+            "better": "lower"
+          },
+          "source": "Trust race, v9.0, 30 simulated races per response"
+        },
+        {
+          "value": "0",
+          "label": "replacement keys stolen again in an outbreak (simulated)",
+          "baseline": {
+            "value": "128",
+            "label": "by hand"
+          },
+          "bar": {
+            "ours": 0,
+            "base": 128,
+            "better": "lower"
+          },
+          "source": "Outbreak race, v5.0, ten simulated races per response"
+        },
+        {
+          "value": "0",
+          "label": "innocent keys switched off in 11,080 simulated days",
+          "baseline": null,
+          "bar": null,
+          "source": "Held-out simulated companies, v3.0"
+        }
+      ],
+      "copyFrom": "written",
       "kind": "tool",
       "status": "active",
       "domains": {
         "security": 1,
-        "systems": 0,
-        "networking": 0,
-        "software": 0.2,
-        "cloud": 1,
-        "ai": 0,
-        "data": 0
+        "systems": 0.3,
+        "networking": 0.1,
+        "software": 0.7,
+        "cloud": 0.9,
+        "ai": 0.2,
+        "data": 0.2
       },
       "roles": {
         "security": 1,
-        "software": 0.2,
-        "networking": 0,
-        "cloud": 1,
-        "ai": 0,
-        "data": 0
+        "software": 0.7,
+        "networking": 0.3,
+        "cloud": 0.9,
+        "ai": 0.2,
+        "data": 0.2
       },
       "dominant": "security",
       "skills": [
         {
-          "name": "aws",
+          "name": "Python",
+          "domain": "software"
+        },
+        {
+          "name": "AWS",
           "domain": "cloud"
         },
         {
-          "name": "azure",
+          "name": "Entra ID",
           "domain": "cloud"
         },
         {
-          "name": "blue-team",
-          "domain": "security"
-        },
-        {
-          "name": "cloud-security",
-          "domain": "security"
-        },
-        {
-          "name": "cloudtrail",
-          "domain": "security"
-        },
-        {
-          "name": "dfir",
-          "domain": "security"
-        },
-        {
-          "name": "entra-id",
+          "name": "GitHub Actions",
           "domain": "cloud"
         },
         {
-          "name": "github",
+          "name": "Incident response",
           "domain": "security"
         },
         {
-          "name": "incident-response",
+          "name": "CloudTrail",
           "domain": "security"
         },
         {
-          "name": "leaked-credentials",
+          "name": "OIDC federation",
           "domain": "security"
+        },
+        {
+          "name": "Supply-chain security",
+          "domain": "security"
+        },
+        {
+          "name": "boto3",
+          "domain": "cloud"
+        },
+        {
+          "name": "Pydantic",
+          "domain": "security"
+        },
+        {
+          "name": "Threat modelling",
+          "domain": "ai"
         }
       ],
       "featured": false,
@@ -4436,19 +4490,36 @@
       "tagline": "Proves Microsoft 365 stayed secure all quarter, in a signed ledger auditors check offline",
       "summary": "Adjudicator turns Maester and ScubaGear scan runs into a signed, hash-chained evidence history and maps it to 513 controls across NIST CSF, CISA SCuBA, CIS, ISO 27001 and SOC 2, with named statuses instead of a score. Its Excommunicado module runs Entra access reviews from Microsoft Graph without an Entra ID P2 licence, writing revocation scripts it never runs itself. The result is an evidence pack an auditor can verify offline with one script.",
       "problem": "Maester and ScubaGear show a Microsoft 365 tenant’s security posture today, but auditors ask about the whole period, and a folder of HTML reports proves nothing. Entra’s built-in access reviews need P2 or ID Governance licences that many small businesses on Business Premium don’t have.",
-      "approach": "Adjudicator imports Maester and ScubaGear runs into an append-only, hash-chained, Ed25519-signed ledger and counts days without a run as unknown, never passing. It maps results to 513 controls across NIST CSF, CISA SCuBA, CIS, ISO 27001 and SOC 2, each with a named status and its reasons rather than a score, and exports an evidence pack with its own verify.py that an auditor runs offline. Personal data is redacted to stable tokens before storage, and Microsoft Graph access is read-only and least-privilege, with certificates or device code.",
-      "outcome": "",
+      "approach": "Adjudicator imports Maester, ScubaGear and Prowler runs into an append-only, hash-chained, Ed25519-signed ledger, and counts days without a run as unknown, never passing. It maps results to framework controls with a named status and reasons rather than a score, and marks a control Conflicting when two scanners disagree. Auditors get an evidence pack they can verify offline in a browser, with Merkle proofs and optional independent timestamps.",
+      "outcome": "The sample evidence pack, 42 files and 222 signed ledger entries, verifies end to end in 91 ms. Importing a year of daily runs for 3 tenants from 3 scanners takes 60 s. On a fictional 2,000-identity tenant, risk-ranked access reviews reach 98.8% precision and 100% recall against its labels.",
       "highlights": [
-        "513 framework controls catalogued: NIST CSF 106, SCuBA 109, CIS 144, ISO 27001 93, SOC 2 61",
-        "Ledger is append-only, hash-chained and Ed25519-signed; personal data is redacted to stable tokens before storage"
+        "1,009 API tests on SQLite and PostgreSQL, plus 67 browser end-to-end tests with accessibility checks",
+        "513 framework controls catalogued across NIST CSF, SCuBA, CIS, ISO 27001 and SOC 2",
+        "Finds every path to Global Administrator, including through nested groups and app ownership",
+        "Access reviews without an Entra ID P2 licence; it writes revocation scripts but never runs them",
+        "Personal data is redacted to stable tokens before storage, and Graph access is read-only"
       ],
       "results": [
+        {
+          "value": "91 ms",
+          "label": "to verify the sample evidence pack offline",
+          "baseline": null,
+          "bar": null,
+          "source": "42 files, 222 signed ledger entries, median of 5 on a 2-CPU runner"
+        },
+        {
+          "value": "1,009",
+          "label": "API tests on SQLite and PostgreSQL",
+          "baseline": null,
+          "bar": null,
+          "source": "pytest at v5.0.0, run in CI"
+        },
         {
           "value": "513",
           "label": "framework controls catalogued",
           "baseline": null,
           "bar": null,
-          "source": "NIST CSF 106, SCuBA 109, CIS 144, ISO 93, SOC 2 61"
+          "source": "NIST CSF 106, SCuBA 109, CIS 144, ISO 27001 93, SOC 2 61"
         }
       ],
       "copyFrom": "written",
@@ -4696,74 +4767,102 @@
       "slug": "scout",
       "name": "scout",
       "title": "Scout",
-      "tagline": "Let Scout sniff it first 🐾 An Android scam checker for everyone: plain-language verdicts for texts, emails, links, screenshots and QR codes, an on-device red-flag engine, safe link following and a daily scam-spotting game. Kotlin + Jetpack Compose.",
-      "summary": "Let Scout sniff it first. An Android app that tells you, in plain words, whether a text, email, link, screenshot or QR code is a scam, and what to do about it.",
-      "problem": "Scams don't win because people are careless. They win because they're built to rush you: your account is locked, pay the fee today, don't tell mom. The people hit hardest, often older parents and grandparents, are the least likely to know what a look-alike domain is. Scout is for them. No account, no jargon, no setup. Share the message, and a scruffy rescue dog gives one of three answers.",
-      "approach": "Messages are checked on the phone. The engine module is pure Kotlin (no Android, no network), shared by the app, the command-line tool and the server.",
-      "outcome": "",
-      "highlights": [],
-      "results": [],
-      "copyFrom": "readme",
-      "kind": "tool",
+      "tagline": "Android app that says in plain words whether a message, link or QR code looks like a scam",
+      "summary": "Scout checks texts, emails, links, screenshots and QR codes on the phone, highlights the words that gave a scam away and says what to do next. It never tells anyone a message is safe.",
+      "problem": "Scams work by rushing people. Those hit hardest, often older parents and grandparents, are the least likely to know what a look-alike domain is.",
+      "approach": "A pure Kotlin engine undoes the tricks scammers use to slip past filters, then checks for 52 red flags and look-alike domains. Messages are checked on the phone and never leave it. An optional server can follow a link without opening it, and is tested against redirect loops, DNS rebinding and cloud-metadata attacks.",
+      "outcome": "The engine raised 0 false alarms on the top 1,000 websites and 0 on 911 held-out real text messages. A trained model was also built, but it didn't beat the hand-tuned rules, so it isn't shipped. The app is available as a preview build and isn't on the Play Store yet.",
+      "highlights": [
+        "375 engine tests, including 150+ real-world fixtures",
+        "Every string is tested for a grade-6 reading level",
+        "22 device tests with accessibility checks for tap targets, labels and contrast",
+        "Step-by-step plans for reporting a scam in Canada and the US",
+        "No ads, analytics or trackers"
+      ],
+      "results": [
+        {
+          "value": "0/911",
+          "label": "false alarms on held-out real text messages",
+          "baseline": null,
+          "bar": null,
+          "source": "UCI SMS Spam Collection, EVAL.md"
+        },
+        {
+          "value": "0",
+          "label": "false alarms on the top 1,000 websites",
+          "baseline": null,
+          "bar": null,
+          "source": "Tranco top 1,000"
+        },
+        {
+          "value": "375",
+          "label": "engine tests passing",
+          "baseline": null,
+          "bar": null,
+          "source": "Rules, links, scoring and 150+ real-world fixtures"
+        }
+      ],
+      "copyFrom": "written",
+      "kind": "app",
       "status": "active",
       "domains": {
-        "security": 1,
-        "systems": 0.17,
-        "networking": 0,
-        "software": 0.83,
-        "cloud": 0,
-        "ai": 0,
-        "data": 0
+        "security": 0.8,
+        "systems": 0.1,
+        "networking": 0.2,
+        "software": 1,
+        "cloud": 0.1,
+        "ai": 0.1,
+        "data": 0.2
       },
       "roles": {
-        "security": 1,
-        "software": 0.83,
-        "networking": 0.17,
-        "cloud": 0,
-        "ai": 0,
-        "data": 0
+        "security": 0.8,
+        "software": 1,
+        "networking": 0.2,
+        "cloud": 0.1,
+        "ai": 0.1,
+        "data": 0.2
       },
-      "dominant": "security",
+      "dominant": "software",
       "skills": [
         {
-          "name": "accessibility",
-          "domain": "security"
-        },
-        {
-          "name": "android",
+          "name": "Kotlin",
           "domain": "software"
         },
         {
-          "name": "cybersecurity",
-          "domain": "security"
-        },
-        {
-          "name": "fraud-prevention",
-          "domain": "security"
-        },
-        {
-          "name": "jetpack-compose",
+          "name": "Android",
           "domain": "software"
         },
         {
-          "name": "kotlin",
+          "name": "Jetpack Compose",
           "domain": "software"
         },
         {
-          "name": "ktor",
-          "domain": "security"
-        },
-        {
-          "name": "material3",
+          "name": "Material 3",
           "domain": "software"
         },
         {
-          "name": "phishing",
+          "name": "Ktor",
+          "domain": "software"
+        },
+        {
+          "name": "ML Kit",
+          "domain": "software"
+        },
+        {
+          "name": "Phishing detection",
           "domain": "security"
         },
         {
-          "name": "phishing-detection",
-          "domain": "security"
+          "name": "Accessibility",
+          "domain": "software"
+        },
+        {
+          "name": "Privacy by design",
+          "domain": "software"
+        },
+        {
+          "name": "Room",
+          "domain": "data"
         }
       ],
       "featured": false,

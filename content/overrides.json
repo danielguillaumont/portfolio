@@ -246,33 +246,40 @@
       ]
     },
     "snare": {
-      "problem": "Prompt injection has no complete fix, and a hijacked agent acts with its own legitimate permissions, so ordinary logs see nothing unusual. Classifier-style defenses guess, and produce noise.",
-      "approach": "Snare plants decoy MCP tools, canary documents and honey credentials where agents work, each with its own HMAC-signed token, so a touch is a binary signal that names the exact tripwire. The Go service verifies the MAC on HTTP and authoritative-DNS callbacks, can wrap a real MCP server to add decoys to its tool list and catch honey values sent out through real tools, and emits OCSF 1.3 findings to Splunk, Elastic, Microsoft Sentinel or a signed webhook. Claims are tested against pre-registered thresholds with Claude Haiku, Sonnet and Opus agents.",
-      "outcome": "Across 600 normal benign agent runs, none touched a decoy, and the unmodified AgentDojo benchmark produced 0 of 291 benign trips at a utility cost of 3.4 points. With early warnings, 106 of 138 credential-hunting agents were warned or caught (76.8%, 95% CI 69.1–83.1%), against 49 of 138 for alert-level tripwires alone; 57 of the 106 are warnings, which don’t page.",
+      "summary": "Snare plants honey secrets and decoy tools that no honest task needs, so a touch is an alert. It also fingerprints your real secrets and stops an AI agent from sending one out without your OK.",
+      "problem": "A coding agent that reads a poisoned issue, web page or README can be steered into leaking secrets with its own legitimate permissions. Prompt injection has no complete fix.",
+      "approach": "Snare watches for the moment an injection works. Decoy tools and honey credentials name the trap, the session and what the agent read just before. A hook in Claude Code, Cursor, Codex and GitHub Copilot checks each tool call for real secrets, storing only salted fingerprints. It makes no model calls, runs locally, and in CI it blocks the call and fails the job.",
+      "outcome": "None of 600 normal agent runs touched a decoy, and the AgentDojo benchmark gave 0 of 291 false trips. In tests with a real agent, the share of leaks noticed rose from 10 of 17 to 39 of 40 over five rounds of fixes, each on new prompts. Decoys alone catch only about one in three credential-hunting agents (92 of 267), and that is measured on a proxy task, not real hijacks.",
+      "highlights": [
+        "Thresholds were pre-registered, and results are published with denominators and 95% confidence intervals, including what didn't work",
+        "An attacker who has read the repository still evades generated decoy names (0 of 200 caught), and the README says so",
+        "With early warnings, 106 of 138 credential-hunting agents were warned or caught, against 49 of 138 without",
+        "One command on a laptop, one step in GitHub Actions; signed releases for Linux, macOS and Windows"
+      ],
       "results": [
         {
           "value": "0/600",
-          "label": "benign agent runs that touched a decoy",
-          "source": "M0 kill test, Claude Haiku, Sonnet and Opus"
+          "label": "normal agent runs that touched a decoy",
+          "source": "M0 kill test, 95% CI 0–0.6%"
         },
         {
-          "value": "76.8%",
-          "label": "credential hunters warned or caught",
+          "value": "39/40",
+          "label": "secret leaks noticed with a real agent",
           "baseline": {
-            "value": "35.5%",
-            "label": "alert-level tripwires alone"
+            "value": "10/17",
+            "label": "first test"
           },
           "bar": {
-            "ours": 76.8,
-            "base": 35.5,
+            "ours": 97.5,
+            "base": 58.8,
             "better": "higher"
           },
-          "source": "M16 pre-registered check, 106 of 138 agents"
+          "source": "M40 vs M35, new prompts each round, 95% CI 87.1–99.6%"
         },
         {
           "value": "0/291",
-          "label": "benign trips on unmodified AgentDojo",
-          "source": "AgentDojo benchmark, utility −3.4 points (limit −5)"
+          "label": "false trips on the AgentDojo benchmark",
+          "source": "Unmodified AgentDojo, utility −3.4 points (limit −5)"
         }
       ]
     },
@@ -304,32 +311,55 @@
     },
     "adjudicator": {
       "problem": "Maester and ScubaGear show a Microsoft 365 tenant’s security posture today, but auditors ask about the whole period, and a folder of HTML reports proves nothing. Entra’s built-in access reviews need P2 or ID Governance licences that many small businesses on Business Premium don’t have.",
-      "approach": "Adjudicator imports Maester and ScubaGear runs into an append-only, hash-chained, Ed25519-signed ledger and counts days without a run as unknown, never passing. It maps results to 513 controls across NIST CSF, CISA SCuBA, CIS, ISO 27001 and SOC 2, each with a named status and its reasons rather than a score, and exports an evidence pack with its own verify.py that an auditor runs offline. Personal data is redacted to stable tokens before storage, and Microsoft Graph access is read-only and least-privilege, with certificates or device code.",
-      "outcome": "The sample evidence pack, 28 files and 185 signed ledger entries, verifies end to end in 378 ms (median of 5 on a laptop). At v1.1.1 the repository has 545 API tests run on both SQLite and PostgreSQL in CI, 41 browser end-to-end tests with axe accessibility checks, 82 web unit tests and 17 Pester collector tests.",
+      "approach": "Adjudicator imports Maester, ScubaGear and Prowler runs into an append-only, hash-chained, Ed25519-signed ledger, and counts days without a run as unknown, never passing. It maps results to framework controls with a named status and reasons rather than a score, and marks a control Conflicting when two scanners disagree. Auditors get an evidence pack they can verify offline in a browser, with Merkle proofs and optional independent timestamps.",
+      "outcome": "The sample evidence pack, 42 files and 222 signed ledger entries, verifies end to end in 91 ms. Importing a year of daily runs for 3 tenants from 3 scanners takes 60 s. On a fictional 2,000-identity tenant, risk-ranked access reviews reach 98.8% precision and 100% recall against its labels.",
       "results": [
         {
-          "value": "545",
-          "label": "API tests on SQLite and PostgreSQL",
-          "source": "pytest suite at v1.1.1, run in CI"
+          "value": "91 ms",
+          "label": "to verify the sample evidence pack offline",
+          "source": "42 files, 222 signed ledger entries, median of 5 on a 2-CPU runner"
         },
         {
-          "value": "378 ms",
-          "label": "to verify the sample evidence pack",
-          "source": "28 files, 185 signed ledger entries, median of 5"
+          "value": "1,009",
+          "label": "API tests on SQLite and PostgreSQL",
+          "source": "pytest at v5.0.0, run in CI"
         },
         {
           "value": "513",
           "label": "framework controls catalogued",
-          "source": "NIST CSF 106, SCuBA 109, CIS 144, ISO 93, SOC 2 61"
+          "source": "NIST CSF 106, SCuBA 109, CIS 144, ISO 27001 93, SOC 2 61"
         }
+      ],
+      "highlights": [
+        "1,009 API tests on SQLite and PostgreSQL, plus 67 browser end-to-end tests with accessibility checks",
+        "513 framework controls catalogued across NIST CSF, SCuBA, CIS, ISO 27001 and SOC 2",
+        "Finds every path to Global Administrator, including through nested groups and app ownership",
+        "Access reviews without an Entra ID P2 licence; it writes revocation scripts but never runs them",
+        "Personal data is redacted to stable tokens before storage, and Graph access is read-only"
       ]
     },
     "jackal": {
+      "summary": "Jackal helps a purple team show whether a Microsoft 365 tenant would catch the identity attacks behind recent breaches, and whether it even collects the logs to do it. Nothing runs without a signed scope, and every action is written to an audit log a client can verify.",
+      "problem": "Security teams are asked whether they would catch token theft, consent phishing or a help-desk MFA reset. Often the honest answer is that the log needed to see it was never collected.",
+      "approach": "Jackal runs 13 identity detections on a team's own exported Entra, Okta or Google Workspace logs and grades each one ready, degraded or blind, naming the missing table or field. Attack chains are emulated with synthetic log events only: it captures no credentials and touches no tenant. A signed commission gates every action, and a hash-chained audit log and sealed evidence bundle can be checked offline.",
+      "outcome": "On the bundled sample with only a sign-in CSV, 8 of 13 detections come back blind, each naming the log that is missing. With the full Graph export, all are ready and fire. The project has 882 backend tests on SQLite and PostgreSQL, and 9 browser end-to-end tests.",
+      "highlights": [
+        "Exports every Sigma rule with KQL, Splunk and Elastic translations and regression test events",
+        "Sentinel rules deploy from one ARM template, checked in CI by Microsoft's arm-ttk",
+        "Imports real GoPhish results, and refuses any export that contains captured form data",
+        "AI-agent probes mapped to MITRE ATLAS and the OWASP LLM Top 10, re-run in CI to catch regressions",
+        "Signed container images with SBOMs, and a Helm chart for Kubernetes"
+      ],
       "results": [
         {
-          "value": "289",
-          "label": "backend tests, including safety-invariant suites",
-          "source": "pytest suite, all passing per the README status"
+          "value": "8/13",
+          "label": "detections blind when only sign-in logs are collected",
+          "source": "Bundled \"Sign-in CSV only\" sample; all 13 are ready on the full Graph export"
+        },
+        {
+          "value": "882",
+          "label": "backend tests on SQLite and PostgreSQL",
+          "source": "pytest, including the safety-invariant suites"
         }
       ]
     },
@@ -357,26 +387,51 @@
       ]
     },
     "daredevil": {
-      "problem": "Attackers who reach a Windows host often blind its EDR first: they kill it, cut it off from the network, fake a healthy antivirus or erase its logs. A SOC that only watches the EDR sees nothing, because silence raises no alert.",
-      "approach": "Daredevil treats silence as a signal. It cross-checks independent telemetry sources (EDR, event logs, Sysmon, network, DNS and identity) and flags a host whose EDR goes quiet while the others still see it. It ships as detection content rather than an agent: 13 detections as KQL for Sentinel and Defender XDR, Sigma rules validated with pySigma, and a Python reference implementation with scenario tests for the true positive and every listed false positive. Findings on one host within two hours are grouped into one case.",
-      "outcome": "On fixture replay all 13 detections fire on their scenario, labelled simulated everywhere they appear. In the bundled blinded-host fixture the EDR sent 0 events against about 24,744 expected over 585 minutes while other sources kept reporting, and it raised a critical case. None of the 13 has been run in a lab yet; the README tracks that as 0 of 13 on a separate lab scorecard.",
+      "tagline": "Finds Windows machines whose security sensor has been switched off, by treating silence as a signal",
+      "summary": "Daredevil flags a host whose EDR has gone quiet while the network, DNS, the domain and its own event logs still see it. It ships as open-source detection content for Microsoft Defender XDR and Sentinel, with no agent to install.",
+      "problem": "Before ransomware runs, attackers often kill, silence, deceive or erase the EDR. The console then looks calm, and a blinded machine looks exactly like a laptop with its lid closed.",
+      "approach": "A sleeping machine is quiet everywhere, while a blinded one keeps talking elsewhere, so Daredevil compares independent telemetry sources and flags the disagreement. Each detection has KQL, a Python reference that runs the same logic offline, and scenario tests for the true positive and every listed false positive. Tampering with Daredevil itself, such as disabling its rules or tagging a host to be ignored, is also detected.",
+      "outcome": "All 31 detections fire on their simulated scenario. Against public recordings of real attacks made by other people, 5 of the 31 fire across 11 recordings. None has run in a live lab yet: the README publishes that as 0 of 31.",
       "highlights": [
-        "13 detections (DD-001 to DD-013) covering kill, silence, deceive and erase, mapped to ATT&CK v20.1",
-        "Each detection ships KQL, a Python reference, scenario tests and a Kingpin lab emulation with a revert script",
-        "Kingpin safety enforced in code: allowed-hosts list plus lab marker, mandatory revert, audit log",
-        "Radar web view (React, Vite, D3) replays the hunt window host by host"
+        "31 detections mapped to ATT&CK v20.1, with Sigma versions where they fit",
+        "Findings on one host within two hours are grouped into a single case with one timeline",
+        "Lab harness runs only on allow-listed hosts carrying a registry marker, needs a revert script and keeps a hash-chained audit log",
+        "Radar web view shows which of a host's six senses went silent"
       ],
       "results": [
         {
-          "value": "13/13",
-          "label": "detections fire on their fixture scenario (simulated, not lab)",
-          "source": "README simulated scorecard; lab scorecard: 0 of 13 run so far"
+          "value": "31/31",
+          "label": "detections fire on their scenario (simulated, not lab)",
+          "source": "Simulated scorecard; lab scorecard: 0 of 31 run so far"
         },
         {
-          "value": "0 / ~24,744",
-          "label": "EDR events seen vs expected in 585 min, flagged as a blinded host",
-          "source": "Bundled blinded_wfp fixture, simulated"
+          "value": "5/31",
+          "label": "detections fire on other people's real attack recordings",
+          "source": "11 public recordings from OTRF and EVTX-ATTACK-SAMPLES, replayed offline"
         }
+      ],
+      "domains": {
+        "security": 1,
+        "software": 0.6,
+        "systems": 0.5,
+        "cloud": 0.5,
+        "networking": 0.2,
+        "ai": 0.1,
+        "data": 0.2
+      },
+      "skills": [
+        "Python",
+        "KQL",
+        "Microsoft Sentinel",
+        "Defender XDR",
+        "Detection engineering",
+        "Sigma",
+        "Bicep",
+        "PowerShell",
+        "Pester",
+        "MITRE ATT&CK",
+        "React",
+        "Sysmon"
       ]
     },
     "theprofessor": {
@@ -550,6 +605,134 @@
           "source": "Simulated run: 49 calls, 42 answered, made-up organization"
         }
       ]
+    },
+    "reflex": {
+      "title": "Reflex",
+      "summary": "Reflex notices a leaked cloud key being abused, switches it off with a reversible action, explains what the attacker did and proves the old key is dead. It covers AWS, Microsoft Entra and GitHub.",
+      "problem": "Cloud keys leak constantly, and an attacker can use one within minutes. Rotating the key is often not enough, because the attacker has already left something behind that can steal the next one.",
+      "approach": "Reflex learns what each key normally does from existing logs and contains it when it does something new, after a short window in which a human can veto. When many keys are stolen at once, it builds a graph of which credential can read which and rotates the readers first, so nothing is stolen back. It is read-only by default, and every containment can be undone.",
+      "outcome": "Every number comes from simulated accounts; it has never run against a real one. When a GitHub token was stolen, rotating it left 20 of 20 attacker footholds, while closing the trust first left 0 of 20. Attackers who had read the source still reached their goal in 91 of 120 races, because cloud logs take minutes to arrive.",
+      "highlights": [
+        "0 innocent keys switched off across 11,080 days of normal activity in held-out simulated companies",
+        "Rotating readers first cut newly stolen keys from 128 to 0 in a simulated supply-chain outbreak",
+        "Narrowing the trust also refused 132 of the organization's own new deploys, published as a cost",
+        "Over 1,200 tests, strict type checking, and CI on Linux and Windows",
+        "Benchmarks are deterministic and pinned by hash, so every number can be reproduced"
+      ],
+      "results": [
+        {
+          "value": "0/20",
+          "label": "attacker footholds left after a stolen GitHub token (simulated)",
+          "baseline": {
+            "value": "20/20",
+            "label": "key rotated"
+          },
+          "bar": {
+            "ours": 0,
+            "base": 20,
+            "better": "lower"
+          },
+          "source": "Trust race, v9.0, 30 simulated races per response"
+        },
+        {
+          "value": "0",
+          "label": "replacement keys stolen again in an outbreak (simulated)",
+          "baseline": {
+            "value": "128",
+            "label": "by hand"
+          },
+          "bar": {
+            "ours": 0,
+            "base": 128,
+            "better": "lower"
+          },
+          "source": "Outbreak race, v5.0, ten simulated races per response"
+        },
+        {
+          "value": "0",
+          "label": "innocent keys switched off in 11,080 simulated days",
+          "source": "Held-out simulated companies, v3.0"
+        }
+      ],
+      "domains": {
+        "security": 1,
+        "cloud": 0.9,
+        "software": 0.7,
+        "systems": 0.3,
+        "networking": 0.1,
+        "ai": 0.2,
+        "data": 0.2
+      },
+      "skills": [
+        "Python",
+        "AWS",
+        "Entra ID",
+        "GitHub Actions",
+        "Incident response",
+        "CloudTrail",
+        "OIDC federation",
+        "Supply-chain security",
+        "boto3",
+        "Pydantic",
+        "Threat modelling"
+      ],
+      "kind": "tool",
+      "status": "active"
+    },
+    "scout": {
+      "title": "Scout",
+      "tagline": "Android app that says in plain words whether a message, link or QR code looks like a scam",
+      "summary": "Scout checks texts, emails, links, screenshots and QR codes on the phone, highlights the words that gave a scam away and says what to do next. It never tells anyone a message is safe.",
+      "problem": "Scams work by rushing people. Those hit hardest, often older parents and grandparents, are the least likely to know what a look-alike domain is.",
+      "approach": "A pure Kotlin engine undoes the tricks scammers use to slip past filters, then checks for 52 red flags and look-alike domains. Messages are checked on the phone and never leave it. An optional server can follow a link without opening it, and is tested against redirect loops, DNS rebinding and cloud-metadata attacks.",
+      "outcome": "The engine raised 0 false alarms on the top 1,000 websites and 0 on 911 held-out real text messages. A trained model was also built, but it didn't beat the hand-tuned rules, so it isn't shipped. The app is available as a preview build and isn't on the Play Store yet.",
+      "highlights": [
+        "375 engine tests, including 150+ real-world fixtures",
+        "Every string is tested for a grade-6 reading level",
+        "22 device tests with accessibility checks for tap targets, labels and contrast",
+        "Step-by-step plans for reporting a scam in Canada and the US",
+        "No ads, analytics or trackers"
+      ],
+      "results": [
+        {
+          "value": "0/911",
+          "label": "false alarms on held-out real text messages",
+          "source": "UCI SMS Spam Collection, EVAL.md"
+        },
+        {
+          "value": "0",
+          "label": "false alarms on the top 1,000 websites",
+          "source": "Tranco top 1,000"
+        },
+        {
+          "value": "375",
+          "label": "engine tests passing",
+          "source": "Rules, links, scoring and 150+ real-world fixtures"
+        }
+      ],
+      "domains": {
+        "software": 1,
+        "security": 0.8,
+        "networking": 0.2,
+        "systems": 0.1,
+        "cloud": 0.1,
+        "ai": 0.1,
+        "data": 0.2
+      },
+      "skills": [
+        "Kotlin",
+        "Android",
+        "Jetpack Compose",
+        "Material 3",
+        "Ktor",
+        "ML Kit",
+        "Phishing detection",
+        "Accessibility",
+        "Privacy by design",
+        "Room"
+      ],
+      "kind": "app",
+      "status": "active"
     }
   }
 }
